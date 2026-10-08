@@ -1,0 +1,53 @@
+categoria_normalizada,mean,count
+accidentes de transito,0.7672131147540984,915
+incidentes peatonales,0.9370988446726572,779
+robos,0.5313479623824452,638
+sin incidentes catalogizados,0.4807370184254606,597
+peleas,0.6003616636528029,553
+disparos,0.38461538461538464,455
+incendios provocados,0.8602620087336245,229
+incendios,0.9206349206349206,189
+indeterminada,0.0,139
+accidentes_transito,0.8333333333333334,42
+incendios_provocados,0.8666666666666667,15
+explosion,0.0,14
+sin_normalizar,0.0,9
+none,0.0,7
+vandalism,0.0,5
+electrical_incident,0.0,3
+physical_altercation,0.0,2
+hit_and_run,0.0,2
+fall_incident,0.0,2
+camera_tampering,0.0,2
+shoplifting,0.0,2
+unexplained_flash,0.0,2
+animal_attack,0.0,1
+armed_individual,0.0,1
+hostile_act,0.0,1
+detonation_event,0.0,1
+barrier_breach,0.0,1
+camera_exposure_anomaly,0.0,1
+altercation,0.0,1
+aggression_incident,0.0,1
+accidental_fall,0.0,1
+abduction,0.0,1
+armed_threat,0.0,1
+asalto,0.0,1
+intrusion,0.0,1
+illegal_entry,0.0,1
+security_breach,0.0,1
+road_rage,0.0,1
+public_urination,0.0,1
+police_apprehension,0.0,1
+object_ejection,0.0,1
+suspicious_activity,0.0,1
+smoke_release,0.0,1
+smash_and_grab,0.0,1
+suspicious_exchange,0.0,1
+suspicious_behavior,0.0,1
+unattended_object_left,0.0,1
+threat_with_weapon,0.0,1
+vehicle_anomaly,0.0,1
+vehicle_tampering,0.0,1
+vehicular_incident,0.0,1
+weapon_display,0.0,1

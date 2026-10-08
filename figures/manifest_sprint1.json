@@ -1,0 +1,23 @@
+﻿{
+  "generated_at": "2026-07-10T19:52:43.755742+00:00",
+  "sprint": 1,
+  "output_dir": "Figuras Resultados",
+  "rule": "17-regla-generacion-graficos.mdc",
+  "figures": [
+    "G01_radar_f1_gemini_vs_local",
+    "G02_confusion_n9_lot_04",
+    "G02b_confusion_n6_local_lot_03",
+    "G02c_confusion_legacy_n6_lot_04",
+    "G02d_confusion_legacy_n9_local_lot_02",
+    "G03_f1_por_n_frames",
+    "G04_calibracion_confianza_gemini",
+    "G04b_calibracion_confianza_local",
+    "G05_pipeline_tiempo_etapas",
+    "G06_pareto_f1_latencia",
+    "G07_latencia_gemini_vs_local",
+    "G08_eval_cloud_vs_local",
+    "G09_comparativa_triple_modelo",
+    "G10_tabla_ablation"
+  ],
+  "dpi": 300
+}

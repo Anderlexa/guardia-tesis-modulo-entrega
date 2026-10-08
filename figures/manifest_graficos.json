@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "project": "guardia_tic_tesis",
+  "output_dir": "Figuras Resultados",
+  "style_rule": "Escritura Tesis/.cursor/rules/17-regla-generacion-graficos.mdc",
+  "data_source": "resultados/datos_derivados/",
+  "etl_manifest": "resultados/datos_derivados/manifest.json",
+  "etl_validated": true,
+  "figures": [
+    {
+      "id": "G01",
+      "slug": "G01_radar_f1_gemini_vs_local",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G02",
+      "slug": "G02_confusion_n9_lot_04",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "taxonomia": "CAT2",
+      "modelo": "gemini"
+    },
+    {
+      "id": "G02b",
+      "slug": "G02b_confusion_n6_local_lot_03",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "pareja": "G02",
+      "taxonomia": "CAT2",
+      "modelo": "local"
+    },
+    {
+      "id": "G02c",
+      "slug": "G02c_confusion_legacy_n6_lot_04",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "pareja": "G02d",
+      "taxonomia": "legacy",
+      "modelo": "gemini"
+    },
+    {
+      "id": "G02d",
+      "slug": "G02d_confusion_legacy_n9_local_lot_02",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "pareja": "G02c",
+      "taxonomia": "legacy",
+      "modelo": "local"
+    },
+    {
+      "id": "G03",
+      "slug": "G03_f1_por_n_frames",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G04",
+      "slug": "G04_calibracion_confianza_gemini",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "modelo": "gemini",
+      "pareja": "G04b"
+    },
+    {
+      "id": "G04b",
+      "slug": "G04b_calibracion_confianza_local",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true,
+      "modelo": "local",
+      "pareja": "G04"
+    },
+    {
+      "id": "G05",
+      "slug": "G05_pipeline_tiempo_etapas",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G06",
+      "slug": "G06_pareto_f1_latencia",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G07",
+      "slug": "G07_latencia_gemini_vs_local",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G08",
+      "slug": "G08_eval_cloud_vs_local",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G09",
+      "slug": "G09_comparativa_triple_modelo",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G10",
+      "slug": "G10_tabla_ablation",
+      "sprint": 1,
+      "priority": "P1",
+      "status": "generated",
+      "has_png": false
+    },
+    {
+      "id": "G11",
+      "slug": "G11_evolucion_f1_prompt",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G12",
+      "slug": "G12_top_confusiones_cat2",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G12b",
+      "slug": "G12b_top_confusiones_legacy",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G13",
+      "slug": "G13_delta_f1_desambiguacion",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G14",
+      "slug": "G14_normalizacion_estricta_vs_canonica",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G15",
+      "slug": "G15_f1_incendios_tiempo",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G16",
+      "slug": "G16_n_vs_tiempo_flujo_optico",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G17",
+      "slug": "G17_degradacion_throughput_lote300",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G17b",
+      "slug": "G17b_degradacion_throughput_lote300_local",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G18",
+      "slug": "G18_heatmap_evaluadores_item",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G19",
+      "slug": "G19_penalizacion_error_taxonomico",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G20",
+      "slug": "G20_gt_vs_pred_distribucion",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G21",
+      "slug": "G21_completitud_n6_local_lot_01",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G22",
+      "slug": "G22_motion_score_vs_acierto",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G23",
+      "slug": "G23_caso_disparos_f1_historico",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G24",
+      "slug": "G24_brecha_taxonomia_narrativa",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G25",
+      "slug": "G25_fp_sin_incidentes_por_lote",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G26",
+      "slug": "G26_overlay_aufm_antes_despues",
+      "sprint": 2,
+      "priority": "P2",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G27",
+      "slug": "G27_bubble_vram_params_f1",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G28",
+      "slug": "G28_proyeccion_costo_24h",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": false
+    },
+    {
+      "id": "G29",
+      "slug": "G29_panel_trigger_collage",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G30",
+      "slug": "G30_arquitectura_despliegue",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": false
+    },
+    {
+      "id": "G31",
+      "slug": "G31_matriz_decision_hardware",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": true
+    },
+    {
+      "id": "G32",
+      "slug": "G32_outliers_latencia_p95_p99",
+      "sprint": 3,
+      "priority": "P3",
+      "status": "generated",
+      "has_png": true
+    }
+  ]
+}

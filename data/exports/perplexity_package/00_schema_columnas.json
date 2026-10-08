@@ -1,0 +1,2006 @@
+[
+  {
+    "table_name": "ai_results",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "batch_variant_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "ai_run_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "processing_run_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "index_in_batch",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "clip_id",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "collage_url",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "video_url",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "ground_truth_category",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "predicted_category_raw",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "categoria_normalizada",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "confianza",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "justificacion_breve",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "trigger_frame_index",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "senales_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "punt_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "category_match_canonical",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "normalization_corrected",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "normalization_reason",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "processing_time_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "visual_pipeline_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "ai_analysis_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "selection_strategy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "reanalysis_of_clip_id",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "processed_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "success",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_results",
+    "column_name": "error_message",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "run_uid",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "model_provider",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "model_name",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "n_frames",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "prompt_version",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "total_items",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "succeeded",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "failed",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "correct",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "incorrect",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "accuracy_pct",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "avg_processing_time_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "started_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "finished_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "source_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "summary_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "ai_runs",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "alembic_version",
+    "column_name": "version_num",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "table_name",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "record_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "action",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "actor",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "old_data",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "new_data",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "audit_log",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "variant_id",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "selection_strategy",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "baseline_accuracy",
+    "data_type": "numeric",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "variant_accuracy",
+    "data_type": "numeric",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "recovered",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "regressed",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "unchanged_fail",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "reanalyzed_count",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "is_active_for_eval",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batch_variants",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "experiment_id",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "lot_number",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "batch_type",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "display_name",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "n_frames",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "model_provider",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "model_name",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "prompt_version",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "taxonomy_version",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "selection_strategy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "total_items",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "accuracy_pct",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "status",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "started_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "finished_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "imported_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "summary_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "batches",
+    "column_name": "metadata_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "sample_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "group_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "category_slug",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "subcategory_slug",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "base_video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "ai_mode",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "source_batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "ai_result_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "video_label",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "order_index",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "cloud_result_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "local_result_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "description_1_narrative",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "description_2_narrative",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "description_1_source",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "description_2_source",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "ui_presentation_mode",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "rubric_version",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_items",
+    "column_name": "is_active",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "evaluation_item_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "assignment_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "group_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "evaluator_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "before_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "during_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "after_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "rubric_version",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "status",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "submitted_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "semantic_quality_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "description_1_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_responses",
+    "column_name": "description_2_score",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "sample_code",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "experiment_name",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "random_seed",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "videos_per_stratum",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "local_lot_key",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "cloud_lot_key",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "markdown_path",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "metadata_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluation_samples",
+    "column_name": "selected_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "group_number",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "name",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "group_code",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "category_slug",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluator_groups",
+    "column_name": "subcategory_slug",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "group_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "evaluator_code",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "display_name",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "email",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "position_in_group",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "is_active",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evaluators",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evidences",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evidences",
+    "column_name": "ai_result_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evidences",
+    "column_name": "position",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "evidences",
+    "column_name": "frame_ref",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "evidences",
+    "column_name": "description",
+    "data_type": "text",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "import_job_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "ref_type",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "ref_key",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "status",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "error_message",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "payload_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_job_items",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "source_type",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "source_path",
+    "data_type": "text",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "target_domain",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "total_items",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "imported_items",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "skipped_items",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "error_items",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "status",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "started_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "finished_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "error_log",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "params_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "import_jobs",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "processing_run_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "motion_uid",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "strategy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "window_w",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "alpha",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "kappa",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "group_gap_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "fps",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "n_requested",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "n_motion_samples",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "csv_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "png_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "summary_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "motion_timelines",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "narratives",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "narratives",
+    "column_name": "ai_result_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "narratives",
+    "column_name": "narrative_before",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "narratives",
+    "column_name": "narrative_during",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "narratives",
+    "column_name": "narrative_after",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "processing_run_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "artifact_type",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "position",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "abs_path",
+    "data_type": "text",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "rel_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "sha256",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "size_bytes",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "exists_on_disk",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_artifacts",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "clip_id",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "n_requested",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "selection_strategy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "fallback_used",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "fps",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "frame_count",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "duration_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "width",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "height",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "clip_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "collage_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "metadata_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "motion_timeline_csv_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "motion_timeline_png_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "selected_indices",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "selected_timestamps_sec",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "motion_scores",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "selected_deltas",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "selected_prominences",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "processing_time_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "processing_timings_sec",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "operator_validation",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "batch_eval",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "processing_runs",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "evaluator_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "total_assigned",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "completed",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "last_video_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "last_activity",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "progress_tracking",
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "sample_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "stratum_slug",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "category_slug",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "subcategory_slug",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "selection_index",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "stratum_eligible_count",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "sampled_videos",
+    "column_name": "base_video_key",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "processing_run_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "position",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "frame_index",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "timestamp_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "selected_frames",
+    "column_name": "motion_score",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "assignment_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "evaluator_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "rating_category",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "agrees_with_ai",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "confidence_level",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "notes",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "status",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "started_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "confirmed_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "is_locked",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "semantic_ratings",
+    "column_name": "locked_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "batch_variant_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "ai_run_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "processing_run_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "index_in_batch",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "clip_id",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "collage_url",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "video_url",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "ground_truth_category",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "predicted_category_raw",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "categoria_normalizada",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "confianza",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "justificacion_breve",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "trigger_frame_index",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "senales_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "punt_json",
+    "data_type": "jsonb",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "category_match_canonical",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "normalization_corrected",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "normalization_reason",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "processing_time_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "visual_pipeline_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "ai_analysis_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "selection_strategy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "reanalysis_of_clip_id",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "processed_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "success",
+    "data_type": "boolean",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_active_ai_results",
+    "column_name": "error_message",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "evaluator_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "evaluator_code",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "group_number",
+    "data_type": "smallint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "group_name",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "total_assigned",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "completed",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "in_progress",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "v_evaluator_progress",
+    "column_name": "pending",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "evaluator_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "batch_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "assignment_order",
+    "data_type": "smallint",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_assignments",
+    "column_name": "evaluation_item_id",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "video_id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "role",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "abs_path",
+    "data_type": "text",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "rel_path",
+    "data_type": "text",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "sha256",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "size_bytes",
+    "data_type": "bigint",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "mime_type",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "exists_on_disk",
+    "data_type": "boolean",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "checked_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "video_files",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "id",
+    "data_type": "integer",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "filename",
+    "data_type": "character varying",
+    "is_nullable": "NO"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "filepath_relative",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "folder_name_legacy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "ground_truth_legacy",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "ground_truth_v2",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "video_url",
+    "data_type": "character varying",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "duration_sec",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "fps",
+    "data_type": "numeric",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "width",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "height",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "frame_count",
+    "data_type": "integer",
+    "is_nullable": "YES"
+  },
+  {
+    "table_name": "videos",
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "is_nullable": "NO"
+  }
+]

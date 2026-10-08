@@ -1,0 +1,4 @@
+backend,modelo,vram_gb,latency_mean_ms,throughput_clips_h,lote_referencia,notas,f1_macro,accuracy_canonical,ai_analysis_sec_mean
+gemini_cloud,gemini-3.1-pro-preview,,11800,237.0,n6_lot_07,API remota; sin VRAM local,0.8801,0.8997,17.499
+vllm_local,Qwen2.5-VL-72B-AWQ,88.1,11000,281.0,n6_local_lot_03,Servidor GPU local,0.6103,0.6567,10.97
+ollama_local,qwen2.5vl:7b,10.0,6400,,n6_local_lot_01,Lote parcial 137/300,0.4291,0.688,6.368

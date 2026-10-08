@@ -1,0 +1,19 @@
+﻿{
+  "generated_at": "2026-07-10T19:53:18.265798+00:00",
+  "sprint": 3,
+  "output_dir": "Figuras Resultados",
+  "rule": "17-regla-generacion-graficos.mdc",
+  "figures": [
+    "G27_bubble_vram_params_f1",
+    "G28_proyeccion_costo_24h",
+    "G29_panel_trigger_collage",
+    "G30_arquitectura_despliegue",
+    "G31_matriz_decision_hardware",
+    "G32_outliers_latencia_p95_p99"
+  ],
+  "no_png": [
+    "G28",
+    "G30"
+  ],
+  "dpi": 300
+}

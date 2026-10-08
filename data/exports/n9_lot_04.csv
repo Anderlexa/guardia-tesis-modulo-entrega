@@ -1,0 +1,326 @@
+experiment_id,lot_number,model_provider,n_frames,video_filename,ground_truth_category,categoria_normalizada,confianza,category_match_canonical,clip_id,processed_at
+n9_lot_04,4,gemini,9,RoadAccidents001_x264.mp4,,incendios,0.85,False,RoadAccidents001_x264_20260609_114232_ca4025,2026-06-09T11:43:08.591749-05:00
+n9_lot_04,4,gemini,9,RoadAccidents001_x264.mp4,accidentes_transito,incendios,0.9,False,RoadAccidents001_x264_20260604_233125_fe40d7,2026-06-04T23:32:00.085801-05:00
+n9_lot_04,4,gemini,9,RoadAccidents002_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents002_x264_20260604_233202_032101,2026-06-04T23:32:21.638426-05:00
+n9_lot_04,4,gemini,9,RoadAccidents003_x264.mp4,accidentes_transito,accidentes de transito,0.85,True,RoadAccidents003_x264_20260604_233223_7e7235,2026-06-04T23:32:51.513987-05:00
+n9_lot_04,4,gemini,9,RoadAccidents004_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents004_x264_20260604_233253_1099f1,2026-06-04T23:33:12.827165-05:00
+n9_lot_04,4,gemini,9,RoadAccidents005_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents005_x264_20260604_233314_31bdc0,2026-06-04T23:33:35.815041-05:00
+n9_lot_04,4,gemini,9,RoadAccidents006_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents006_x264_20260604_233337_921eb8,2026-06-04T23:33:57.979517-05:00
+n9_lot_04,4,gemini,9,RoadAccidents007_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.95,False,RoadAccidents007_x264_20260604_233400_959324,2026-06-04T23:34:20.654224-05:00
+n9_lot_04,4,gemini,9,RoadAccidents007_x264.mp4,,accidentes de transito,0.9,True,RoadAccidents007_x264_20260609_114310_ecc924,2026-06-09T11:43:29.864411-05:00
+n9_lot_04,4,gemini,9,RoadAccidents008_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents008_x264_20260604_233422_f21613,2026-06-04T23:34:43.504921-05:00
+n9_lot_04,4,gemini,9,RoadAccidents009_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.95,False,RoadAccidents009_x264_20260604_233445_3e9535,2026-06-04T23:35:06.953291-05:00
+n9_lot_04,4,gemini,9,RoadAccidents009_x264.mp4,,accidentes de transito,0.95,True,RoadAccidents009_x264_20260609_114331_080150,2026-06-09T11:43:52.184425-05:00
+n9_lot_04,4,gemini,9,RoadAccidents010_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents010_x264_20260604_233509_0820dc,2026-06-04T23:35:34.399952-05:00
+n9_lot_04,4,gemini,9,RoadAccidents011_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents011_x264_20260604_233536_ad0512,2026-06-04T23:35:56.852821-05:00
+n9_lot_04,4,gemini,9,RoadAccidents012_x264.mp4,accidentes_transito,accidentes de transito,0.99,True,RoadAccidents012_x264_20260604_233558_d1f417,2026-06-04T23:36:19.211571-05:00
+n9_lot_04,4,gemini,9,RoadAccidents013_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents013_x264_20260604_233621_038b26,2026-06-04T23:36:42.008109-05:00
+n9_lot_04,4,gemini,9,RoadAccidents014_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents014_x264_20260604_233644_ad1815,2026-06-04T23:37:03.080645-05:00
+n9_lot_04,4,gemini,9,RoadAccidents015_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents015_x264_20260604_233705_83ae0f,2026-06-04T23:37:26.016788-05:00
+n9_lot_04,4,gemini,9,RoadAccidents016_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents016_x264_20260604_233758_f0757c,2026-06-04T23:38:19.413945-05:00
+n9_lot_04,4,gemini,9,RoadAccidents017_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents017_x264_20260604_233821_1bf490,2026-06-04T23:38:42.845803-05:00
+n9_lot_04,4,gemini,9,RoadAccidents018_x264.mp4,accidentes_transito,accidentes de transito,0.9,True,RoadAccidents018_x264_20260604_233844_ee8586,2026-06-04T23:39:06.160634-05:00
+n9_lot_04,4,gemini,9,RoadAccidents019_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents019_x264_20260604_233908_49c512,2026-06-04T23:39:32.194800-05:00
+n9_lot_04,4,gemini,9,RoadAccidents020_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents020_x264_20260604_233934_8683e4,2026-06-04T23:39:54.598880-05:00
+n9_lot_04,4,gemini,9,RoadAccidents021_x264.mp4,,accidentes de transito,0.95,True,RoadAccidents021_x264_20260609_114354_e980c8,2026-06-09T11:44:18.152343-05:00
+n9_lot_04,4,gemini,9,RoadAccidents021_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.95,False,RoadAccidents021_x264_20260604_233956_485e2d,2026-06-04T23:40:16.686415-05:00
+n9_lot_04,4,gemini,9,RoadAccidents022_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents022_x264_20260604_234018_da6fe6,2026-06-04T23:40:41.747560-05:00
+n9_lot_04,4,gemini,9,RoadAccidents023_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents023_x264_20260604_234043_0b97b1,2026-06-04T23:41:04.121664-05:00
+n9_lot_04,4,gemini,9,RoadAccidents024_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents024_x264_20260604_234106_0070e4,2026-06-04T23:41:26.860565-05:00
+n9_lot_04,4,gemini,9,RoadAccidents025_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents025_x264_20260604_234128_cff278,2026-06-04T23:41:53.502934-05:00
+n9_lot_04,4,gemini,9,RoadAccidents026_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents026_x264_20260604_234155_15197d,2026-06-04T23:42:15.206186-05:00
+n9_lot_04,4,gemini,9,RoadAccidents027_x264.mp4,,accidentes de transito,0.95,True,RoadAccidents027_x264_20260609_114420_1bc3a5,2026-06-09T11:44:39.468497-05:00
+n9_lot_04,4,gemini,9,RoadAccidents027_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.95,False,RoadAccidents027_x264_20260604_234217_204f17,2026-06-04T23:42:37.872483-05:00
+n9_lot_04,4,gemini,9,RoadAccidents028_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents028_x264_20260604_234239_183543,2026-06-04T23:43:02.843296-05:00
+n9_lot_04,4,gemini,9,RoadAccidents029_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents029_x264_20260604_234304_7b4649,2026-06-04T23:43:23.575400-05:00
+n9_lot_04,4,gemini,9,RoadAccidents030_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents030_x264_20260604_234325_70d3ac,2026-06-04T23:43:46.372369-05:00
+n9_lot_04,4,gemini,9,RoadAccidents031_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents031_x264_20260604_234418_26a827,2026-06-04T23:44:42.182829-05:00
+n9_lot_04,4,gemini,9,RoadAccidents032_x264.mp4,accidentes_transito,accidentes de transito,0.99,True,RoadAccidents032_x264_20260604_234444_b856ac,2026-06-04T23:45:09.986403-05:00
+n9_lot_04,4,gemini,9,RoadAccidents033_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.95,False,RoadAccidents033_x264_20260604_234512_69c04e,2026-06-04T23:45:32.219479-05:00
+n9_lot_04,4,gemini,9,RoadAccidents033_x264.mp4,,accidentes de transito,0.95,True,RoadAccidents033_x264_20260609_114441_4938df,2026-06-09T11:45:06.092279-05:00
+n9_lot_04,4,gemini,9,RoadAccidents034_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents034_x264_20260604_234534_9b8cae,2026-06-04T23:45:57.435190-05:00
+n9_lot_04,4,gemini,9,RoadAccidents035_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents035_x264_20260604_234559_9c9ec0,2026-06-04T23:46:19.902106-05:00
+n9_lot_04,4,gemini,9,RoadAccidents036_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents036_x264_20260604_234621_09693c,2026-06-04T23:46:42.465604-05:00
+n9_lot_04,4,gemini,9,RoadAccidents037_x264.mp4,,accidentes de transito,0.95,True,RoadAccidents037_x264_20260609_114508_a1dd07,2026-06-09T11:45:25.383661-05:00
+n9_lot_04,4,gemini,9,RoadAccidents037_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.9,False,RoadAccidents037_x264_20260604_234644_4a2732,2026-06-04T23:47:03.280252-05:00
+n9_lot_04,4,gemini,9,RoadAccidents038_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents038_x264_20260604_234705_0e9442,2026-06-04T23:47:28.694167-05:00
+n9_lot_04,4,gemini,9,RoadAccidents039_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents039_x264_20260604_234730_dc1feb,2026-06-04T23:47:52.160500-05:00
+n9_lot_04,4,gemini,9,RoadAccidents040_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents040_x264_20260604_234754_2b7fd8,2026-06-04T23:48:21.162004-05:00
+n9_lot_04,4,gemini,9,RoadAccidents041_x264.mp4,accidentes_transito,accidentes de transito,0.9,True,RoadAccidents041_x264_20260604_234823_56efcf,2026-06-04T23:48:47.919829-05:00
+n9_lot_04,4,gemini,9,RoadAccidents042_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents042_x264_20260604_234849_18be82,2026-06-04T23:49:11.433624-05:00
+n9_lot_04,4,gemini,9,RoadAccidents043_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents043_x264_20260604_234913_892af3,2026-06-04T23:49:34.145776-05:00
+n9_lot_04,4,gemini,9,RoadAccidents044_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents044_x264_20260604_234936_1c0866,2026-06-04T23:49:55.099169-05:00
+n9_lot_04,4,gemini,9,RoadAccidents046_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents046_x264_20260604_234957_a4e422,2026-06-04T23:50:21.511976-05:00
+n9_lot_04,4,gemini,9,RoadAccidents047_x264.mp4,accidentes_transito,accidentes de transito,0.95,True,RoadAccidents047_x264_20260604_235053_ae6101,2026-06-04T23:51:14.024949-05:00
+n9_lot_04,4,gemini,9,RoadAccidents048_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents048_x264_20260604_235116_bbf45b,2026-06-04T23:51:37.997385-05:00
+n9_lot_04,4,gemini,9,RoadAccidents049_x264.mp4,accidentes_transito,accidentes de transito,0.99,True,RoadAccidents049_x264_20260604_235140_036acb,2026-06-04T23:52:00.956324-05:00
+n9_lot_04,4,gemini,9,RoadAccidents050_x264.mp4,,accidentes de transito,0.92,True,RoadAccidents050_x264_20260609_114527_1aa8c0,2026-06-09T11:45:51.130149-05:00
+n9_lot_04,4,gemini,9,RoadAccidents050_x264.mp4,accidentes_transito,sin incidentes catalogizados,0.99,False,RoadAccidents050_x264_20260604_235203_2f8033,2026-06-04T23:52:23.572904-05:00
+n9_lot_04,4,gemini,9,RoadAccidents051_x264.mp4,accidentes_transito,accidentes de transito,0.98,True,RoadAccidents051_x264_20260604_235225_259a99,2026-06-04T23:52:47.320936-05:00
+n9_lot_04,4,gemini,9,Shooting001_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting001_x264_20260604_235249_249b52,2026-06-04T23:53:09.462409-05:00
+n9_lot_04,4,gemini,9,Shooting002_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting002_x264_20260604_235311_8c6b19,2026-06-04T23:53:31.582875-05:00
+n9_lot_04,4,gemini,9,Shooting003_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting003_x264_20260604_235333_82d205,2026-06-04T23:53:56.020220-05:00
+n9_lot_04,4,gemini,9,Shooting004_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting004_x264_20260604_235358_9fa613,2026-06-04T23:54:21.691611-05:00
+n9_lot_04,4,gemini,9,Shooting005_x264.mp4,disparos,incendios,0.92,False,Shooting005_x264_20260604_235423_3abe0a,2026-06-04T23:54:45.609224-05:00
+n9_lot_04,4,gemini,9,Shooting005_x264.mp4,,incendios,0.85,False,Shooting005_x264_20260609_114553_ae4e13,2026-06-09T11:46:15.123438-05:00
+n9_lot_04,4,gemini,9,Shooting006_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting006_x264_20260604_235447_1e1b45,2026-06-04T23:55:09.861440-05:00
+n9_lot_04,4,gemini,9,Shooting007_x264.mp4,disparos,incidentes peatonales,0.85,True,Shooting007_x264_20260604_235511_d936bb,2026-06-04T23:55:39.542343-05:00
+n9_lot_04,4,gemini,9,Shooting008_x264.mp4,disparos,incidentes peatonales,0.92,True,Shooting008_x264_20260604_235541_431c52,2026-06-04T23:56:05.210973-05:00
+n9_lot_04,4,gemini,9,Shooting009_x264.mp4,disparos,incidentes peatonales,0.92,True,Shooting009_x264_20260604_235607_e9583f,2026-06-04T23:56:31.400753-05:00
+n9_lot_04,4,gemini,9,Shooting010_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting010_x264_20260604_235633_8e38ae,2026-06-04T23:56:54.752782-05:00
+n9_lot_04,4,gemini,9,Shooting011_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting011_x264_20260604_235726_08264c,2026-06-04T23:57:49.286319-05:00
+n9_lot_04,4,gemini,9,Shooting012_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting012_x264_20260604_235751_50f839,2026-06-04T23:58:07.437381-05:00
+n9_lot_04,4,gemini,9,Shooting013_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting013_x264_20260604_235809_595345,2026-06-04T23:58:32.992043-05:00
+n9_lot_04,4,gemini,9,Shooting014_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting014_x264_20260604_235835_a99d9f,2026-06-04T23:58:56.817043-05:00
+n9_lot_04,4,gemini,9,Shooting015_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting015_x264_20260604_235858_063ac0,2026-06-04T23:59:21.815406-05:00
+n9_lot_04,4,gemini,9,Shooting017_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting017_x264_20260604_235923_26a1a5,2026-06-04T23:59:55.997902-05:00
+n9_lot_04,4,gemini,9,Shooting018_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting018_x264_20260604_235958_2c1960,2026-06-05T00:00:22.558678-05:00
+n9_lot_04,4,gemini,9,Shooting019_x264.mp4,disparos,incidentes peatonales,0.85,True,Shooting019_x264_20260605_000024_36be29,2026-06-05T00:00:44.808932-05:00
+n9_lot_04,4,gemini,9,Shooting020_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting020_x264_20260605_000046_a527bc,2026-06-05T00:01:09.232636-05:00
+n9_lot_04,4,gemini,9,Shooting021_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting021_x264_20260605_000111_933051,2026-06-05T00:01:29.118130-05:00
+n9_lot_04,4,gemini,9,Shooting022_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting022_x264_20260605_000131_d7e640,2026-06-05T00:01:52.049825-05:00
+n9_lot_04,4,gemini,9,Shooting023_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting023_x264_20260605_000154_0f6c7d,2026-06-05T00:02:16.279715-05:00
+n9_lot_04,4,gemini,9,Shooting024_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting024_x264_20260605_000218_8abc10,2026-06-05T00:02:36.896179-05:00
+n9_lot_04,4,gemini,9,Shooting025_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting025_x264_20260605_000238_443d06,2026-06-05T00:03:05.390842-05:00
+n9_lot_04,4,gemini,9,Shooting026_x264.mp4,disparos,sin incidentes catalogizados,0.9,False,Shooting026_x264_20260605_000307_2b0556,2026-06-05T00:03:28.078243-05:00
+n9_lot_04,4,gemini,9,Shooting026_x264.mp4,,incidentes peatonales,0.85,True,Shooting026_x264_20260609_114617_583fe6,2026-06-09T11:46:39.233962-05:00
+n9_lot_04,4,gemini,9,Shooting027_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting027_x264_20260605_000400_8f8811,2026-06-05T00:04:21.211805-05:00
+n9_lot_04,4,gemini,9,Shooting028_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting028_x264_20260605_000423_773df0,2026-06-05T00:04:47.922557-05:00
+n9_lot_04,4,gemini,9,Shooting029_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting029_x264_20260605_000450_18d50d,2026-06-05T00:05:10.859109-05:00
+n9_lot_04,4,gemini,9,Shooting030_x264.mp4,,incidentes peatonales,0.9,True,Shooting030_x264_20260609_114711_59f258,2026-06-09T11:47:30.774331-05:00
+n9_lot_04,4,gemini,9,Shooting030_x264.mp4,disparos,sin incidentes catalogizados,0.95,False,Shooting030_x264_20260605_000512_d5114d,2026-06-05T00:05:34.041588-05:00
+n9_lot_04,4,gemini,9,Shooting031_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting031_x264_20260605_000536_861dfd,2026-06-05T00:06:00.810663-05:00
+n9_lot_04,4,gemini,9,Shooting032_x264.mp4,disparos,incidentes peatonales,0.92,True,Shooting032_x264_20260605_000602_4d8851,2026-06-05T00:06:29.871246-05:00
+n9_lot_04,4,gemini,9,Shooting033_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting033_x264_20260605_000631_e30a7a,2026-06-05T00:06:53.862235-05:00
+n9_lot_04,4,gemini,9,Shooting034_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting034_x264_20260605_000655_5fcd79,2026-06-05T00:07:15.520494-05:00
+n9_lot_04,4,gemini,9,Shooting036_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting036_x264_20260605_000717_9812ab,2026-06-05T00:07:39.120312-05:00
+n9_lot_04,4,gemini,9,Shooting037_x264.mp4,disparos,incidentes peatonales,0.85,True,Shooting037_x264_20260605_000741_34a23d,2026-06-05T00:08:01.265611-05:00
+n9_lot_04,4,gemini,9,Shooting038_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting038_x264_20260605_000803_503c56,2026-06-05T00:08:26.343944-05:00
+n9_lot_04,4,gemini,9,Shooting039_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting039_x264_20260605_000828_bfa034,2026-06-05T00:08:50.595832-05:00
+n9_lot_04,4,gemini,9,Shooting040_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting040_x264_20260605_000852_cce894,2026-06-05T00:09:14.352258-05:00
+n9_lot_04,4,gemini,9,Shooting041_x264.mp4,disparos,incidentes peatonales,0.8,True,Shooting041_x264_20260605_000916_9c12b6,2026-06-05T00:09:45.303870-05:00
+n9_lot_04,4,gemini,9,Shooting042_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting042_x264_20260605_000947_e12ee0,2026-06-05T00:10:10.613885-05:00
+n9_lot_04,4,gemini,9,Shooting043_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting043_x264_20260605_001042_6b3cd8,2026-06-05T00:11:03.207298-05:00
+n9_lot_04,4,gemini,9,Shooting044_x264.mp4,disparos,incidentes peatonales,0.9,True,Shooting044_x264_20260605_001105_4048e2,2026-06-05T00:11:24.927808-05:00
+n9_lot_04,4,gemini,9,Shooting046_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting046_x264_20260605_001127_c19fcf,2026-06-05T00:11:50.956808-05:00
+n9_lot_04,4,gemini,9,Shooting047_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting047_x264_20260605_001153_411896,2026-06-05T00:12:15.403609-05:00
+n9_lot_04,4,gemini,9,Shooting048_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting048_x264_20260605_001217_eff752,2026-06-05T00:12:37.622740-05:00
+n9_lot_04,4,gemini,9,Shooting050_x264.mp4,disparos,accidentes de transito,0.95,False,Shooting050_x264_20260605_001239_e08994,2026-06-05T00:13:00.377647-05:00
+n9_lot_04,4,gemini,9,Shooting050_x264.mp4,,incidentes peatonales,0.85,True,Shooting050_x264_20260609_114732_c7b9f6,2026-06-09T11:47:53.186287-05:00
+n9_lot_04,4,gemini,9,Shooting051_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting051_x264_20260605_001302_5a7d1f,2026-06-05T00:13:37.862776-05:00
+n9_lot_04,4,gemini,9,Shooting052_x264.mp4,disparos,incidentes peatonales,0.75,True,Shooting052_x264_20260605_001339_cc035d,2026-06-05T00:14:20.627955-05:00
+n9_lot_04,4,gemini,9,Shooting053_x264.mp4,disparos,incidentes peatonales,0.95,True,Shooting053_x264_20260605_001422_51c730,2026-06-05T00:14:45.884666-05:00
+n9_lot_04,4,gemini,9,Shooting054_x264.mp4,disparos,incidentes peatonales,0.98,True,Shooting054_x264_20260605_001447_d6eb14,2026-06-05T00:15:07.968866-05:00
+n9_lot_04,4,gemini,9,Arson001_x264.mp4,incendios_provocados,incendios,0.95,True,Arson001_x264_20260605_001510_b52bfd,2026-06-05T00:15:31.313898-05:00
+n9_lot_04,4,gemini,9,Arson002_x264.mp4,incendios_provocados,incendios,0.95,True,Arson002_x264_20260605_001533_c07ce7,2026-06-05T00:15:54.946366-05:00
+n9_lot_04,4,gemini,9,Arson003_x264.mp4,incendios_provocados,incendios,0.95,True,Arson003_x264_20260605_001557_ab239e,2026-06-05T00:16:17.952918-05:00
+n9_lot_04,4,gemini,9,Arson005_x264.mp4,incendios_provocados,incendios,0.85,True,Arson005_x264_20260605_001620_2275f9,2026-06-05T00:16:40.927759-05:00
+n9_lot_04,4,gemini,9,Arson006_x264.mp4,incendios_provocados,incendios,0.95,True,Arson006_x264_20260605_001643_08c1c2,2026-06-05T00:17:02.756636-05:00
+n9_lot_04,4,gemini,9,Arson007_x264.mp4,incendios_provocados,incendios,0.95,True,Arson007_x264_20260605_001734_4d23bc,2026-06-05T00:17:56.753640-05:00
+n9_lot_04,4,gemini,9,Arson008_x264.mp4,incendios_provocados,incendios,0.95,True,Arson008_x264_20260605_001758_50f605,2026-06-05T00:18:20.621396-05:00
+n9_lot_04,4,gemini,9,Arson009_x264.mp4,incendios_provocados,incendios,0.98,True,Arson009_x264_20260605_001822_56ecbe,2026-06-05T00:18:44.902925-05:00
+n9_lot_04,4,gemini,9,Arson010_x264.mp4,incendios_provocados,incidentes peatonales,0.9,False,Arson010_x264_20260605_001846_33dcbd,2026-06-05T00:19:07.632240-05:00
+n9_lot_04,4,gemini,9,Arson010_x264.mp4,,incendios,0.95,True,Arson010_x264_20260609_114755_3dd744,2026-06-09T11:48:19.571690-05:00
+n9_lot_04,4,gemini,9,Arson011_x264.mp4,incendios_provocados,incendios,0.9,True,Arson011_x264_20260605_001909_33e204,2026-06-05T00:19:30.619094-05:00
+n9_lot_04,4,gemini,9,Arson012_x264.mp4,incendios_provocados,incendios,0.95,True,Arson012_x264_20260605_001932_072046,2026-06-05T00:19:53.833371-05:00
+n9_lot_04,4,gemini,9,Arson013_x264.mp4,incendios_provocados,incidentes peatonales,0.92,False,Arson013_x264_20260605_001955_1723f9,2026-06-05T00:20:29.563344-05:00
+n9_lot_04,4,gemini,9,Arson013_x264.mp4,,incidentes peatonales,0.9,False,Arson013_x264_20260609_114821_aad04d,2026-06-09T11:48:42.654458-05:00
+n9_lot_04,4,gemini,9,Arson014_x264.mp4,incendios_provocados,incendios,0.95,True,Arson014_x264_20260605_002031_f0223f,2026-06-05T00:20:55.286522-05:00
+n9_lot_04,4,gemini,9,Arson015_x264.mp4,incendios_provocados,incendios,0.98,True,Arson015_x264_20260605_002057_8ef24f,2026-06-05T00:21:17.100624-05:00
+n9_lot_04,4,gemini,9,Arson016_x264.mp4,,sin incidentes catalogizados,0.95,False,Arson016_x264_20260609_114844_64de73,2026-06-09T11:49:05.313730-05:00
+n9_lot_04,4,gemini,9,Arson016_x264.mp4,incendios_provocados,sin incidentes catalogizados,0.98,False,Arson016_x264_20260605_002119_810997,2026-06-05T00:21:39.910005-05:00
+n9_lot_04,4,gemini,9,Arson017_x264.mp4,incendios_provocados,incendios,0.9,True,Arson017_x264_20260605_002141_cb0f11,2026-06-05T00:22:05.402643-05:00
+n9_lot_04,4,gemini,9,Arson018_x264.mp4,incendios_provocados,incendios,0.95,True,Arson018_x264_20260605_002207_d8c521,2026-06-05T00:22:31.281085-05:00
+n9_lot_04,4,gemini,9,Arson019_x264.mp4,incendios_provocados,incendios,0.95,True,Arson019_x264_20260605_002233_e2f1f6,2026-06-05T00:22:54.619006-05:00
+n9_lot_04,4,gemini,9,Arson020_x264.mp4,incendios_provocados,incendios,0.95,True,Arson020_x264_20260605_002256_64888e,2026-06-05T00:23:16.460143-05:00
+n9_lot_04,4,gemini,9,Arson021_x264.mp4,incendios_provocados,incendios,0.95,True,Arson021_x264_20260605_002318_ea012a,2026-06-05T00:23:42.009522-05:00
+n9_lot_04,4,gemini,9,Arson022_x264.mp4,incendios_provocados,incendios,0.95,True,Arson022_x264_20260605_002414_6b1d48,2026-06-05T00:24:34.920904-05:00
+n9_lot_04,4,gemini,9,Arson023_x264.mp4,incendios_provocados,incendios,0.98,True,Arson023_x264_20260605_002437_d163f6,2026-06-05T00:24:58.679811-05:00
+n9_lot_04,4,gemini,9,Arson024_x264.mp4,incendios_provocados,incendios,0.99,True,Arson024_x264_20260605_002500_70ea90,2026-06-05T00:25:23.965366-05:00
+n9_lot_04,4,gemini,9,Arson025_x264.mp4,incendios_provocados,incendios,0.99,True,Arson025_x264_20260605_002526_d88621,2026-06-05T00:25:49.565176-05:00
+n9_lot_04,4,gemini,9,Arson026_x264.mp4,incendios_provocados,incidentes peatonales,0.9,False,Arson026_x264_20260605_002551_2b5990,2026-06-05T00:26:12.275198-05:00
+n9_lot_04,4,gemini,9,Arson026_x264.mp4,,incidentes peatonales,0.9,False,Arson026_x264_20260609_114907_78c54e,2026-06-09T11:49:27.975593-05:00
+n9_lot_04,4,gemini,9,Arson027_x264.mp4,incendios_provocados,incendios,0.95,True,Arson027_x264_20260605_002614_e95b4f,2026-06-05T00:26:36.407373-05:00
+n9_lot_04,4,gemini,9,Arson028_x264.mp4,incendios_provocados,incendios,0.9,True,Arson028_x264_20260605_002638_68241a,2026-06-05T00:27:00.015020-05:00
+n9_lot_04,4,gemini,9,Arson029_x264.mp4,incendios_provocados,incendios,0.95,True,Arson029_x264_20260605_002702_c685ee,2026-06-05T00:27:22.109970-05:00
+n9_lot_04,4,gemini,9,Arson030_x264.mp4,incendios_provocados,incendios,0.9,True,Arson030_x264_20260605_002724_65ffb6,2026-06-05T00:27:44.199593-05:00
+n9_lot_04,4,gemini,9,Arson031_x264.mp4,incendios_provocados,incendios,0.95,True,Arson031_x264_20260605_002746_122237,2026-06-05T00:28:05.773807-05:00
+n9_lot_04,4,gemini,9,Arson032_x264.mp4,incendios_provocados,incendios,0.95,True,Arson032_x264_20260605_002807_cbe294,2026-06-05T00:28:31.331727-05:00
+n9_lot_04,4,gemini,9,Arson034_x264.mp4,incendios_provocados,sin incidentes catalogizados,0.95,False,Arson034_x264_20260605_002833_178d36,2026-06-05T00:28:54.473982-05:00
+n9_lot_04,4,gemini,9,Arson034_x264.mp4,,incidentes peatonales,0.85,False,Arson034_x264_20260609_114930_0f558e,2026-06-09T11:50:01.260400-05:00
+n9_lot_04,4,gemini,9,Arson035_x264.mp4,incendios_provocados,incendios,0.95,True,Arson035_x264_20260605_002856_de6623,2026-06-05T00:29:17.293421-05:00
+n9_lot_04,4,gemini,9,Arson036_x264.mp4,incendios_provocados,incendios,0.98,True,Arson036_x264_20260605_002919_219d01,2026-06-05T00:29:39.620527-05:00
+n9_lot_04,4,gemini,9,Arson037_x264.mp4,incendios_provocados,incendios,0.95,True,Arson037_x264_20260605_002941_762b4b,2026-06-05T00:30:02.971802-05:00
+n9_lot_04,4,gemini,9,Arson038_x264.mp4,incendios_provocados,incendios,0.95,True,Arson038_x264_20260605_003035_1968f2,2026-06-05T00:30:57.306462-05:00
+n9_lot_04,4,gemini,9,Arson039_x264.mp4,incendios_provocados,incendios,0.98,True,Arson039_x264_20260605_003059_931d50,2026-06-05T00:31:20.466680-05:00
+n9_lot_04,4,gemini,9,Arson040_x264.mp4,incendios_provocados,incendios,0.95,True,Arson040_x264_20260605_003122_8b295e,2026-06-05T00:32:06.455110-05:00
+n9_lot_04,4,gemini,9,Arson041_x264.mp4,incendios_provocados,incendios,0.98,True,Arson041_x264_20260605_003208_42517e,2026-06-05T00:32:28.141442-05:00
+n9_lot_04,4,gemini,9,Arson042_x264.mp4,incendios_provocados,incendios,0.98,True,Arson042_x264_20260605_003230_3a01c1,2026-06-05T00:32:51.110870-05:00
+n9_lot_04,4,gemini,9,Arson044_x264.mp4,incendios_provocados,incendios,0.95,True,Arson044_x264_20260605_003253_bfca7f,2026-06-05T00:33:14.917328-05:00
+n9_lot_04,4,gemini,9,Arson045_x264.mp4,incendios_provocados,incendios,0.95,True,Arson045_x264_20260605_003317_f7ff35,2026-06-05T00:33:38.792738-05:00
+n9_lot_04,4,gemini,9,Arson046_x264.mp4,,incendios,0.85,True,Arson046_x264_20260609_115003_9e7f76,2026-06-09T11:50:23.323943-05:00
+n9_lot_04,4,gemini,9,Arson046_x264.mp4,incendios_provocados,sin incidentes catalogizados,0.99,False,Arson046_x264_20260605_003340_7818b0,2026-06-05T00:33:59.523455-05:00
+n9_lot_04,4,gemini,9,Arson047_x264.mp4,incendios_provocados,sin incidentes catalogizados,0.95,False,Arson047_x264_20260605_003401_a8e411,2026-06-05T00:34:21.498702-05:00
+n9_lot_04,4,gemini,9,Arson047_x264.mp4,,incendios,0.85,True,Arson047_x264_20260609_115025_91f9ac,2026-06-09T11:50:49.211527-05:00
+n9_lot_04,4,gemini,9,Arson048_x264.mp4,incendios_provocados,incendios,0.99,True,Arson048_x264_20260605_003423_577eae,2026-06-05T00:34:45.598586-05:00
+n9_lot_04,4,gemini,9,Arson049_x264.mp4,incendios_provocados,incendios,0.95,True,Arson049_x264_20260605_003447_51bb47,2026-06-05T00:35:12.265722-05:00
+n9_lot_04,4,gemini,9,Arson050_x264.mp4,incendios_provocados,incendios,0.95,True,Arson050_x264_20260605_003514_25b04b,2026-06-05T00:35:37.293537-05:00
+n9_lot_04,4,gemini,9,Arson051_x264.mp4,incendios_provocados,incendios,0.95,True,Arson051_x264_20260605_003539_38c556,2026-06-05T00:36:01.180302-05:00
+n9_lot_04,4,gemini,9,Arson052_x264.mp4,incendios_provocados,incendios,0.95,True,Arson052_x264_20260605_003603_2e0fa4,2026-06-05T00:36:25.015286-05:00
+n9_lot_04,4,gemini,9,Arson053_x264.mp4,incendios_provocados,incendios,0.95,True,Arson053_x264_20260605_003627_46da2a,2026-06-05T00:36:48.812209-05:00
+n9_lot_04,4,gemini,9,Fighting002_x264.mp4,peleas,incidentes peatonales,0.9,True,Fighting002_x264_20260605_003720_d0b0f7,2026-06-05T00:37:39.431987-05:00
+n9_lot_04,4,gemini,9,Fighting003_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting003_x264_20260605_003741_428f51,2026-06-05T00:38:04.169350-05:00
+n9_lot_04,4,gemini,9,Fighting004_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting004_x264_20260605_003806_bac88d,2026-06-05T00:38:24.708642-05:00
+n9_lot_04,4,gemini,9,Fighting005_x264.mp4,peleas,sin incidentes catalogizados,0.95,False,Fighting005_x264_20260605_003826_0534a8,2026-06-05T00:38:47.074193-05:00
+n9_lot_04,4,gemini,9,Fighting005_x264.mp4,,incidentes peatonales,0.85,True,Fighting005_x264_20260609_115051_4b050b,2026-06-09T11:51:14.849982-05:00
+n9_lot_04,4,gemini,9,Fighting006_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting006_x264_20260605_003849_429706,2026-06-05T00:39:12.787693-05:00
+n9_lot_04,4,gemini,9,Fighting007_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting007_x264_20260605_003914_7fb0b9,2026-06-05T00:39:39.056359-05:00
+n9_lot_04,4,gemini,9,Fighting008_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting008_x264_20260605_003941_a4f408,2026-06-05T00:40:03.722475-05:00
+n9_lot_04,4,gemini,9,Fighting009_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting009_x264_20260605_004005_d65400,2026-06-05T00:40:29.257448-05:00
+n9_lot_04,4,gemini,9,Fighting010_x264.mp4,peleas,incidentes peatonales,0.9,True,Fighting010_x264_20260605_004031_e0cd3b,2026-06-05T00:40:52.465323-05:00
+n9_lot_04,4,gemini,9,Fighting011_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting011_x264_20260605_004054_c19f6b,2026-06-05T00:41:15.978922-05:00
+n9_lot_04,4,gemini,9,Fighting012_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting012_x264_20260605_004118_f445f5,2026-06-05T00:41:40.179711-05:00
+n9_lot_04,4,gemini,9,Fighting013_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting013_x264_20260605_004142_452a1a,2026-06-05T00:42:03.972149-05:00
+n9_lot_04,4,gemini,9,Fighting014_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting014_x264_20260605_004206_713fec,2026-06-05T00:42:25.758955-05:00
+n9_lot_04,4,gemini,9,Fighting015_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting015_x264_20260605_004227_e31d43,2026-06-05T00:42:50.721241-05:00
+n9_lot_04,4,gemini,9,Fighting016_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting016_x264_20260605_004252_1b1f6b,2026-06-05T00:43:16.081903-05:00
+n9_lot_04,4,gemini,9,Fighting017_x264.mp4,,accidentes de transito,0.95,False,Fighting017_x264_20260609_115116_99b013,2026-06-09T11:51:36.945525-05:00
+n9_lot_04,4,gemini,9,Fighting017_x264.mp4,peleas,sin incidentes catalogizados,0.95,False,Fighting017_x264_20260605_004348_300ad6,2026-06-05T00:44:11.561706-05:00
+n9_lot_04,4,gemini,9,Fighting018_x264.mp4,peleas,incidentes peatonales,0.9,True,Fighting018_x264_20260605_004413_b3aa90,2026-06-05T00:44:35.279875-05:00
+n9_lot_04,4,gemini,9,Fighting019_x264.mp4,peleas,incidentes peatonales,0.92,True,Fighting019_x264_20260605_004437_ecfa2c,2026-06-05T00:44:58.270780-05:00
+n9_lot_04,4,gemini,9,Fighting020_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting020_x264_20260605_004500_f18b19,2026-06-05T00:45:22.532168-05:00
+n9_lot_04,4,gemini,9,Fighting021_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting021_x264_20260605_004524_f8c2bf,2026-06-05T00:45:46.591645-05:00
+n9_lot_04,4,gemini,9,Fighting022_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting022_x264_20260605_004548_632799,2026-06-05T00:46:11.666255-05:00
+n9_lot_04,4,gemini,9,Fighting023_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting023_x264_20260605_004613_c6d8bf,2026-06-05T00:46:36.171615-05:00
+n9_lot_04,4,gemini,9,Fighting024_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting024_x264_20260605_004638_051c5a,2026-06-05T00:47:00.963821-05:00
+n9_lot_04,4,gemini,9,Fighting025_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting025_x264_20260605_004703_993409,2026-06-05T00:47:27.493918-05:00
+n9_lot_04,4,gemini,9,Fighting026_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting026_x264_20260605_004729_53b65c,2026-06-05T00:47:50.973803-05:00
+n9_lot_04,4,gemini,9,Fighting027_x264.mp4,peleas,incidentes peatonales,0.9,True,Fighting027_x264_20260605_004753_6fd43f,2026-06-05T00:48:17.845865-05:00
+n9_lot_04,4,gemini,9,Fighting028_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting028_x264_20260605_004820_296e06,2026-06-05T00:48:59.743693-05:00
+n9_lot_04,4,gemini,9,Fighting029_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting029_x264_20260605_004902_b24aa5,2026-06-05T00:54:10.282915-05:00
+n9_lot_04,4,gemini,9,Fighting030_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting030_x264_20260606_144857_32b380,2026-06-06T14:49:27.155445-05:00
+n9_lot_04,4,gemini,9,Fighting031_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting031_x264_20260606_144929_9017ec,2026-06-06T14:49:52.818590-05:00
+n9_lot_04,4,gemini,9,Fighting032_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting032_x264_20260606_145025_0586dd,2026-06-06T14:50:46.288953-05:00
+n9_lot_04,4,gemini,9,Fighting033_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting033_x264_20260606_145048_d1ea70,2026-06-06T14:51:13.490134-05:00
+n9_lot_04,4,gemini,9,Fighting034_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting034_x264_20260606_145115_67f64f,2026-06-06T14:51:37.431246-05:00
+n9_lot_04,4,gemini,9,Fighting035_x264.mp4,peleas,incidentes peatonales,0.92,True,Fighting035_x264_20260606_145139_ae6d49,2026-06-06T14:51:59.873248-05:00
+n9_lot_04,4,gemini,9,Fighting036_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting036_x264_20260606_145202_ddb257,2026-06-06T14:52:24.032789-05:00
+n9_lot_04,4,gemini,9,Fighting037_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting037_x264_20260606_145226_59e0ec,2026-06-06T14:52:50.979095-05:00
+n9_lot_04,4,gemini,9,Fighting038_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting038_x264_20260606_145253_d09934,2026-06-06T14:53:17.168651-05:00
+n9_lot_04,4,gemini,9,Fighting039_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting039_x264_20260606_145319_bb916a,2026-06-06T14:53:42.396363-05:00
+n9_lot_04,4,gemini,9,Fighting040_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting040_x264_20260606_145344_3aa0c0,2026-06-06T14:54:07.666624-05:00
+n9_lot_04,4,gemini,9,Fighting041_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting041_x264_20260606_145409_9d2cbb,2026-06-06T14:54:32.465445-05:00
+n9_lot_04,4,gemini,9,Fighting042_x264.mp4,peleas,incidentes peatonales,0.9,True,Fighting042_x264_20260606_145434_758654,2026-06-06T14:54:52.077500-05:00
+n9_lot_04,4,gemini,9,Fighting043_x264.mp4,peleas,incidentes peatonales,0.85,True,Fighting043_x264_20260606_145454_af2abe,2026-06-06T14:55:20.902785-05:00
+n9_lot_04,4,gemini,9,Fighting044_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting044_x264_20260606_145523_162010,2026-06-06T14:55:43.002170-05:00
+n9_lot_04,4,gemini,9,Fighting045_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting045_x264_20260606_145545_52f57c,2026-06-06T14:56:08.022839-05:00
+n9_lot_04,4,gemini,9,Fighting046_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting046_x264_20260606_145610_0f62d0,2026-06-06T14:56:33.246758-05:00
+n9_lot_04,4,gemini,9,Fighting047_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting047_x264_20260606_145705_3e4f3f,2026-06-06T14:57:28.900991-05:00
+n9_lot_04,4,gemini,9,Fighting048_x264.mp4,peleas,incidentes peatonales,0.92,True,Fighting048_x264_20260606_145731_164532,2026-06-06T14:57:55.307502-05:00
+n9_lot_04,4,gemini,9,Fighting049_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting049_x264_20260606_145757_a215fb,2026-06-06T14:58:19.961915-05:00
+n9_lot_04,4,gemini,9,Fighting050_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting050_x264_20260606_145822_64cad1,2026-06-06T14:58:46.779379-05:00
+n9_lot_04,4,gemini,9,Fighting051_x264.mp4,peleas,incidentes peatonales,0.95,True,Fighting051_x264_20260606_145849_bcfc73,2026-06-06T14:59:12.915834-05:00
+n9_lot_04,4,gemini,9,Robbery001_x264.mp4,robos,incidentes peatonales,0.9,True,Robbery001_x264_20260606_145915_9288c7,2026-06-06T14:59:38.482210-05:00
+n9_lot_04,4,gemini,9,Robbery002_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery002_x264_20260606_145940_a95039,2026-06-06T15:00:01.175142-05:00
+n9_lot_04,4,gemini,9,Robbery003_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery003_x264_20260606_150003_561a90,2026-06-06T15:00:23.986911-05:00
+n9_lot_04,4,gemini,9,Robbery004_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery004_x264_20260606_150026_3795d5,2026-06-06T15:00:50.938025-05:00
+n9_lot_04,4,gemini,9,Robbery005_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery005_x264_20260606_150053_965539,2026-06-06T15:01:13.637428-05:00
+n9_lot_04,4,gemini,9,Robbery006_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery006_x264_20260606_150115_5f5314,2026-06-06T15:01:37.152529-05:00
+n9_lot_04,4,gemini,9,Robbery007_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery007_x264_20260606_150139_7a3931,2026-06-06T15:02:01.092608-05:00
+n9_lot_04,4,gemini,9,Robbery008_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery008_x264_20260606_150203_7f82f0,2026-06-06T15:02:25.153039-05:00
+n9_lot_04,4,gemini,9,Robbery009_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery009_x264_20260606_150227_04d9f5,2026-06-06T15:02:50.277380-05:00
+n9_lot_04,4,gemini,9,Robbery010_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery010_x264_20260606_150252_41ea46,2026-06-06T15:03:16.496782-05:00
+n9_lot_04,4,gemini,9,Robbery011_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery011_x264_20260606_150348_219be4,2026-06-06T15:04:13.484241-05:00
+n9_lot_04,4,gemini,9,Robbery012_x264.mp4,,incidentes peatonales,0.95,True,Robbery012_x264_20260609_115138_94410c,2026-06-09T11:51:59.712841-05:00
+n9_lot_04,4,gemini,9,Robbery012_x264.mp4,robos,sin incidentes catalogizados,0.95,False,Robbery012_x264_20260606_150415_7d471b,2026-06-06T15:04:38.849199-05:00
+n9_lot_04,4,gemini,9,Robbery013_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery013_x264_20260606_150441_da20d7,2026-06-06T15:05:02.583266-05:00
+n9_lot_04,4,gemini,9,Robbery014_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery014_x264_20260606_150504_097400,2026-06-06T15:05:28.007015-05:00
+n9_lot_04,4,gemini,9,Robbery015_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery015_x264_20260606_150530_0bd34a,2026-06-06T15:05:52.933543-05:00
+n9_lot_04,4,gemini,9,Robbery016_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery016_x264_20260606_150555_63379f,2026-06-06T15:06:16.569947-05:00
+n9_lot_04,4,gemini,9,Robbery017_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery017_x264_20260606_150618_707e5b,2026-06-06T15:06:43.704193-05:00
+n9_lot_04,4,gemini,9,Robbery018_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery018_x264_20260606_150645_86c986,2026-06-06T15:07:08.337937-05:00
+n9_lot_04,4,gemini,9,Robbery019_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery019_x264_20260606_150710_077651,2026-06-06T15:07:31.336851-05:00
+n9_lot_04,4,gemini,9,Robbery020_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery020_x264_20260606_150733_d61dd9,2026-06-06T15:07:56.619991-05:00
+n9_lot_04,4,gemini,9,Robbery021_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery021_x264_20260606_150758_c2bef5,2026-06-06T15:08:19.572178-05:00
+n9_lot_04,4,gemini,9,Robbery022_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery022_x264_20260606_150821_d76cd4,2026-06-06T15:08:45.794668-05:00
+n9_lot_04,4,gemini,9,Robbery023_x264.mp4,robos,incidentes peatonales,0.98,True,Robbery023_x264_20260606_150847_0eedb4,2026-06-06T15:09:12.006460-05:00
+n9_lot_04,4,gemini,9,Robbery024_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery024_x264_20260606_150914_39a2b4,2026-06-06T15:09:35.999162-05:00
+n9_lot_04,4,gemini,9,Robbery025_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery025_x264_20260606_150938_6de064,2026-06-06T15:10:00.442095-05:00
+n9_lot_04,4,gemini,9,Robbery026_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery026_x264_20260606_151032_0ce51d,2026-06-06T15:10:56.906955-05:00
+n9_lot_04,4,gemini,9,Robbery027_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery027_x264_20260606_151059_7f3bf9,2026-06-06T15:11:16.841486-05:00
+n9_lot_04,4,gemini,9,Robbery028_x264.mp4,robos,incidentes peatonales,0.98,True,Robbery028_x264_20260606_151119_3660d8,2026-06-06T15:11:43.920014-05:00
+n9_lot_04,4,gemini,9,Robbery029_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery029_x264_20260606_151146_6deb9a,2026-06-06T15:12:06.736550-05:00
+n9_lot_04,4,gemini,9,Robbery030_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery030_x264_20260606_151209_1cd089,2026-06-06T15:12:28.954883-05:00
+n9_lot_04,4,gemini,9,Robbery031_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery031_x264_20260606_151231_e67a9b,2026-06-06T15:12:55.936449-05:00
+n9_lot_04,4,gemini,9,Robbery032_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery032_x264_20260606_151258_e1a92f,2026-06-06T15:13:18.849243-05:00
+n9_lot_04,4,gemini,9,Robbery033_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery033_x264_20260606_151321_70d08d,2026-06-06T15:13:42.061500-05:00
+n9_lot_04,4,gemini,9,Robbery034_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery034_x264_20260606_151344_2854df,2026-06-06T15:14:08.275039-05:00
+n9_lot_04,4,gemini,9,Robbery035_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery035_x264_20260606_151410_fca548,2026-06-06T15:14:29.813343-05:00
+n9_lot_04,4,gemini,9,Robbery036_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery036_x264_20260606_151431_8bf652,2026-06-06T15:14:57.993667-05:00
+n9_lot_04,4,gemini,9,Robbery037_x264.mp4,robos,incidentes peatonales,0.9,True,Robbery037_x264_20260606_151500_787a2a,2026-06-06T15:15:22.224446-05:00
+n9_lot_04,4,gemini,9,Robbery038_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery038_x264_20260606_151524_28b8da,2026-06-06T15:15:48.743872-05:00
+n9_lot_04,4,gemini,9,Robbery039_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery039_x264_20260606_151551_1a050c,2026-06-06T15:16:11.751451-05:00
+n9_lot_04,4,gemini,9,Robbery040_x264.mp4,,incidentes peatonales,0.85,True,Robbery040_x264_20260609_115201_f00c73,2026-06-09T11:52:32.064069-05:00
+n9_lot_04,4,gemini,9,Robbery040_x264.mp4,robos,sin incidentes catalogizados,0.95,False,Robbery040_x264_20260606_151613_901ae8,2026-06-06T15:16:33.786884-05:00
+n9_lot_04,4,gemini,9,Robbery041_x264.mp4,robos,incidentes peatonales,0.98,True,Robbery041_x264_20260606_151705_19916c,2026-06-06T15:17:27.520416-05:00
+n9_lot_04,4,gemini,9,Robbery042_x264.mp4,robos,incidentes peatonales,0.9,True,Robbery042_x264_20260606_151729_c294ed,2026-06-06T15:17:47.907959-05:00
+n9_lot_04,4,gemini,9,Robbery043_x264.mp4,robos,incidentes peatonales,0.9,True,Robbery043_x264_20260606_151750_1d0651,2026-06-06T15:18:09.920024-05:00
+n9_lot_04,4,gemini,9,Robbery044_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery044_x264_20260606_151812_2346b4,2026-06-06T15:18:36.830418-05:00
+n9_lot_04,4,gemini,9,Robbery045_x264.mp4,robos,incidentes peatonales,0.9,True,Robbery045_x264_20260606_151839_716f09,2026-06-06T15:19:13.615418-05:00
+n9_lot_04,4,gemini,9,Robbery046_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery046_x264_20260606_151915_290df9,2026-06-06T15:19:36.161578-05:00
+n9_lot_04,4,gemini,9,Robbery047_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery047_x264_20260606_151938_f40725,2026-06-06T15:19:59.944469-05:00
+n9_lot_04,4,gemini,9,Robbery048_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery048_x264_20260606_152002_796702,2026-06-06T15:20:24.799036-05:00
+n9_lot_04,4,gemini,9,Robbery049_x264.mp4,robos,incidentes peatonales,0.95,True,Robbery049_x264_20260606_152027_0364c4,2026-06-06T15:20:44.504923-05:00
+n9_lot_04,4,gemini,9,Robbery050_x264.mp4,robos,incidentes peatonales,0.85,True,Robbery050_x264_20260606_152046_851b6f,2026-06-06T15:21:06.924695-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_003_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_003_x264_20260606_152109_4c91a4,2026-06-06T15:21:28.766713-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_006_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_006_x264_20260606_152131_337898,2026-06-06T15:21:52.967689-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_010_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_010_x264_20260606_152155_75b261,2026-06-06T15:22:10.957426-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_014_x264.mp4,sin_incidentes,incidentes peatonales,0.95,False,Normal_Videos_014_x264_20260606_152213_807d99,2026-06-06T15:22:35.773719-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_014_x264.mp4,,sin incidentes catalogizados,0.95,True,Normal_Videos_014_x264_20260609_115304_7ad494,2026-06-09T11:53:25.423609-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_015_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_015_x264_20260606_152237_e56e89,2026-06-06T15:22:59.229326-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_018_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.98,True,Normal_Videos_018_x264_20260606_152331_5d7abb,2026-06-06T15:23:52.915402-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_019_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_019_x264_20260606_152355_3815fc,2026-06-06T15:24:15.254696-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_024_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_024_x264_20260606_152417_1a99d5,2026-06-06T15:24:34.736814-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_025_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_025_x264_20260606_152436_0f119a,2026-06-06T15:24:54.604820-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_027_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_027_x264_20260606_152456_a642fe,2026-06-06T15:25:14.364506-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_033_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_033_x264_20260606_152516_602ae5,2026-06-06T15:25:35.649476-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_034_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_034_x264_20260606_152537_89ad5a,2026-06-06T15:25:57.670558-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_041_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_041_x264_20260606_152559_4350cf,2026-06-06T15:26:21.187793-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_042_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_042_x264_20260606_152623_d302fa,2026-06-06T15:26:42.555473-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_048_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_048_x264_20260606_152644_1d123f,2026-06-06T15:27:02.351265-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_050_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_050_x264_20260606_152704_8849b8,2026-06-06T15:27:25.421151-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_051_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_051_x264_20260606_152727_cf664f,2026-06-06T15:27:50.936772-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_056_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_056_x264_20260606_152753_5c8e82,2026-06-06T15:28:10.769359-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_059_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_059_x264_20260606_152813_440f25,2026-06-06T15:28:36.688753-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_063_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_063_x264_20260606_152838_b2dc8f,2026-06-06T15:29:00.295520-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_067_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_067_x264_20260606_152932_c7f7e2,2026-06-06T15:29:50.275388-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_070_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_070_x264_20260606_152952_5bee1e,2026-06-06T15:30:12.408287-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_100_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_100_x264_20260606_153014_7dc185,2026-06-06T15:30:34.157689-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_129_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_129_x264_20260606_153036_544e8f,2026-06-06T15:30:57.789515-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_150_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_150_x264_20260606_153059_f47184,2026-06-06T15:31:20.106425-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_168_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_168_x264_20260606_153122_976d5d,2026-06-06T15:31:42.656941-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_175_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_175_x264_20260606_153144_631a8f,2026-06-06T15:32:04.942333-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_182_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_182_x264_20260606_153207_5af006,2026-06-06T15:32:25.312273-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_189_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_189_x264_20260606_153227_adacf9,2026-06-06T15:32:51.366730-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_196_x264.mp4,,incidentes peatonales,0.95,False,Normal_Videos_196_x264_20260609_115327_949718,2026-06-09T11:53:45.847404-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_196_x264.mp4,sin_incidentes,incidentes peatonales,0.9,False,Normal_Videos_196_x264_20260606_153253_c7f11d,2026-06-06T15:33:14.083680-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_203_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_203_x264_20260606_153316_081658,2026-06-06T15:33:36.375792-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_210_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_210_x264_20260606_153338_1b2969,2026-06-06T15:33:59.602549-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_217_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_217_x264_20260606_153401_eeb321,2026-06-06T15:34:15.727543-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_224_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_224_x264_20260606_153417_ef0fd6,2026-06-06T15:34:33.207944-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_246_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_246_x264_20260606_153435_46e973,2026-06-06T15:34:56.284975-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_247_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_247_x264_20260606_153528_78fdcd,2026-06-06T15:35:48.933027-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_248_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_248_x264_20260606_153551_4b013b,2026-06-06T15:36:09.722526-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_251_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_251_x264_20260606_153611_62d6b1,2026-06-06T15:36:31.448175-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_289_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_289_x264_20260606_153633_33a04a,2026-06-06T15:36:54.372238-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_310_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_310_x264_20260606_153656_170709,2026-06-06T15:37:15.437496-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_312_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_312_x264_20260606_153717_e94891,2026-06-06T15:37:37.530951-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_317_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_317_x264_20260606_153739_7fa90e,2026-06-06T15:37:57.282149-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_345_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.98,True,Normal_Videos_345_x264_20260606_153759_158f5e,2026-06-06T15:38:21.982317-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_352_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_352_x264_20260606_153824_b155b0,2026-06-06T15:38:43.986417-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_360_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_360_x264_20260606_153846_08efad,2026-06-06T15:39:05.585217-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_365_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_365_x264_20260606_153907_5f4a3e,2026-06-06T15:39:27.060107-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_401_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_401_x264_20260606_153929_407f6c,2026-06-06T15:39:48.886137-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_417_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_417_x264_20260606_153951_81f5da,2026-06-06T15:40:12.411302-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_439_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.99,True,Normal_Videos_439_x264_20260606_154014_a58445,2026-06-06T15:40:31.946604-05:00
+n9_lot_04,4,gemini,9,Normal_Videos_452_x264.mp4,sin_incidentes,sin incidentes catalogizados,0.95,True,Normal_Videos_452_x264_20260606_154034_ee40cf,2026-06-06T15:40:55.529116-05:00

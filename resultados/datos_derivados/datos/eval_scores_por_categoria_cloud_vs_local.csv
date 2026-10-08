@@ -1,0 +1,5 @@
+category_slug,cloud_score_mean,local_score_mean,cloud_taxonomy_acc,local_taxonomy_acc,n
+accidentes_transito,6.7,3.1466666666666665,0.8,0.6,150
+incendios,8.18,3.16,0.8,0.3,150
+incidentes_peatonales,7.517777777777778,3.526666666666667,1.0,0.6333333333333333,450
+sin_incidentes_catalogizados,8.8,5.866666666666666,1.0,1.0,150

@@ -1,0 +1,36 @@
+{
+  "total_clips": 4606,
+  "successful_clips": 4576,
+  "failed_clips": 30,
+  "total_lotes": 21,
+  "lotes_completos": 6,
+  "global_accuracy": 0.4895,
+  "global_f1_macro": 0.562,
+  "categoria_distribucion": {
+    "incidentes_peatonales": 2488,
+    "accidentes_transito": 950,
+    "incendios": 838,
+    "sin_incidentes": 300
+  },
+  "modelo_distribucion": {
+    "gemini_cloud": 3287,
+    "qwen_local": 1289
+  },
+  "n_distribucion": {
+    "6": 1883,
+    "9": 1593,
+    "3": 1100
+  },
+  "estrategia_distribucion": {
+    "dense_optical_flow_farneback": 4576
+  },
+  "columnas_faltantes": {
+    "tokens_entrada": 4606,
+    "tokens_salida": 4606,
+    "fps": 0,
+    "duracion_sec": 0,
+    "resolucion": 4606,
+    "motion_score_promedio": 0
+  },
+  "semantic_scores_disponibles": false
+}

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación — Guardia TIC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container container--eval">
+        <div class="eval-header" id="evalHeader" style="display:none;">
+            <div class="evaluator-info">
+                <strong id="evalCode"></strong> · <span id="groupName"></span>
+            </div>
+            <div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" id="progressBar"></div>
+                </div>
+                <div class="progress-text" id="progressText">0 / 10</div>
+            </div>
+        </div>
+
+        <div class="loading" id="loadingState">
+            <div class="spinner"></div>
+            <p>Cargando evaluación…</p>
+        </div>
+
+        <div id="evalContent" style="display:none;">
+            <div class="eval-card">
+                <div class="video-header">
+                    <div>
+                        <div class="video-label-tag" id="videoLabelTag">Video</div>
+                        <div class="video-title" id="videoTitle"></div>
+                    </div>
+                </div>
+
+                <div class="video-player-section" id="videoPlayerSection">
+                    <video id="videoPlayer" controls preload="metadata" playsinline>
+                        <source id="videoSource" src="" type="video/mp4">
+                    </video>
+                </div>
+
+                <p class="eval-instruction" id="rubricInstruction">
+                    Califique cada descripción considerando de forma integral la interpretación semántica completa del evento observado en el video (antes, durante y después).
+                </p>
+
+                <div class="dual-compare">
+                    <section class="compare-panel" aria-labelledby="desc1Title">
+                        <header class="compare-panel__head">
+                            <h3 class="compare-panel__title" id="desc1Title">Descripción 1</h3>
+                        </header>
+                        <div class="compare-panel__body">
+                            <div class="narrative-phase before">
+                                <div class="phase-label">Antes</div>
+                                <div class="phase-text" id="d1Before"></div>
+                            </div>
+                            <div class="narrative-phase during">
+                                <div class="phase-label">Durante</div>
+                                <div class="phase-text" id="d1During"></div>
+                            </div>
+                            <div class="narrative-phase after">
+                                <div class="phase-label">Después</div>
+                                <div class="phase-text" id="d1After"></div>
+                            </div>
+                        </div>
+                        <div class="compare-panel__rating">
+                            <div class="compare-panel__rating-label">Calificación integral (1–10)</div>
+                            <div class="rating-scale" id="ratingScale1" data-target="1"></div>
+                        </div>
+                    </section>
+
+                    <section class="compare-panel" aria-labelledby="desc2Title">
+                        <header class="compare-panel__head">
+                            <h3 class="compare-panel__title" id="desc2Title">Descripción 2</h3>
+                        </header>
+                        <div class="compare-panel__body">
+                            <div class="narrative-phase before">
+                                <div class="phase-label">Antes</div>
+                                <div class="phase-text" id="d2Before"></div>
+                            </div>
+                            <div class="narrative-phase during">
+                                <div class="phase-label">Durante</div>
+                                <div class="phase-text" id="d2During"></div>
+                            </div>
+                            <div class="narrative-phase after">
+                                <div class="phase-label">Después</div>
+                                <div class="phase-text" id="d2After"></div>
+                            </div>
+                        </div>
+                        <div class="compare-panel__rating">
+                            <div class="compare-panel__rating-label">Calificación integral (1–10)</div>
+                            <div class="rating-scale" id="ratingScale2" data-target="2"></div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="rating-submit">
+                    <button class="btn-confirm" id="btnConfirm" disabled>Confirmar calificaciones</button>
+                    <div class="confirmed-badge" id="confirmedBadge">Calificaciones confirmadas</div>
+                </div>
+            </div>
+
+            <div class="eval-nav">
+                <button class="btn-nav" id="btnPrev" disabled>&larr; Anterior</button>
+                <span class="order-indicator" id="orderIndicator"></span>
+                <button class="btn-nav" id="btnNext">Siguiente &rarr;</button>
+            </div>
+        </div>
+
+        <div class="completion-card" id="completionCard" style="display:none;">
+            <h2>Evaluación completada</h2>
+            <p>Has calificado todos los videos asignados. Gracias por tu participación.</p>
+        </div>
+    </div>
+
+    <script>
+        const state = {
+            evaluatorId: null,
+            lockedGroup: null,
+            evaluatorCode: '',
+            groupName: '',
+            currentOrder: 1,
+            totalAssigned: 10,
+            completed: 0,
+            scores: { 1: null, 2: null },
+            currentData: null,
+            submitting: false,
+        };
+
+        const $ = (id) => document.getElementById(id);
+
+        function lockedHeaders() {
+            const h = { 'Content-Type': 'application/json' };
+            if (state.lockedGroup) h['X-Locked-Group'] = String(state.lockedGroup);
+            return h;
+        }
+
+        function buildScales() {
+            [1, 2].forEach((target) => {
+                const root = $(`ratingScale${target}`);
+                root.innerHTML = '';
+                for (let v = 1; v <= 10; v++) {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'rating-scale__btn';
+                    btn.dataset.value = v;
+                    btn.dataset.target = target;
+                    btn.textContent = v;
+                    root.appendChild(btn);
+                }
+            });
+        }
+
+        buildScales();
+
+        function fillDescription(prefix, desc) {
+            $(`${prefix}Before`).textContent = desc?.before || '—';
+            $(`${prefix}During`).textContent = desc?.during || '—';
+            $(`${prefix}After`).textContent = desc?.after || '—';
+        }
+
+        function bothScoresSelected() {
+            return state.scores[1] !== null && state.scores[2] !== null;
+        }
+
+        function clearEvalSession() {
+            ['evaluator_id', 'evaluator_code', 'group_name', 'group_code', 'locked_group']
+                .forEach((k) => sessionStorage.removeItem(k));
+        }
+
+        function groupLoginPath() {
+            if (state.lockedGroup) return `/eval/g${state.lockedGroup}`;
+            const code = (sessionStorage.getItem('group_code') || 'g1').toLowerCase();
+            return `/eval/${code.startsWith('g') ? code : 'g1'}`;
+        }
+
+        function showSessionError(message) {
+            $('loadingState').style.display = 'block';
+            $('evalContent').style.display = 'none';
+            $('evalHeader').style.display = 'none';
+            $('completionCard').style.display = 'none';
+            const loginPath = groupLoginPath();
+            $('loadingState').innerHTML = `
+                <p class="error-inline">${message}</p>
+                <p style="margin-top:16px;text-align:center;">
+                    <a href="${loginPath}" class="btn btn-primary" style="display:inline-block;width:auto;padding:12px 24px;">Volver a iniciar sesión</a>
+                </p>`;
+        }
+
+        async function init() {
+            state.evaluatorId = parseInt(sessionStorage.getItem('evaluator_id'), 10);
+            state.evaluatorCode = sessionStorage.getItem('evaluator_code') || '';
+            state.groupName = sessionStorage.getItem('group_name') || '';
+            state.lockedGroup = parseInt(sessionStorage.getItem('locked_group') || '0', 10) || null;
+
+            if (!state.evaluatorId) {
+                window.location.href = '/';
+                return;
+            }
+
+            $('evalCode').textContent = state.evaluatorCode;
+            $('groupName').textContent = state.groupName;
+            sendPresence();
+
+            try {
+                const progressRes = await fetch(`/api/eval/progress/${state.evaluatorId}`, {
+                    headers: evalSessionHeaders(),
+                });
+
+                if (progressRes.status === 404) {
+                    clearEvalSession();
+                    showSessionError('Tu sesión ya no es válida. Inicia de nuevo desde el enlace de tu grupo.');
+                    return;
+                }
+                if (!progressRes.ok) {
+                    throw new Error('No se pudo cargar el progreso de evaluación.');
+                }
+
+                const progress = await progressRes.json();
+                state.totalAssigned = progress.total_assigned;
+                state.completed = progress.completed;
+
+                if (!progress.has_assignments || progress.total_assigned <= 0) {
+                    clearEvalSession();
+                    showSessionError(
+                        'No hay videos asignados para este evaluador. Vuelve a entrar desde el enlace de tu grupo.'
+                    );
+                    return;
+                }
+
+                if (progress.is_complete) {
+                    showCompletion();
+                    return;
+                }
+
+                state.currentOrder = progress.current_order || 1;
+                updateProgress();
+                await loadAssignment(state.currentOrder);
+            } catch (err) {
+                showSessionError(err.message || 'Error al iniciar la evaluación.');
+            }
+        }
+
+        function updateProgress() {
+            const pct = state.totalAssigned ? Math.round((state.completed / state.totalAssigned) * 100) : 0;
+            $('progressBar').style.width = `${pct}%`;
+            $('progressText').textContent = `${state.completed} / ${state.totalAssigned}`;
+        }
+
+        async function loadAssignment(order) {
+            $('loadingState').style.display = 'block';
+            $('evalContent').style.display = 'none';
+            $('evalHeader').style.display = 'none';
+
+            try {
+                const res = await fetch(`/api/eval/assignment/${state.evaluatorId}/${order}`, {
+                    headers: evalSessionHeaders(),
+                });
+                if (!res.ok) {
+                    if (res.status === 404) {
+                        if (state.completed >= state.totalAssigned && state.totalAssigned > 0) {
+                            showCompletion();
+                            return;
+                        }
+                        showSessionError(
+                            'No se encontró este video en tu asignación. Vuelve a iniciar sesión desde el enlace de tu grupo.'
+                        );
+                        return;
+                    }
+                    throw new Error('Error al cargar asignación');
+                }
+                const data = await res.json();
+                state.currentData = data;
+                state.currentOrder = order;
+                state.scores[1] = data.description_1_score ?? null;
+                state.scores[2] = data.description_2_score ?? null;
+                if (data.rubric_instruction) {
+                    $('rubricInstruction').textContent = data.rubric_instruction;
+                }
+                renderEvaluation(data);
+                sendPresence();
+            } catch (err) {
+                showSessionError(err.message || 'Error al cargar el video.');
+            }
+        }
+
+        function renderEvaluation(data) {
+            $('loadingState').style.display = 'none';
+            $('evalContent').style.display = 'block';
+            $('evalHeader').style.display = 'flex';
+
+            $('videoLabelTag').textContent = data.video_label || data.video_filename;
+            $('videoTitle').textContent = data.video_filename;
+
+            if (data.video_url) {
+                $('videoSource').src = data.video_url;
+                $('videoPlayer').load();
+                $('videoPlayerSection').style.display = 'block';
+            } else {
+                $('videoPlayerSection').style.display = 'none';
+            }
+
+            fillDescription('d1', data.description_1);
+            fillDescription('d2', data.description_2);
+
+            renderRatings(data.is_locked);
+            $('orderIndicator').textContent = `${data.assignment_order} de ${state.totalAssigned}`;
+            $('btnPrev').disabled = data.assignment_order <= 1;
+            $('btnNext').disabled = data.assignment_order >= state.totalAssigned;
+        }
+
+        function renderRatings(locked) {
+            document.querySelectorAll('.rating-scale__btn').forEach((btn) => {
+                const target = parseInt(btn.dataset.target, 10);
+                const val = parseInt(btn.dataset.value, 10);
+                btn.classList.toggle('is-selected', state.scores[target] === val);
+                btn.classList.toggle('is-locked', locked);
+                btn.disabled = locked;
+            });
+            if (locked) {
+                $('btnConfirm').style.display = 'none';
+                $('confirmedBadge').classList.add('visible');
+            } else {
+                $('btnConfirm').style.display = 'block';
+                $('btnConfirm').disabled = !bothScoresSelected();
+                $('btnConfirm').textContent = 'Confirmar calificaciones';
+                $('confirmedBadge').classList.remove('visible');
+            }
+        }
+
+        document.querySelectorAll('.rating-scale').forEach((root) => {
+            root.addEventListener('click', (e) => {
+                const btn = e.target.closest('.rating-scale__btn');
+                if (!btn || btn.disabled || state.currentData?.is_locked) return;
+                const target = parseInt(btn.dataset.target, 10);
+                state.scores[target] = parseInt(btn.dataset.value, 10);
+                renderRatings(false);
+            });
+        });
+
+        $('btnConfirm').addEventListener('click', async () => {
+            if (state.submitting || !bothScoresSelected() || !state.currentData) return;
+
+            state.submitting = true;
+            const btn = $('btnConfirm');
+            btn.disabled = true;
+            btn.textContent = 'Enviando…';
+
+            try {
+                const res = await fetch(`/api/eval/rate?evaluator_id=${state.evaluatorId}`, {
+                    method: 'POST',
+                    headers: lockedHeaders(),
+                    body: JSON.stringify({
+                        assignment_id: state.currentData.assignment_id,
+                        description_1_score: state.scores[1],
+                        description_2_score: state.scores[2],
+                    }),
+                });
+                if (!res.ok) {
+                    const err = await res.json();
+                    throw new Error(err.detail || 'Error al enviar');
+                }
+                const result = await res.json();
+                if (typeof result.completed === 'number') {
+                    state.completed = result.completed;
+                } else {
+                    state.completed++;
+                }
+                if (typeof result.total_assigned === 'number') {
+                    state.totalAssigned = result.total_assigned;
+                }
+                updateProgress();
+                state.currentData.is_locked = true;
+                renderRatings(true);
+
+                if (result.next_assignment_order) {
+                    setTimeout(() => loadAssignment(result.next_assignment_order), 700);
+                } else {
+                    setTimeout(showCompletion, 900);
+                }
+            } catch (err) {
+                alert(err.message);
+                btn.disabled = false;
+                btn.textContent = 'Confirmar calificaciones';
+            } finally {
+                state.submitting = false;
+            }
+        });
+
+        $('btnPrev').addEventListener('click', () => {
+            if (state.currentOrder > 1) loadAssignment(state.currentOrder - 1);
+        });
+        $('btnNext').addEventListener('click', () => {
+            if (state.currentOrder < state.totalAssigned) loadAssignment(state.currentOrder + 1);
+        });
+
+        function showCompletion() {
+            $('loadingState').style.display = 'none';
+            $('evalContent').style.display = 'none';
+            $('evalHeader').style.display = 'none';
+            $('completionCard').style.display = 'block';
+        }
+
+        function evalSessionHeaders() {
+            const h = { 'X-Eval-Session': 'rating' };
+            if (state.lockedGroup) h['X-Locked-Group'] = String(state.lockedGroup);
+            return h;
+        }
+
+        function sendPresence() {
+            if (!state.evaluatorId) return;
+            fetch(`/api/eval/presence?evaluator_id=${state.evaluatorId}`, {
+                method: 'POST',
+                headers: evalSessionHeaders(),
+            }).catch(() => {});
+        }
+
+        setInterval(sendPresence, 30000);
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') sendPresence();
+        });
+
+        init();
+    </script>
+</body>
+</html>

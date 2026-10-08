@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso por grupo — Guardia TIC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <span class="login-card__eyebrow" id="groupEyebrow">Grupo</span>
+            <h1 id="groupTitle">Evaluación semántica</h1>
+            <p id="groupDesc">Selecciona tu identificador dentro de este grupo para comenzar.</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="evalSelect">Evaluador</label>
+                    <select id="evalSelect" required>
+                        <option value="">Selecciona tu código</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" id="btnLogin">Iniciar evaluación</button>
+            </form>
+            <p class="error-msg" id="errorMsg"></p>
+        </div>
+    </div>
+    <script>
+        const GROUP_META = {
+            g1: { num: 1, title: 'G1 — Incendios', desc: 'Evaluarás 10 videos de incendios. En cada uno compararás dos descripciones del mismo evento.' },
+            g2: { num: 2, title: 'G2 — Accidentes de tránsito', desc: 'Evaluarás 10 videos de accidentes de tránsito con comparación dual por video.' },
+            g3: { num: 3, title: 'G3 — Robos', desc: 'Evaluarás 10 videos de robos con comparación dual por video.' },
+            g4: { num: 4, title: 'G4 — Peleas', desc: 'Evaluarás 10 videos de peleas con comparación dual por video.' },
+            g5: { num: 5, title: 'G5 — Disparos', desc: 'Evaluarás 10 videos de disparos con comparación dual por video.' },
+            g6: { num: 6, title: 'G6 — Sin incidentes catalogizados', desc: 'Evaluarás 10 videos sin incidentes con comparación dual por video.' },
+        };
+
+        const pathPart = window.location.pathname.split('/').filter(Boolean).pop() || '';
+        const groupCode = pathPart.toLowerCase();
+        const meta = GROUP_META[groupCode];
+
+        if (!meta) {
+            window.location.href = '/';
+        }
+
+        document.getElementById('groupEyebrow').textContent = groupCode.toUpperCase();
+        document.getElementById('groupTitle').textContent = meta.title;
+        document.getElementById('groupDesc').textContent = meta.desc;
+
+        // Evitar reutilizar un evaluator_id antiguo al volver a entrar por el link del grupo.
+        ['evaluator_id', 'evaluator_code', 'group_name', 'group_code', 'locked_group']
+            .forEach((k) => sessionStorage.removeItem(k));
+
+        const evalSelect = document.getElementById('evalSelect');
+        for (let i = 1; i <= 15; i++) {
+            const opt = document.createElement('option');
+            opt.value = i;
+            opt.textContent = `G${meta.num}E${String(i).padStart(2, '0')}`;
+            evalSelect.appendChild(opt);
+        }
+
+        function resetLoginButton() {
+            const btn = document.getElementById('btnLogin');
+            btn.disabled = false;
+            btn.textContent = 'Iniciar evaluación';
+        }
+
+        // Al volver atrás desde /evaluar el navegador restaura la página desde bfcache
+        // con el botón aún en "Verificando…"; hay que resetearlo al mostrarse de nuevo.
+        window.addEventListener('pageshow', () => {
+            resetLoginButton();
+        });
+
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('btnLogin');
+            const errorMsg = document.getElementById('errorMsg');
+            errorMsg.style.display = 'none';
+            btn.disabled = true;
+            btn.textContent = 'Verificando…';
+
+            const position = parseInt(evalSelect.value, 10);
+            if (!position) {
+                errorMsg.textContent = 'Selecciona tu evaluador.';
+                errorMsg.style.display = 'block';
+                resetLoginButton();
+                return;
+            }
+
+            try {
+                const res = await fetch('/api/eval/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-Locked-Group': String(meta.num),
+                    },
+                    body: JSON.stringify({ group_number: meta.num, evaluator_position: position }),
+                });
+                if (!res.ok) {
+                    const err = await res.json();
+                    throw new Error(err.detail || 'Error de autenticación');
+                }
+                const data = await res.json();
+                sessionStorage.setItem('evaluator_id', data.evaluator_id);
+                sessionStorage.setItem('evaluator_code', data.evaluator_code);
+                sessionStorage.setItem('group_name', data.group_name);
+                sessionStorage.setItem('group_code', data.group_code);
+                sessionStorage.setItem('locked_group', String(meta.num));
+                window.location.href = '/evaluar';
+            } catch (err) {
+                errorMsg.textContent = err.message;
+                errorMsg.style.display = 'block';
+                resetLoginButton();
+            }
+        });
+    </script>
+</body>
+</html>

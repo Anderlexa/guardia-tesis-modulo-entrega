@@ -1,0 +1,4 @@
+# Dependencias de desarrollo (tests de caracterización)
+-r requirements.txt
+-r requirements-db.txt
+pytest>=8.0,<9

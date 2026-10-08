@@ -1,0 +1,13 @@
+opencv-python
+numpy
+scipy
+matplotlib
+pillow
+fastapi
+uvicorn
+jinja2
+python-multipart
+pydantic
+python-dotenv
+httpx
+google-generativeai

@@ -1,0 +1,29 @@
+{
+  "qa_fix_at": "2026-07-10T19:53:36.316108+00:00",
+  "fixed": [
+    "G02",
+    "G05",
+    "G06",
+    "G09",
+    "G11",
+    "G15",
+    "G18",
+    "G22",
+    "G22b",
+    "G24",
+    "G24b",
+    "G25",
+    "G27"
+  ],
+  "g18_panels": [
+    "G18_resumen_variabilidad_eval",
+    "G18_narrativa_gemini_categorias",
+    "G18b_narrativa_local_categorias",
+    "G18_g1_incendios",
+    "G18_g2_transito",
+    "G18_g3_robos",
+    "G18_g4_peleas",
+    "G18_g5_disparos",
+    "G18_g6_sin_incidentes"
+  ]
+}

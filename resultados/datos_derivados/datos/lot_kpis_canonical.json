@@ -1,0 +1,4674 @@
+[
+  {
+    "batch_id": 1,
+    "experiment_id": "baseline_N3",
+    "segment": "all_rows",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v2-es-closed-catalog",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8313,
+    "f1_macro": 0.5859,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5417,
+        "f1": 0.6753,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.7241,
+        "recall": 0.84,
+        "f1": 0.7778,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.859,
+        "recall": 0.9241,
+        "f1": 0.8904,
+        "support": 145
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        7,
+        15,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        2,
+        9,
+        134,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8286,
+    "processing_time_sec_mean": 13.657,
+    "ai_analysis_sec_mean": 9.766,
+    "ai_analysis_sec_p95": 15.412,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 1,
+    "experiment_id": "baseline_N3",
+    "segment": "baseline_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v2-es-closed-catalog",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8313,
+    "f1_macro": 0.5859,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5417,
+        "f1": 0.6753,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.7241,
+        "recall": 0.84,
+        "f1": 0.7778,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.859,
+        "recall": 0.9241,
+        "f1": 0.8904,
+        "support": 145
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        7,
+        15,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        2,
+        9,
+        134,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8286,
+    "processing_time_sec_mean": 13.657,
+    "ai_analysis_sec_mean": 9.766,
+    "ai_analysis_sec_p95": 15.412,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 1,
+    "experiment_id": "baseline_N3",
+    "segment": "success_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v2-es-closed-catalog",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8313,
+    "f1_macro": 0.5859,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5417,
+        "f1": 0.6753,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.7241,
+        "recall": 0.84,
+        "f1": 0.7778,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.859,
+        "recall": 0.9241,
+        "f1": 0.8904,
+        "support": 145
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        7,
+        15,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        2,
+        9,
+        134,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8286,
+    "processing_time_sec_mean": 13.657,
+    "ai_analysis_sec_mean": 9.766,
+    "ai_analysis_sec_p95": 15.412,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 3,
+    "experiment_id": "n3_local_lot_01",
+    "segment": "all_rows",
+    "n_frames": 3,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.5867,
+    "f1_macro": 0.5179,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8571,
+        "recall": 0.24,
+        "f1": 0.375,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.4667,
+        "recall": 0.42,
+        "f1": 0.4421,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8981,
+        "recall": 0.6467,
+        "f1": 0.7519,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.3459,
+        "recall": 0.92,
+        "f1": 0.5027,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        18,
+        5,
+        15
+      ],
+      [
+        2,
+        21,
+        3,
+        24
+      ],
+      [
+        0,
+        5,
+        97,
+        48
+      ],
+      [
+        0,
+        1,
+        3,
+        46
+      ]
+    ],
+    "confianza_mean": 0.9351,
+    "processing_time_sec_mean": 16.187,
+    "ai_analysis_sec_mean": 11.233,
+    "ai_analysis_sec_p95": 12.27,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 3,
+    "experiment_id": "n3_local_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 3,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.5867,
+    "f1_macro": 0.5179,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8571,
+        "recall": 0.24,
+        "f1": 0.375,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.4667,
+        "recall": 0.42,
+        "f1": 0.4421,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8981,
+        "recall": 0.6467,
+        "f1": 0.7519,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.3459,
+        "recall": 0.92,
+        "f1": 0.5027,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        18,
+        5,
+        15
+      ],
+      [
+        2,
+        21,
+        3,
+        24
+      ],
+      [
+        0,
+        5,
+        97,
+        48
+      ],
+      [
+        0,
+        1,
+        3,
+        46
+      ]
+    ],
+    "confianza_mean": 0.9351,
+    "processing_time_sec_mean": 16.187,
+    "ai_analysis_sec_mean": 11.233,
+    "ai_analysis_sec_p95": 12.27,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 3,
+    "experiment_id": "n3_local_lot_01",
+    "segment": "success_only",
+    "n_frames": 3,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.5867,
+    "f1_macro": 0.5179,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8571,
+        "recall": 0.24,
+        "f1": 0.375,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.4667,
+        "recall": 0.42,
+        "f1": 0.4421,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8981,
+        "recall": 0.6467,
+        "f1": 0.7519,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.3459,
+        "recall": 0.92,
+        "f1": 0.5027,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        18,
+        5,
+        15
+      ],
+      [
+        2,
+        21,
+        3,
+        24
+      ],
+      [
+        0,
+        5,
+        97,
+        48
+      ],
+      [
+        0,
+        1,
+        3,
+        46
+      ]
+    ],
+    "confianza_mean": 0.9351,
+    "processing_time_sec_mean": 16.187,
+    "ai_analysis_sec_mean": 11.233,
+    "ai_analysis_sec_p95": 12.27,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 4,
+    "experiment_id": "n3_lot_01",
+    "segment": "all_rows",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.7871,
+    "f1_macro": 0.527,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8947,
+        "recall": 0.34,
+        "f1": 0.4928,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.7143,
+        "recall": 0.8,
+        "f1": 0.7547,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.7989,
+        "recall": 0.9329,
+        "f1": 0.8607,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        8,
+        25,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        2,
+        8,
+        139,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8231,
+    "processing_time_sec_mean": 12.943,
+    "ai_analysis_sec_mean": 9.338,
+    "ai_analysis_sec_p95": 14.724,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 4,
+    "experiment_id": "n3_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.7871,
+    "f1_macro": 0.527,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8947,
+        "recall": 0.34,
+        "f1": 0.4928,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.7143,
+        "recall": 0.8,
+        "f1": 0.7547,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.7989,
+        "recall": 0.9329,
+        "f1": 0.8607,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        8,
+        25,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        2,
+        8,
+        139,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8231,
+    "processing_time_sec_mean": 12.943,
+    "ai_analysis_sec_mean": 9.338,
+    "ai_analysis_sec_p95": 14.724,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 4,
+    "experiment_id": "n3_lot_01",
+    "segment": "success_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.7871,
+    "f1_macro": 0.527,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8947,
+        "recall": 0.34,
+        "f1": 0.4928,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.7143,
+        "recall": 0.8,
+        "f1": 0.7547,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.7989,
+        "recall": 0.9329,
+        "f1": 0.8607,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        8,
+        25,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        2,
+        8,
+        139,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8231,
+    "processing_time_sec_mean": 12.943,
+    "ai_analysis_sec_mean": 9.338,
+    "ai_analysis_sec_p95": 14.724,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 5,
+    "experiment_id": "n3_lot_02",
+    "segment": "all_rows",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8667,
+    "f1_macro": 0.8451,
+    "per_class": {
+      "incendios": {
+        "precision": 0.975,
+        "recall": 0.78,
+        "f1": 0.8667,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8864,
+        "recall": 0.78,
+        "f1": 0.8298,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9779,
+        "recall": 0.8867,
+        "f1": 0.9301,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.6125,
+        "recall": 0.98,
+        "f1": 0.7538,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        39,
+        2,
+        2,
+        7
+      ],
+      [
+        1,
+        39,
+        0,
+        10
+      ],
+      [
+        0,
+        3,
+        133,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9322,
+    "processing_time_sec_mean": 18.549,
+    "ai_analysis_sec_mean": 14.041,
+    "ai_analysis_sec_p95": 18.784,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 5,
+    "experiment_id": "n3_lot_02",
+    "segment": "baseline_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8667,
+    "f1_macro": 0.8451,
+    "per_class": {
+      "incendios": {
+        "precision": 0.975,
+        "recall": 0.78,
+        "f1": 0.8667,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8864,
+        "recall": 0.78,
+        "f1": 0.8298,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9779,
+        "recall": 0.8867,
+        "f1": 0.9301,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.6125,
+        "recall": 0.98,
+        "f1": 0.7538,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        39,
+        2,
+        2,
+        7
+      ],
+      [
+        1,
+        39,
+        0,
+        10
+      ],
+      [
+        0,
+        3,
+        133,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9322,
+    "processing_time_sec_mean": 18.549,
+    "ai_analysis_sec_mean": 14.041,
+    "ai_analysis_sec_p95": 18.784,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 5,
+    "experiment_id": "n3_lot_02",
+    "segment": "success_only",
+    "n_frames": 3,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8667,
+    "f1_macro": 0.8451,
+    "per_class": {
+      "incendios": {
+        "precision": 0.975,
+        "recall": 0.78,
+        "f1": 0.8667,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8864,
+        "recall": 0.78,
+        "f1": 0.8298,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9779,
+        "recall": 0.8867,
+        "f1": 0.9301,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.6125,
+        "recall": 0.98,
+        "f1": 0.7538,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        39,
+        2,
+        2,
+        7
+      ],
+      [
+        1,
+        39,
+        0,
+        10
+      ],
+      [
+        0,
+        3,
+        133,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9322,
+    "processing_time_sec_mean": 18.549,
+    "ai_analysis_sec_mean": 14.041,
+    "ai_analysis_sec_p95": 18.784,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 6,
+    "experiment_id": "n6_local_lot_01",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v4.3-ollama-two-stage",
+    "batch_status": "cancelled",
+    "total_items_expected": 137.0,
+    "clips_in_segment": 137,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.688,
+    "f1_macro": 0.4291,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "support": 30
+      },
+      "accidentes_transito": {
+        "precision": 0.7719,
+        "recall": 0.9167,
+        "f1": 0.8381,
+        "support": 48
+      },
+      "incidentes_peatonales": {
+        "precision": 0.6,
+        "recall": 0.8298,
+        "f1": 0.6964,
+        "support": 47
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        5,
+        22,
+        0
+      ],
+      [
+        0,
+        44,
+        4,
+        0
+      ],
+      [
+        0,
+        8,
+        39,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.6723,
+    "processing_time_sec_mean": 12.794,
+    "ai_analysis_sec_mean": 6.368,
+    "ai_analysis_sec_p95": 8.595,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 6,
+    "experiment_id": "n6_local_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v4.3-ollama-two-stage",
+    "batch_status": "cancelled",
+    "total_items_expected": 137.0,
+    "clips_in_segment": 137,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.688,
+    "f1_macro": 0.4291,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "support": 30
+      },
+      "accidentes_transito": {
+        "precision": 0.7719,
+        "recall": 0.9167,
+        "f1": 0.8381,
+        "support": 48
+      },
+      "incidentes_peatonales": {
+        "precision": 0.6,
+        "recall": 0.8298,
+        "f1": 0.6964,
+        "support": 47
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        5,
+        22,
+        0
+      ],
+      [
+        0,
+        44,
+        4,
+        0
+      ],
+      [
+        0,
+        8,
+        39,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.6723,
+    "processing_time_sec_mean": 12.794,
+    "ai_analysis_sec_mean": 6.368,
+    "ai_analysis_sec_p95": 8.595,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 6,
+    "experiment_id": "n6_local_lot_01",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v4.3-ollama-two-stage",
+    "batch_status": "cancelled",
+    "total_items_expected": 137.0,
+    "clips_in_segment": 137,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.688,
+    "f1_macro": 0.4291,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "support": 30
+      },
+      "accidentes_transito": {
+        "precision": 0.7719,
+        "recall": 0.9167,
+        "f1": 0.8381,
+        "support": 48
+      },
+      "incidentes_peatonales": {
+        "precision": 0.6,
+        "recall": 0.8298,
+        "f1": 0.6964,
+        "support": 47
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        5,
+        22,
+        0
+      ],
+      [
+        0,
+        44,
+        4,
+        0
+      ],
+      [
+        0,
+        8,
+        39,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.6723,
+    "processing_time_sec_mean": 12.794,
+    "ai_analysis_sec_mean": 6.368,
+    "ai_analysis_sec_p95": 8.595,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 7,
+    "experiment_id": "n6_local_lot_03",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6567,
+    "f1_macro": 0.6103,
+    "per_class": {
+      "incendios": {
+        "precision": 0.9048,
+        "recall": 0.38,
+        "f1": 0.5352,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6757,
+        "recall": 0.5,
+        "f1": 0.5747,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9138,
+        "recall": 0.7067,
+        "f1": 0.797,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.373,
+        "recall": 0.94,
+        "f1": 0.5341,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        19,
+        6,
+        7,
+        18
+      ],
+      [
+        2,
+        25,
+        2,
+        21
+      ],
+      [
+        0,
+        4,
+        106,
+        40
+      ],
+      [
+        0,
+        2,
+        1,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9378,
+    "processing_time_sec_mean": 15.182,
+    "ai_analysis_sec_mean": 10.97,
+    "ai_analysis_sec_p95": 12.17,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 7,
+    "experiment_id": "n6_local_lot_03",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6567,
+    "f1_macro": 0.6103,
+    "per_class": {
+      "incendios": {
+        "precision": 0.9048,
+        "recall": 0.38,
+        "f1": 0.5352,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6757,
+        "recall": 0.5,
+        "f1": 0.5747,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9138,
+        "recall": 0.7067,
+        "f1": 0.797,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.373,
+        "recall": 0.94,
+        "f1": 0.5341,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        19,
+        6,
+        7,
+        18
+      ],
+      [
+        2,
+        25,
+        2,
+        21
+      ],
+      [
+        0,
+        4,
+        106,
+        40
+      ],
+      [
+        0,
+        2,
+        1,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9378,
+    "processing_time_sec_mean": 15.182,
+    "ai_analysis_sec_mean": 10.97,
+    "ai_analysis_sec_p95": 12.17,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 7,
+    "experiment_id": "n6_local_lot_03",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6567,
+    "f1_macro": 0.6103,
+    "per_class": {
+      "incendios": {
+        "precision": 0.9048,
+        "recall": 0.38,
+        "f1": 0.5352,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6757,
+        "recall": 0.5,
+        "f1": 0.5747,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9138,
+        "recall": 0.7067,
+        "f1": 0.797,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.373,
+        "recall": 0.94,
+        "f1": 0.5341,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        19,
+        6,
+        7,
+        18
+      ],
+      [
+        2,
+        25,
+        2,
+        21
+      ],
+      [
+        0,
+        4,
+        106,
+        40
+      ],
+      [
+        0,
+        2,
+        1,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9378,
+    "processing_time_sec_mean": 15.182,
+    "ai_analysis_sec_mean": 10.97,
+    "ai_analysis_sec_p95": 12.17,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 8,
+    "experiment_id": "n6_lot_01",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8449,
+    "f1_macro": 0.5826,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.3913,
+        "f1": 0.5625,
+        "support": 46
+      },
+      "accidentes_transito": {
+        "precision": 0.8958,
+        "recall": 0.86,
+        "f1": 0.8776,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8156,
+        "recall": 0.9799,
+        "f1": 0.8902,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        18,
+        2,
+        26,
+        0
+      ],
+      [
+        0,
+        43,
+        7,
+        0
+      ],
+      [
+        0,
+        3,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.849,
+    "processing_time_sec_mean": 13.374,
+    "ai_analysis_sec_mean": 9.931,
+    "ai_analysis_sec_p95": 14.033,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 8,
+    "experiment_id": "n6_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8449,
+    "f1_macro": 0.5826,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.3913,
+        "f1": 0.5625,
+        "support": 46
+      },
+      "accidentes_transito": {
+        "precision": 0.8958,
+        "recall": 0.86,
+        "f1": 0.8776,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8156,
+        "recall": 0.9799,
+        "f1": 0.8902,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        18,
+        2,
+        26,
+        0
+      ],
+      [
+        0,
+        43,
+        7,
+        0
+      ],
+      [
+        0,
+        3,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.849,
+    "processing_time_sec_mean": 13.374,
+    "ai_analysis_sec_mean": 9.931,
+    "ai_analysis_sec_p95": 14.033,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 8,
+    "experiment_id": "n6_lot_01",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8449,
+    "f1_macro": 0.5826,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.3913,
+        "f1": 0.5625,
+        "support": 46
+      },
+      "accidentes_transito": {
+        "precision": 0.8958,
+        "recall": 0.86,
+        "f1": 0.8776,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8156,
+        "recall": 0.9799,
+        "f1": 0.8902,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        18,
+        2,
+        26,
+        0
+      ],
+      [
+        0,
+        43,
+        7,
+        0
+      ],
+      [
+        0,
+        3,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.849,
+    "processing_time_sec_mean": 13.374,
+    "ai_analysis_sec_mean": 9.931,
+    "ai_analysis_sec_p95": 14.033,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 9,
+    "experiment_id": "n6_lot_02",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.1-strict-catalog-evidence",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8353,
+    "f1_macro": 0.5763,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.42,
+        "f1": 0.5753,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8542,
+        "recall": 0.82,
+        "f1": 0.8367,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8202,
+        "recall": 0.9799,
+        "f1": 0.893,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        5,
+        24,
+        0
+      ],
+      [
+        1,
+        41,
+        8,
+        0
+      ],
+      [
+        1,
+        2,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8606,
+    "processing_time_sec_mean": 13.803,
+    "ai_analysis_sec_mean": 9.344,
+    "ai_analysis_sec_p95": 13.067,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 9,
+    "experiment_id": "n6_lot_02",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.1-strict-catalog-evidence",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8353,
+    "f1_macro": 0.5763,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.42,
+        "f1": 0.5753,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8542,
+        "recall": 0.82,
+        "f1": 0.8367,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8202,
+        "recall": 0.9799,
+        "f1": 0.893,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        5,
+        24,
+        0
+      ],
+      [
+        1,
+        41,
+        8,
+        0
+      ],
+      [
+        1,
+        2,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8606,
+    "processing_time_sec_mean": 13.803,
+    "ai_analysis_sec_mean": 9.344,
+    "ai_analysis_sec_p95": 13.067,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 9,
+    "experiment_id": "n6_lot_02",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.1-strict-catalog-evidence",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8353,
+    "f1_macro": 0.5763,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.42,
+        "f1": 0.5753,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8542,
+        "recall": 0.82,
+        "f1": 0.8367,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8202,
+        "recall": 0.9799,
+        "f1": 0.893,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        5,
+        24,
+        0
+      ],
+      [
+        1,
+        41,
+        8,
+        0
+      ],
+      [
+        1,
+        2,
+        146,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8606,
+    "processing_time_sec_mean": 13.803,
+    "ai_analysis_sec_mean": 9.344,
+    "ai_analysis_sec_p95": 13.067,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 10,
+    "experiment_id": "n6_lot_03",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.2-precision-disambiguation",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8636,
+    "f1_macro": 0.6065,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5778,
+        "f1": 0.7027,
+        "support": 45
+      },
+      "accidentes_transito": {
+        "precision": 0.7414,
+        "recall": 0.86,
+        "f1": 0.7963,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9032,
+        "recall": 0.9524,
+        "f1": 0.9272,
+        "support": 147
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        10,
+        9,
+        0
+      ],
+      [
+        1,
+        43,
+        6,
+        0
+      ],
+      [
+        2,
+        5,
+        140,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8524,
+    "processing_time_sec_mean": 14.939,
+    "ai_analysis_sec_mean": 9.247,
+    "ai_analysis_sec_p95": 12.868,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 10,
+    "experiment_id": "n6_lot_03",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.2-precision-disambiguation",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8636,
+    "f1_macro": 0.6065,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5778,
+        "f1": 0.7027,
+        "support": 45
+      },
+      "accidentes_transito": {
+        "precision": 0.7414,
+        "recall": 0.86,
+        "f1": 0.7963,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9032,
+        "recall": 0.9524,
+        "f1": 0.9272,
+        "support": 147
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        10,
+        9,
+        0
+      ],
+      [
+        1,
+        43,
+        6,
+        0
+      ],
+      [
+        2,
+        5,
+        140,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8524,
+    "processing_time_sec_mean": 14.939,
+    "ai_analysis_sec_mean": 9.247,
+    "ai_analysis_sec_p95": 12.868,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 10,
+    "experiment_id": "n6_lot_03",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.2-precision-disambiguation",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8636,
+    "f1_macro": 0.6065,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8966,
+        "recall": 0.5778,
+        "f1": 0.7027,
+        "support": 45
+      },
+      "accidentes_transito": {
+        "precision": 0.7414,
+        "recall": 0.86,
+        "f1": 0.7963,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9032,
+        "recall": 0.9524,
+        "f1": 0.9272,
+        "support": 147
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        26,
+        10,
+        9,
+        0
+      ],
+      [
+        1,
+        43,
+        6,
+        0
+      ],
+      [
+        2,
+        5,
+        140,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8524,
+    "processing_time_sec_mean": 14.939,
+    "ai_analysis_sec_mean": 9.247,
+    "ai_analysis_sec_p95": 12.868,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 11,
+    "experiment_id": "n6_lot_04",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.3-v41-prompt-context-recovery",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8219,
+    "f1_macro": 0.5649,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4167,
+        "f1": 0.5634,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8,
+        "f1": 0.8163,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8125,
+        "recall": 0.9597,
+        "f1": 0.88,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        5,
+        23,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        3,
+        3,
+        143,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8587,
+    "processing_time_sec_mean": 14.004,
+    "ai_analysis_sec_mean": 8.802,
+    "ai_analysis_sec_p95": 12.585,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 11,
+    "experiment_id": "n6_lot_04",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.3-v41-prompt-context-recovery",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8219,
+    "f1_macro": 0.5649,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4167,
+        "f1": 0.5634,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8,
+        "f1": 0.8163,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8125,
+        "recall": 0.9597,
+        "f1": 0.88,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        5,
+        23,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        3,
+        3,
+        143,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8587,
+    "processing_time_sec_mean": 14.004,
+    "ai_analysis_sec_mean": 8.802,
+    "ai_analysis_sec_p95": 12.585,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 11,
+    "experiment_id": "n6_lot_04",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v4.3-v41-prompt-context-recovery",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8219,
+    "f1_macro": 0.5649,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4167,
+        "f1": 0.5634,
+        "support": 48
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8,
+        "f1": 0.8163,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8125,
+        "recall": 0.9597,
+        "f1": 0.88,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        5,
+        23,
+        0
+      ],
+      [
+        0,
+        40,
+        10,
+        0
+      ],
+      [
+        3,
+        3,
+        143,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8587,
+    "processing_time_sec_mean": 14.004,
+    "ai_analysis_sec_mean": 8.802,
+    "ai_analysis_sec_p95": 12.585,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 12,
+    "experiment_id": "n6_lot_05",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 104.0,
+    "clips_in_segment": 104,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.881,
+    "f1_macro": 0.609,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "accidentes_transito": {
+        "precision": 0.9512,
+        "recall": 0.8298,
+        "f1": 0.8864,
+        "support": 47
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8095,
+        "recall": 0.9714,
+        "f1": 0.8831,
+        "support": 35
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        39,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8722,
+    "processing_time_sec_mean": 14.463,
+    "ai_analysis_sec_mean": 9.382,
+    "ai_analysis_sec_p95": 11.631,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 12,
+    "experiment_id": "n6_lot_05",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 104.0,
+    "clips_in_segment": 104,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.881,
+    "f1_macro": 0.609,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "accidentes_transito": {
+        "precision": 0.9512,
+        "recall": 0.8298,
+        "f1": 0.8864,
+        "support": 47
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8095,
+        "recall": 0.9714,
+        "f1": 0.8831,
+        "support": 35
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        39,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8722,
+    "processing_time_sec_mean": 14.463,
+    "ai_analysis_sec_mean": 9.382,
+    "ai_analysis_sec_p95": 11.631,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 12,
+    "experiment_id": "n6_lot_05",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 104.0,
+    "clips_in_segment": 86,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.881,
+    "f1_macro": 0.609,
+    "per_class": {
+      "incendios": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "accidentes_transito": {
+        "precision": 0.9512,
+        "recall": 0.8298,
+        "f1": 0.8864,
+        "support": 47
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8095,
+        "recall": 0.9714,
+        "f1": 0.8831,
+        "support": 35
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        39,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8722,
+    "processing_time_sec_mean": 14.991,
+    "ai_analysis_sec_mean": 9.382,
+    "ai_analysis_sec_p95": 11.631,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 13,
+    "experiment_id": "n6_lot_06",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 61.0,
+    "clips_in_segment": 61,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8333,
+    "f1_macro": 0.3834,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 0.9545,
+        "recall": 0.84,
+        "f1": 0.8936,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.5333,
+        "recall": 0.8,
+        "f1": 0.64,
+        "support": 10
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        0,
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8621,
+    "processing_time_sec_mean": 17.01,
+    "ai_analysis_sec_mean": 9.524,
+    "ai_analysis_sec_p95": 12.558,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 13,
+    "experiment_id": "n6_lot_06",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 61.0,
+    "clips_in_segment": 61,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8333,
+    "f1_macro": 0.3834,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 0.9545,
+        "recall": 0.84,
+        "f1": 0.8936,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.5333,
+        "recall": 0.8,
+        "f1": 0.64,
+        "support": 10
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        0,
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8621,
+    "processing_time_sec_mean": 17.01,
+    "ai_analysis_sec_mean": 9.524,
+    "ai_analysis_sec_p95": 12.558,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 13,
+    "experiment_id": "n6_lot_06",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5.1-compact-json",
+    "batch_status": "cancelled",
+    "total_items_expected": 61.0,
+    "clips_in_segment": 61,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8333,
+    "f1_macro": 0.3834,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 0.9545,
+        "recall": 0.84,
+        "f1": 0.8936,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.5333,
+        "recall": 0.8,
+        "f1": 0.64,
+        "support": 10
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        42,
+        7,
+        0
+      ],
+      [
+        0,
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8621,
+    "processing_time_sec_mean": 17.01,
+    "ai_analysis_sec_mean": 9.524,
+    "ai_analysis_sec_p95": 12.558,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 14,
+    "experiment_id": "n6_lot_07",
+    "segment": "all_rows",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8997,
+    "f1_macro": 0.8801,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.84,
+        "f1": 0.875,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8913,
+        "recall": 0.8367,
+        "f1": 0.8632,
+        "support": 49
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9786,
+        "recall": 0.9133,
+        "f1": 0.9448,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.7313,
+        "recall": 0.98,
+        "f1": 0.8376,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        42,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        41,
+        0,
+        6
+      ],
+      [
+        2,
+        2,
+        137,
+        9
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9421,
+    "processing_time_sec_mean": 21.338,
+    "ai_analysis_sec_mean": 17.499,
+    "ai_analysis_sec_p95": 21.456,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 14,
+    "experiment_id": "n6_lot_07",
+    "segment": "baseline_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8997,
+    "f1_macro": 0.8801,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.84,
+        "f1": 0.875,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8913,
+        "recall": 0.8367,
+        "f1": 0.8632,
+        "support": 49
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9786,
+        "recall": 0.9133,
+        "f1": 0.9448,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.7313,
+        "recall": 0.98,
+        "f1": 0.8376,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        42,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        41,
+        0,
+        6
+      ],
+      [
+        2,
+        2,
+        137,
+        9
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9421,
+    "processing_time_sec_mean": 21.338,
+    "ai_analysis_sec_mean": 17.499,
+    "ai_analysis_sec_p95": 21.456,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 14,
+    "experiment_id": "n6_lot_07",
+    "segment": "success_only",
+    "n_frames": 6,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 299,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8997,
+    "f1_macro": 0.8801,
+    "per_class": {
+      "incendios": {
+        "precision": 0.913,
+        "recall": 0.84,
+        "f1": 0.875,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8913,
+        "recall": 0.8367,
+        "f1": 0.8632,
+        "support": 49
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9786,
+        "recall": 0.9133,
+        "f1": 0.9448,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.7313,
+        "recall": 0.98,
+        "f1": 0.8376,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        42,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        41,
+        0,
+        6
+      ],
+      [
+        2,
+        2,
+        137,
+        9
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9421,
+    "processing_time_sec_mean": 21.379,
+    "ai_analysis_sec_mean": 17.499,
+    "ai_analysis_sec_p95": 21.456,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 15,
+    "experiment_id": "baseline",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8772,
+    "f1_macro": 0.6127,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8125,
+        "recall": 0.5909,
+        "f1": 0.6842,
+        "support": 22
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8537,
+        "f1": 0.8434,
+        "support": 41
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9027,
+        "recall": 0.9444,
+        "f1": 0.9231,
+        "support": 108
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        3,
+        6,
+        0
+      ],
+      [
+        1,
+        35,
+        5,
+        0
+      ],
+      [
+        2,
+        4,
+        102,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": NaN,
+    "processing_time_sec_mean": 16.045,
+    "ai_analysis_sec_mean": 11.168,
+    "ai_analysis_sec_p95": 15.913,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 15,
+    "experiment_id": "baseline",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8772,
+    "f1_macro": 0.6127,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8125,
+        "recall": 0.5909,
+        "f1": 0.6842,
+        "support": 22
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8537,
+        "f1": 0.8434,
+        "support": 41
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9027,
+        "recall": 0.9444,
+        "f1": 0.9231,
+        "support": 108
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        3,
+        6,
+        0
+      ],
+      [
+        1,
+        35,
+        5,
+        0
+      ],
+      [
+        2,
+        4,
+        102,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": NaN,
+    "processing_time_sec_mean": 16.045,
+    "ai_analysis_sec_mean": 11.168,
+    "ai_analysis_sec_p95": 15.913,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 15,
+    "experiment_id": "baseline",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 241,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8772,
+    "f1_macro": 0.6127,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8125,
+        "recall": 0.5909,
+        "f1": 0.6842,
+        "support": 22
+      },
+      "accidentes_transito": {
+        "precision": 0.8333,
+        "recall": 0.8537,
+        "f1": 0.8434,
+        "support": 41
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9027,
+        "recall": 0.9444,
+        "f1": 0.9231,
+        "support": 108
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        3,
+        6,
+        0
+      ],
+      [
+        1,
+        35,
+        5,
+        0
+      ],
+      [
+        2,
+        4,
+        102,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": NaN,
+    "processing_time_sec_mean": 16.644,
+    "ai_analysis_sec_mean": 11.168,
+    "ai_analysis_sec_p95": 15.913,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 16,
+    "experiment_id": "n9_local_lot_04",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6533,
+    "f1_macro": 0.5926,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8889,
+        "recall": 0.32,
+        "f1": 0.4706,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6667,
+        "recall": 0.48,
+        "f1": 0.5581,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8934,
+        "recall": 0.7267,
+        "f1": 0.8015,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.379,
+        "recall": 0.94,
+        "f1": 0.5402,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        8,
+        9,
+        17
+      ],
+      [
+        2,
+        24,
+        1,
+        23
+      ],
+      [
+        0,
+        4,
+        109,
+        37
+      ],
+      [
+        0,
+        0,
+        3,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9465,
+    "processing_time_sec_mean": 17.22,
+    "ai_analysis_sec_mean": 12.749,
+    "ai_analysis_sec_p95": 14.043,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 16,
+    "experiment_id": "n9_local_lot_04",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6533,
+    "f1_macro": 0.5926,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8889,
+        "recall": 0.32,
+        "f1": 0.4706,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6667,
+        "recall": 0.48,
+        "f1": 0.5581,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8934,
+        "recall": 0.7267,
+        "f1": 0.8015,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.379,
+        "recall": 0.94,
+        "f1": 0.5402,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        8,
+        9,
+        17
+      ],
+      [
+        2,
+        24,
+        1,
+        23
+      ],
+      [
+        0,
+        4,
+        109,
+        37
+      ],
+      [
+        0,
+        0,
+        3,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9465,
+    "processing_time_sec_mean": 17.22,
+    "ai_analysis_sec_mean": 12.749,
+    "ai_analysis_sec_p95": 14.043,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 16,
+    "experiment_id": "n9_local_lot_04",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.6533,
+    "f1_macro": 0.5926,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8889,
+        "recall": 0.32,
+        "f1": 0.4706,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.6667,
+        "recall": 0.48,
+        "f1": 0.5581,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8934,
+        "recall": 0.7267,
+        "f1": 0.8015,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.379,
+        "recall": 0.94,
+        "f1": 0.5402,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        8,
+        9,
+        17
+      ],
+      [
+        2,
+        24,
+        1,
+        23
+      ],
+      [
+        0,
+        4,
+        109,
+        37
+      ],
+      [
+        0,
+        0,
+        3,
+        47
+      ]
+    ],
+    "confianza_mean": 0.9465,
+    "processing_time_sec_mean": 17.22,
+    "ai_analysis_sec_mean": 12.749,
+    "ai_analysis_sec_p95": 14.043,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 17,
+    "experiment_id": "n9_lot_01",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8252,
+    "f1_macro": 0.5653,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4,
+        "f1": 0.5479,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8077,
+        "recall": 0.84,
+        "f1": 0.8235,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8246,
+        "recall": 0.9658,
+        "f1": 0.8896,
+        "support": 146
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        6,
+        24,
+        0
+      ],
+      [
+        2,
+        42,
+        6,
+        0
+      ],
+      [
+        1,
+        4,
+        141,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.827,
+    "processing_time_sec_mean": 14.557,
+    "ai_analysis_sec_mean": 10.841,
+    "ai_analysis_sec_p95": 14.714,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 17,
+    "experiment_id": "n9_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8252,
+    "f1_macro": 0.5653,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4,
+        "f1": 0.5479,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8077,
+        "recall": 0.84,
+        "f1": 0.8235,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8246,
+        "recall": 0.9658,
+        "f1": 0.8896,
+        "support": 146
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        6,
+        24,
+        0
+      ],
+      [
+        2,
+        42,
+        6,
+        0
+      ],
+      [
+        1,
+        4,
+        141,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.827,
+    "processing_time_sec_mean": 14.557,
+    "ai_analysis_sec_mean": 10.841,
+    "ai_analysis_sec_p95": 14.714,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 17,
+    "experiment_id": "n9_lot_01",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v3-disambiguation-cctv",
+    "batch_status": "completed",
+    "total_items_expected": 250.0,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8252,
+    "f1_macro": 0.5653,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8696,
+        "recall": 0.4,
+        "f1": 0.5479,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.8077,
+        "recall": 0.84,
+        "f1": 0.8235,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8246,
+        "recall": 0.9658,
+        "f1": 0.8896,
+        "support": 146
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        20,
+        6,
+        24,
+        0
+      ],
+      [
+        2,
+        42,
+        6,
+        0
+      ],
+      [
+        1,
+        4,
+        141,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.827,
+    "processing_time_sec_mean": 14.557,
+    "ai_analysis_sec_mean": 10.841,
+    "ai_analysis_sec_p95": 14.714,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 18,
+    "experiment_id": "n9_lot_04",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 325,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8985,
+    "f1_macro": 0.8805,
+    "per_class": {
+      "incendios": {
+        "precision": 0.92,
+        "recall": 0.807,
+        "f1": 0.8598,
+        "support": 57
+      },
+      "accidentes_transito": {
+        "precision": 0.9608,
+        "recall": 0.8448,
+        "f1": 0.8991,
+        "support": 58
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9427,
+        "recall": 0.9367,
+        "f1": 0.9397,
+        "support": 158
+      },
+      "sin_incidentes": {
+        "precision": 0.7313,
+        "recall": 0.9423,
+        "f1": 0.8235,
+        "support": 52
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        6,
+        5
+      ],
+      [
+        2,
+        49,
+        0,
+        7
+      ],
+      [
+        2,
+        2,
+        148,
+        6
+      ],
+      [
+        0,
+        0,
+        3,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9427,
+    "processing_time_sec_mean": 22.898,
+    "ai_analysis_sec_mean": 18.252,
+    "ai_analysis_sec_p95": 22.308,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": true
+  },
+  {
+    "batch_id": 18,
+    "experiment_id": "n9_lot_04",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 300,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.9167,
+    "f1_macro": 0.8999,
+    "per_class": {
+      "incendios": {
+        "precision": 0.9556,
+        "recall": 0.86,
+        "f1": 0.9053,
+        "support": 50
+      },
+      "accidentes_transito": {
+        "precision": 0.9767,
+        "recall": 0.84,
+        "f1": 0.9032,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.966,
+        "recall": 0.9467,
+        "f1": 0.9562,
+        "support": 150
+      },
+      "sin_incidentes": {
+        "precision": 0.7385,
+        "recall": 0.96,
+        "f1": 0.8348,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        43,
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        42,
+        0,
+        7
+      ],
+      [
+        1,
+        1,
+        142,
+        6
+      ],
+      [
+        0,
+        0,
+        2,
+        48
+      ]
+    ],
+    "confianza_mean": 0.9459,
+    "processing_time_sec_mean": 22.926,
+    "ai_analysis_sec_mean": 18.224,
+    "ai_analysis_sec_p95": 21.48,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": true
+  },
+  {
+    "batch_id": 18,
+    "experiment_id": "n9_lot_04",
+    "segment": "overlay_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 25,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.68,
+    "f1_macro": 0.6354,
+    "per_class": {
+      "incendios": {
+        "precision": 0.6,
+        "recall": 0.4286,
+        "f1": 0.5,
+        "support": 7
+      },
+      "accidentes_transito": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "support": 8
+      },
+      "incidentes_peatonales": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6667,
+        "support": 8
+      },
+      "sin_incidentes": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "support": 2
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        7,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "confianza_mean": 0.9048,
+    "processing_time_sec_mean": 22.565,
+    "ai_analysis_sec_mean": 18.588,
+    "ai_analysis_sec_p95": 26.783,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": true
+  },
+  {
+    "batch_id": 18,
+    "experiment_id": "n9_lot_04",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": "v5-incidentes-4clases-gemini31",
+    "batch_status": "completed",
+    "total_items_expected": 300.0,
+    "clips_in_segment": 325,
+    "lot_completeness_pct": 100.0,
+    "accuracy_canonical": 0.8985,
+    "f1_macro": 0.8805,
+    "per_class": {
+      "incendios": {
+        "precision": 0.92,
+        "recall": 0.807,
+        "f1": 0.8598,
+        "support": 57
+      },
+      "accidentes_transito": {
+        "precision": 0.9608,
+        "recall": 0.8448,
+        "f1": 0.8991,
+        "support": 58
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9427,
+        "recall": 0.9367,
+        "f1": 0.9397,
+        "support": 158
+      },
+      "sin_incidentes": {
+        "precision": 0.7313,
+        "recall": 0.9423,
+        "f1": 0.8235,
+        "support": 52
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        6,
+        5
+      ],
+      [
+        2,
+        49,
+        0,
+        7
+      ],
+      [
+        2,
+        2,
+        148,
+        6
+      ],
+      [
+        0,
+        0,
+        3,
+        49
+      ]
+    ],
+    "confianza_mean": 0.9427,
+    "processing_time_sec_mean": 22.898,
+    "ai_analysis_sec_mean": 18.252,
+    "ai_analysis_sec_p95": 22.308,
+    "is_v5_complete_lot": true,
+    "is_pilot_or_partial": false,
+    "has_overlay_variant": true
+  },
+  {
+    "batch_id": 19,
+    "experiment_id": "n9_local_lot_01",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 1.0,
+    "f1_macro": 0.25,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.75,
+    "processing_time_sec_mean": 5.91,
+    "ai_analysis_sec_mean": 5.909,
+    "ai_analysis_sec_p95": 5.971,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 19,
+    "experiment_id": "n9_local_lot_01",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 1.0,
+    "f1_macro": 0.25,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.75,
+    "processing_time_sec_mean": 5.91,
+    "ai_analysis_sec_mean": 5.909,
+    "ai_analysis_sec_p95": 5.971,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 19,
+    "experiment_id": "n9_local_lot_01",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 1.0,
+    "f1_macro": 0.25,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.75,
+    "processing_time_sec_mean": 5.91,
+    "ai_analysis_sec_mean": 5.909,
+    "ai_analysis_sec_p95": 5.971,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 20,
+    "experiment_id": "n9_local_lot_02",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.7062,
+    "f1_macro": 0.4895,
+    "per_class": {
+      "incendios": {
+        "precision": 0.65,
+        "recall": 0.3824,
+        "f1": 0.4815,
+        "support": 34
+      },
+      "accidentes_transito": {
+        "precision": 0.5443,
+        "recall": 0.9348,
+        "f1": 0.688,
+        "support": 46
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8846,
+        "recall": 0.7113,
+        "f1": 0.7886,
+        "support": 97
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        14,
+        7,
+        0
+      ],
+      [
+        1,
+        43,
+        2,
+        0
+      ],
+      [
+        6,
+        22,
+        69,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.7836,
+    "processing_time_sec_mean": 7.546,
+    "ai_analysis_sec_mean": 7.544,
+    "ai_analysis_sec_p95": 14.588,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 20,
+    "experiment_id": "n9_local_lot_02",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.7062,
+    "f1_macro": 0.4895,
+    "per_class": {
+      "incendios": {
+        "precision": 0.65,
+        "recall": 0.3824,
+        "f1": 0.4815,
+        "support": 34
+      },
+      "accidentes_transito": {
+        "precision": 0.5443,
+        "recall": 0.9348,
+        "f1": 0.688,
+        "support": 46
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8846,
+        "recall": 0.7113,
+        "f1": 0.7886,
+        "support": 97
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        14,
+        7,
+        0
+      ],
+      [
+        1,
+        43,
+        2,
+        0
+      ],
+      [
+        6,
+        22,
+        69,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.7836,
+    "processing_time_sec_mean": 7.546,
+    "ai_analysis_sec_mean": 7.544,
+    "ai_analysis_sec_p95": 14.588,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 20,
+    "experiment_id": "n9_local_lot_02",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "local",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.7062,
+    "f1_macro": 0.4895,
+    "per_class": {
+      "incendios": {
+        "precision": 0.65,
+        "recall": 0.3824,
+        "f1": 0.4815,
+        "support": 34
+      },
+      "accidentes_transito": {
+        "precision": 0.5443,
+        "recall": 0.9348,
+        "f1": 0.688,
+        "support": 46
+      },
+      "incidentes_peatonales": {
+        "precision": 0.8846,
+        "recall": 0.7113,
+        "f1": 0.7886,
+        "support": 97
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        14,
+        7,
+        0
+      ],
+      [
+        1,
+        43,
+        2,
+        0
+      ],
+      [
+        6,
+        22,
+        69,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.7836,
+    "processing_time_sec_mean": 7.546,
+    "ai_analysis_sec_mean": 7.544,
+    "ai_analysis_sec_p95": 14.588,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 21,
+    "experiment_id": "n9_lot_02",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.5,
+    "f1_macro": 0.1667,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.925,
+    "processing_time_sec_mean": 11.641,
+    "ai_analysis_sec_mean": 11.64,
+    "ai_analysis_sec_p95": 13.458,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 21,
+    "experiment_id": "n9_lot_02",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.5,
+    "f1_macro": 0.1667,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.925,
+    "processing_time_sec_mean": 11.641,
+    "ai_analysis_sec_mean": 11.64,
+    "ai_analysis_sec_p95": 13.458,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 21,
+    "experiment_id": "n9_lot_02",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 2,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.5,
+    "f1_macro": 0.1667,
+    "per_class": {
+      "incendios": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "accidentes_transito": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "incidentes_peatonales": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.925,
+    "processing_time_sec_mean": 11.641,
+    "ai_analysis_sec_mean": 11.64,
+    "ai_analysis_sec_p95": 13.458,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 23,
+    "experiment_id": "n9_lot_03",
+    "segment": "all_rows",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.8427,
+    "f1_macro": 0.5948,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8205,
+        "recall": 0.6531,
+        "f1": 0.7273,
+        "support": 49
+      },
+      "accidentes_transito": {
+        "precision": 0.6462,
+        "recall": 0.84,
+        "f1": 0.7304,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9375,
+        "recall": 0.906,
+        "f1": 0.9215,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        13,
+        4,
+        0
+      ],
+      [
+        3,
+        42,
+        5,
+        0
+      ],
+      [
+        4,
+        10,
+        135,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8594,
+    "processing_time_sec_mean": 11.575,
+    "ai_analysis_sec_mean": 11.554,
+    "ai_analysis_sec_p95": 14.179,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 23,
+    "experiment_id": "n9_lot_03",
+    "segment": "baseline_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 250,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.8427,
+    "f1_macro": 0.5948,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8205,
+        "recall": 0.6531,
+        "f1": 0.7273,
+        "support": 49
+      },
+      "accidentes_transito": {
+        "precision": 0.6462,
+        "recall": 0.84,
+        "f1": 0.7304,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9375,
+        "recall": 0.906,
+        "f1": 0.9215,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        13,
+        4,
+        0
+      ],
+      [
+        3,
+        42,
+        5,
+        0
+      ],
+      [
+        4,
+        10,
+        135,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8594,
+    "processing_time_sec_mean": 11.575,
+    "ai_analysis_sec_mean": 11.554,
+    "ai_analysis_sec_p95": 14.179,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  },
+  {
+    "batch_id": 23,
+    "experiment_id": "n9_lot_03",
+    "segment": "success_only",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "prompt_version": NaN,
+    "batch_status": "completed",
+    "total_items_expected": NaN,
+    "clips_in_segment": 248,
+    "lot_completeness_pct": NaN,
+    "accuracy_canonical": 0.8427,
+    "f1_macro": 0.5948,
+    "per_class": {
+      "incendios": {
+        "precision": 0.8205,
+        "recall": 0.6531,
+        "f1": 0.7273,
+        "support": 49
+      },
+      "accidentes_transito": {
+        "precision": 0.6462,
+        "recall": 0.84,
+        "f1": 0.7304,
+        "support": 50
+      },
+      "incidentes_peatonales": {
+        "precision": 0.9375,
+        "recall": 0.906,
+        "f1": 0.9215,
+        "support": 149
+      },
+      "sin_incidentes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        13,
+        4,
+        0
+      ],
+      [
+        3,
+        42,
+        5,
+        0
+      ],
+      [
+        4,
+        10,
+        135,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confianza_mean": 0.8594,
+    "processing_time_sec_mean": 11.555,
+    "ai_analysis_sec_mean": 11.554,
+    "ai_analysis_sec_p95": 14.179,
+    "is_v5_complete_lot": false,
+    "is_pilot_or_partial": true,
+    "has_overlay_variant": false
+  }
+]

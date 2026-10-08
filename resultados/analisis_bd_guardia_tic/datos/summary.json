@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-07-09T19:00:53.085689+00:00",
+  "database": "guardia_tic",
+  "table_inventory": [
+    {
+      "tabla": "ai_results",
+      "filas": 4631,
+      "columnas": 29
+    },
+    {
+      "tabla": "ai_runs",
+      "filas": 22,
+      "columnas": 19
+    },
+    {
+      "tabla": "alembic_version",
+      "filas": 1,
+      "columnas": 1
+    },
+    {
+      "tabla": "audit_log",
+      "filas": 0,
+      "columnas": 8
+    },
+    {
+      "tabla": "batch_variants",
+      "filas": 1,
+      "columnas": 12
+    },
+    {
+      "tabla": "batches",
+      "filas": 23,
+      "columnas": 19
+    },
+    {
+      "tabla": "evaluation_items",
+      "filas": 60,
+      "columnas": 20
+    },
+    {
+      "tabla": "evaluation_responses",
+      "filas": 900,
+      "columnas": 14
+    },
+    {
+      "tabla": "evaluation_samples",
+      "filas": 1,
+      "columnas": 10
+    },
+    {
+      "tabla": "evaluator_groups",
+      "filas": 6,
+      "columnas": 7
+    },
+    {
+      "tabla": "evaluators",
+      "filas": 90,
+      "columnas": 8
+    },
+    {
+      "tabla": "evidences",
+      "filas": 12462,
+      "columnas": 5
+    },
+    {
+      "tabla": "import_job_items",
+      "filas": 669,
+      "columnas": 8
+    },
+    {
+      "tabla": "import_jobs",
+      "filas": 13,
+      "columnas": 14
+    },
+    {
+      "tabla": "motion_timelines",
+      "filas": 5114,
+      "columnas": 15
+    },
+    {
+      "tabla": "narratives",
+      "filas": 4099,
+      "columnas": 5
+    },
+    {
+      "tabla": "processing_artifacts",
+      "filas": 93734,
+      "columnas": 10
+    },
+    {
+      "tabla": "processing_runs",
+      "filas": 5631,
+      "columnas": 26
+    },
+    {
+      "tabla": "progress_tracking",
+      "filas": 90,
+      "columnas": 7
+    },
+    {
+      "tabla": "sampled_videos",
+      "filas": 60,
+      "columnas": 9
+    },
+    {
+      "tabla": "selected_frames",
+      "filas": 35532,
+      "columnas": 6
+    },
+    {
+      "tabla": "semantic_ratings",
+      "filas": 0,
+      "columnas": 14
+    },
+    {
+      "tabla": "video_assignments",
+      "filas": 900,
+      "columnas": 7
+    },
+    {
+      "tabla": "video_files",
+      "filas": 300,
+      "columnas": 11
+    },
+    {
+      "tabla": "videos",
+      "filas": 300,
+      "columnas": 13
+    }
+  ],
+  "ai_results": {
+    "accuracy_global_canonical": 0.6444,
+    "confianza_media": 0.8763,
+    "confianza_mediana": 0.92,
+    "outliers_confianza_n": 184,
+    "processing_time_sec_media": 15.4231,
+    "processing_time_sec_p95": 22.5226,
+    "visual_pipeline_sec_media": 8.7761,
+    "visual_pipeline_sec_p95": 17.8954,
+    "ai_analysis_sec_media": 11.3927,
+    "ai_analysis_sec_p95": 18.0785
+  },
+  "motion_timelines": {
+    "motion_timelines_n": 5114,
+    "estrategias_movimiento": {
+      "dense_optical_flow_farneback_aufm_theta_delta_rank": 5015,
+      "dense_optical_flow_farneback_aufm_theta_delta_equal_windows": 99
+    },
+    "n_motion_samples_media": 148.56
+  },
+  "evaluation": {
+    "evaluation_responses_n": 900,
+    "description_1_score_media": 5.723,
+    "description_2_score_media": 5.774
+  }
+}

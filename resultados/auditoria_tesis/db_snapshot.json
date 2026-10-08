@@ -1,0 +1,16 @@
+{
+  "count_videos": 300,
+  "count_batches": 23,
+  "count_ai_results": 4631,
+  "count_evaluation_responses": 900,
+  "count_evaluation_items": 60,
+  "count_evaluators": 90,
+  "distinct_evaluators_in_responses": 90,
+  "avg_scores": [
+    5.723333333333334,
+    5.774444444444445,
+    900,
+    900
+  ],
+  "connection_error": "no existe la columna \u00abexperiment_id\u00bb\nLINE 2:                     SELECT experiment_id, COUNT(*)::int\n                                   ^"
+}

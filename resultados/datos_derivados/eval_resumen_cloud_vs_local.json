@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-07-09T20:52:11.799795+00:00",
+  "protocol": "v3_blind_dual_score_1_10",
+  "status": "datos_finales_tic_confirmados",
+  "total_responses": 900,
+  "total_items": 60,
+  "total_evaluators": 90,
+  "cloud_lot": "lote_4",
+  "local_lot": "lote_3",
+  "cloud_model": {
+    "experiment_id": "n9_lot_04",
+    "n_frames": 9,
+    "model_provider": "gemini",
+    "model_name": "gemini-3.1-pro-preview",
+    "prompt_version": "v5-incidentes-4clases-gemini31"
+  },
+  "local_model": {
+    "experiment_id": "n6_local_lot_03",
+    "n_frames": 6,
+    "model_provider": "local",
+    "model_name": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "prompt_version": "v5-incidentes-4clases-vllm72b-v3"
+  },
+  "scores_by_ia_provider": {
+    "cloud_mean_all_ratings": 7.7056,
+    "local_mean_all_ratings": 3.7922,
+    "cloud_std": 2.3562,
+    "local_std": 2.7157,
+    "cloud_n_ratings": 900,
+    "local_n_ratings": 900
+  },
+  "scores_by_presentation_slot": [
+    {
+      "description_1_source": "cloud",
+      "n": 450,
+      "description_1_mean": 7.72,
+      "description_2_mean": 3.8577777777777778
+    },
+    {
+      "description_1_source": "local",
+      "n": 450,
+      "description_1_mean": 3.7266666666666666,
+      "description_2_mean": 7.691111111111111
+    }
+  ],
+  "cloud_score_when_taxonomy_correct": 7.9,
+  "cloud_score_when_taxonomy_wrong": 4.9833,
+  "local_score_when_taxonomy_correct": 4.607,
+  "local_score_when_taxonomy_wrong": 2.3848,
+  "by_category": [
+    {
+      "category_slug": "accidentes_transito",
+      "n": 150,
+      "cloud_score_mean": 6.7,
+      "local_score_mean": 3.1466666666666665,
+      "cloud_taxonomy_accuracy": 0.8,
+      "local_taxonomy_accuracy": 0.6
+    },
+    {
+      "category_slug": "incendios",
+      "n": 150,
+      "cloud_score_mean": 8.18,
+      "local_score_mean": 3.16,
+      "cloud_taxonomy_accuracy": 0.8,
+      "local_taxonomy_accuracy": 0.3
+    },
+    {
+      "category_slug": "incidentes_peatonales",
+      "n": 450,
+      "cloud_score_mean": 7.517777777777778,
+      "local_score_mean": 3.526666666666667,
+      "cloud_taxonomy_accuracy": 1.0,
+      "local_taxonomy_accuracy": 0.6333333333333333
+    },
+    {
+      "category_slug": "sin_incidentes_catalogizados",
+      "n": 150,
+      "cloud_score_mean": 8.8,
+      "local_score_mean": 5.866666666666666,
+      "cloud_taxonomy_accuracy": 1.0,
+      "local_taxonomy_accuracy": 1.0
+    }
+  ],
+  "design_note": "Cada respuesta califica dos narrativas (description_1 y description_2). score_cloud_narrative y score_local_narrative reasignan la nota al proveedor IA real (nube=Gemini n9_lot_04 N=9, local=Qwen72B n6_local_lot_03 N=6) independientemente del orden de presentación ciego."
+}

@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ app_name }} — Consola del operador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="{{ static_url }}/css/operator.css?v={{ hmi_asset_rev }}" />
+</head>
+<body>
+  <header class="app-header" role="banner">
+    <div class="app-header__brand">
+      <span class="app-header__mark" aria-hidden="true">GT</span>
+      <div>
+        <h1 class="app-header__title">{{ app_name }}</h1>
+        <p class="app-header__subtitle">{{ app_subtitle }}</p>
+      </div>
+    </div>
+    <div class="app-header__meta">
+      <button type="button"
+              id="health-badge"
+              class="badge badge--health badge--unknown"
+              title="Estado del backend (clic para reintentar)"
+              aria-live="polite">
+        <span class="badge__dot" aria-hidden="true"></span>
+        <span id="health-label" class="badge__label">comprobando…</span>
+        <span id="health-model" class="badge__sub">{{ active_model }}</span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="hmi-mode-nav" class="hmi-mode-nav" role="tablist" aria-label="Vistas del sistema">
+    <button type="button" class="hmi-mode-nav__btn" data-hmi-mode="home"
+            role="tab" aria-selected="false" title="Estado general del sistema y lotes clave">
+      <span class="hmi-mode-nav__ico" aria-hidden="true">◇</span> Inicio
+    </button>
+    <button type="button" class="hmi-mode-nav__btn is-active" data-hmi-mode="clip"
+            role="tab" aria-selected="true" title="Analizar un clip y leer su interpretación semántica">
+      <span class="hmi-mode-nav__ico" aria-hidden="true">▷</span> Análisis por clip
+    </button>
+    <button type="button" class="hmi-mode-nav__btn" data-hmi-mode="trace"
+            role="tab" aria-selected="false" title="Histórico de casos, lotes y trazabilidad del pipeline">
+      <span class="hmi-mode-nav__ico" aria-hidden="true">⟿</span> Trazabilidad
+    </button>
+    <button type="button" class="hmi-mode-nav__btn" data-hmi-mode="results"
+            role="tab" aria-selected="false" title="KPIs globales, comparativas y figuras para la tesis">
+      <span class="hmi-mode-nav__ico" aria-hidden="true">◈</span> Resultados globales
+    </button>
+    <button type="button" class="hmi-mode-nav__btn" data-hmi-mode="human"
+            role="tab" aria-selected="false" title="Evaluación humana semántica (app dedicada)">
+      <span class="hmi-mode-nav__ico" aria-hidden="true">☑</span> Evaluación humana
+    </button>
+  </nav>
+
+  <div class="app-shell">
+    <!-- ── SIDEBAR: control operativo (lotes y trazabilidad; clip usa columna propia) ── -->
+    <aside class="control" aria-label="Panel de control">
+      <div id="clip-portable-stack" class="clip-portable-stack" data-hmi-zone="clip">
+      <section class="control__card provider-card clip-control" aria-labelledby="provider-heading">
+        <header class="control__title">
+          <span class="control__step">01</span>
+          <h2 id="provider-heading">Análisis del clip</h2>
+        </header>
+        <p class="control__hint clip-control__hint">
+          IA, collage y algoritmo para el caso individual.
+        </p>
+        <div class="provider-toggle" role="radiogroup" aria-labelledby="provider-heading">
+          <label class="provider-toggle__label{% if active_model_provider != 'local' %} is-selected{% endif %}">
+            <input class="provider-toggle__input" type="radio" name="operator_provider" id="provider-gemini"
+                   value="gemini" {% if active_model_provider != "local" %}checked{% endif %} />
+            <span class="provider-toggle__icon provider-toggle__icon--gemini" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2 L14.5 9.5 22 12 14.5 14.5 12 22 9.5 14.5 2 12 9.5 9.5 Z" />
+              </svg>
+            </span>
+            <span class="provider-toggle__name">Gemini</span>
+            <span class="provider-toggle__sub">nube · Google API</span>
+          </label>
+          <label class="provider-toggle__label{% if active_model_provider == 'local' %} is-selected{% endif %}">
+            <input class="provider-toggle__input" type="radio" name="operator_provider" id="provider-local"
+                   value="local" {% if active_model_provider == "local" %}checked{% endif %} />
+            <span class="provider-toggle__icon provider-toggle__icon--local" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" />
+              </svg>
+            </span>
+            <span class="provider-toggle__name">IA Local</span>
+            <span class="provider-toggle__sub">Qwen2.5-VL</span>
+          </label>
+        </div>
+        <div id="operator-local-readiness" class="readiness readiness--unknown operator-readiness" hidden aria-live="polite">
+          <p class="readiness__title">Comprobando IA local…</p>
+          <p class="readiness__detail">—</p>
+        </div>
+      </section>
+
+      <section class="control__card clip-control" aria-labelledby="process-heading">
+        <form id="process-form" enctype="multipart/form-data" novalidate>
+          <div class="field">
+            <label for="clip-input">Clip de video</label>
+            <input id="clip-input" name="clip" type="file"
+                   accept="video/mp4,video/quicktime,video/x-msvideo,video/x-matroska,video/*" required />
+            <small class="field__hint">mp4, mov, avi, mkv</small>
+          </div>
+          <div class="field">
+            <span class="field__label" id="n-input">Frames del collage (N)</span>
+            <div class="segmented segmented--compact" role="radiogroup" aria-labelledby="n-input">
+              {% for n_value in supported_n %}
+              <input class="segmented__input" type="radio" name="n" id="n-{{ n_value }}"
+                     value="{{ n_value }}" {% if n_value == default_n %}checked{% endif %} />
+              <label class="segmented__label" for="n-{{ n_value }}">N={{ n_value }}</label>
+              {% endfor %}
+            </div>
+          </div>
+          <details class="clip-advanced" id="clip-advanced">
+            <summary class="clip-advanced__summary">Opciones avanzadas</summary>
+            <div class="clip-advanced__body">
+              <span class="field__label" id="selection-strategy-label">Algoritmo de selección</span>
+              <div class="segmented segmented--compact" role="radiogroup" aria-labelledby="selection-strategy-label">
+                <label class="segmented__label-wrap">
+                  <input class="segmented__input" type="radio" name="selection_strategy"
+                         id="selection-strategy-global" value="aufm_global" />
+                  <span class="segmented__label">Flujo óptico inicial</span>
+                </label>
+                <label class="segmented__label-wrap">
+                  <input class="segmented__input" type="radio" name="selection_strategy"
+                         id="selection-strategy-windows" value="aufm_equal_windows" checked />
+                  <span class="segmented__label">Ventanas ópticas</span>
+                </label>
+              </div>
+            </div>
+          </details>
+          <button type="submit" id="submit-btn" class="btn btn--primary">
+            <span class="btn__label">Analizar clip</span>
+            <span class="btn__spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+      </section>
+
+      <section class="control__card control__card--ghost history clip-history" id="clip-history-card" aria-labelledby="clip-history-heading">
+        <header class="control__title">
+          <span class="control__step">04</span>
+          <h2 id="clip-history-heading">Casos</h2>
+          <span id="clip-history-count" class="history__count" aria-live="polite">—</span>
+          <button type="button" id="clip-history-refresh" class="history__refresh"
+                  aria-label="Recargar casos" title="Recargar">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none"
+                 stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 0 1 15.5-6.3L21 8" /><path d="M21 3v5h-5" />
+              <path d="M21 12a9 9 0 0 1-15.5 6.3L3 16" /><path d="M3 21v-5h5" />
+            </svg>
+          </button>
+        </header>
+        <p class="control__hint history-provider-hint">
+          Casos manuales e individuales del proveedor activo.
+        </p>
+        <div class="history-filters history-filters--clip" role="group" aria-label="Filtros de casos">
+          <label class="history-filters__field">
+            <span class="history-filters__label">Tipo</span>
+            <select id="history-case-type" class="experiment-select experiment-select--mini" title="Tipo de caso">
+              <option value="">Todos</option>
+              <option value="manual">Manual</option>
+              <option value="individual">Individual</option>
+            </select>
+          </label>
+          <label class="history-filters__field">
+            <span class="history-filters__label">N</span>
+            <select id="history-n-filter" class="experiment-select experiment-select--mini" title="Frames del collage">
+              <option value="">Todos</option>
+              <option value="3">N=3</option>
+              <option value="6">N=6</option>
+              <option value="9">N=9</option>
+            </select>
+          </label>
+          <label class="history-filters__field">
+            <span class="history-filters__label">Estado</span>
+            <select id="history-validation-filter" class="experiment-select experiment-select--mini" title="Validación operativa">
+              <option value="">Todos</option>
+              <option value="pending">Pendiente</option>
+              <option value="ambiguous">Ambiguo</option>
+              <option value="confirmed">Confirmado</option>
+              <option value="false_alarm">Falsa alarma</option>
+            </select>
+          </label>
+          <label class="history-filters__field">
+            <span class="history-filters__label">Categoría</span>
+            <select id="history-category-filter" class="experiment-select experiment-select--mini" title="Categoría del modelo">
+              <option value="">Todas</option>
+              <option value="incendios">Incendios</option>
+              <option value="accidentes_transito">Accidentes de tránsito</option>
+              <option value="incidentes_peatonales">Incidentes peatonales</option>
+              <option value="sin_incidentes">Sin incidentes</option>
+            </select>
+          </label>
+        </div>
+        <ul id="clip-history-list" class="history__list" role="listbox" aria-label="Casos del clip" tabindex="0">
+          <li class="history__skeleton" aria-hidden="true"></li>
+          <li class="history__skeleton" aria-hidden="true"></li>
+        </ul>
+        <p id="clip-history-status" class="history__status" hidden></p>
+      </section>
+      </div>
+
+      <div id="clip-portable-anchor" class="clip-portable-anchor" hidden aria-hidden="true"></div>
+
+      <!-- Sidebar Trazabilidad (nunca se mueve a la columna clip) -->
+      <div id="trace-sidebar" class="trace-sidebar" data-hmi-zone="trace">
+      <section class="control__card control__card--ghost history trace-history" id="trace-history-card" aria-labelledby="trace-history-heading">
+        <header class="control__title">
+          <span class="control__step">01</span>
+          <h2 id="trace-history-heading">Histórico</h2>
+          <span id="trace-history-count" class="history__count" aria-live="polite">—</span>
+          <button type="button" id="trace-history-refresh" class="history__refresh"
+                  aria-label="Recargar historial" title="Recargar">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none"
+                 stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 0 1 15.5-6.3L21 8" /><path d="M21 3v5h-5" />
+              <path d="M21 12a9 9 0 0 1-15.5 6.3L3 16" /><path d="M3 21v-5h5" />
+            </svg>
+          </button>
+        </header>
+        <p class="control__hint hist-explorer__intro">
+          Histórico unificado: análisis unitarios y lotes. Elige motor, N, origen y filtros para localizar un caso o abrir métricas del lote.
+        </p>
+        <div class="hist-explorer">
+          <div class="hist-explorer__block">
+            <span class="hist-explorer__label">Motor de IA</span>
+            <div class="batch-provider-picker hist-explorer__provider" role="radiogroup" aria-label="Motor de IA">
+              <label class="batch-provider-picker__option batch-provider-picker__option--gemini{% if active_model_provider != 'local' %} is-selected{% endif %}">
+                <input class="batch-provider-picker__input" type="radio" name="batch_provider"
+                       id="batch-provider-gemini" value="gemini"
+                       {% if active_model_provider != "local" %}checked{% endif %} />
+                <span class="batch-provider-picker__title">Gemini</span>
+                <span class="batch-provider-picker__sub">API nube</span>
+              </label>
+              <label class="batch-provider-picker__option batch-provider-picker__option--local{% if active_model_provider == 'local' %} is-selected{% endif %}">
+                <input class="batch-provider-picker__input" type="radio" name="batch_provider"
+                       id="batch-provider-local" value="local"
+                       {% if active_model_provider == "local" %}checked{% endif %} />
+                <span class="batch-provider-picker__title">IA Local</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="hist-explorer__block">
+            <span class="hist-explorer__label">Collage · N</span>
+            <div class="segmented segmented--compact hist-explorer__segmented" role="radiogroup" aria-label="Frames del collage">
+              <label class="segmented__label-wrap">
+                <input class="segmented__input trace-n-radio" type="radio" name="trace_n_radio" data-n="3" />
+                <span class="segmented__label">N=3</span>
+              </label>
+              <label class="segmented__label-wrap">
+                <input class="segmented__input trace-n-radio" type="radio" name="trace_n_radio" data-n="6" />
+                <span class="segmented__label">N=6</span>
+              </label>
+              <label class="segmented__label-wrap">
+                <input class="segmented__input trace-n-radio" type="radio" name="trace_n_radio" data-n="9" checked />
+                <span class="segmented__label">N=9</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="hist-explorer__block">
+            <span class="hist-explorer__label">Origen</span>
+            <div class="segmented segmented--compact hist-explorer__segmented" role="radiogroup" aria-label="Origen de casos">
+              <label class="segmented__label-wrap">
+                <input class="segmented__input" type="radio" name="history-scope" id="history-scope-individual" value="individual" />
+                <span class="segmented__label">Individual</span>
+              </label>
+              <label class="segmented__label-wrap">
+                <input class="segmented__input" type="radio" name="history-scope" id="history-scope-lots" value="lots" checked />
+                <span class="segmented__label">Lotes</span>
+              </label>
+              <label class="segmented__label-wrap">
+                <input class="segmented__input" type="radio" name="history-scope" id="history-scope-all" value="all" />
+                <span class="segmented__label">Todos</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="history-lot-picker-wrap" class="hist-explorer__block hist-explorer__block--lots">
+            <div class="hist-explorer__lot-head">
+              <span class="hist-explorer__label">Lotes disponibles</span>
+              <span id="history-lot-picker-count" class="hist-explorer__lot-count">—</span>
+            </div>
+            <div id="history-lot-picker" class="history-lot-picker" role="listbox" aria-label="Seleccionar lote"></div>
+          </div>
+
+          <div class="hist-explorer__filters">
+            <label class="hist-explorer__filter">
+              <span class="hist-explorer__label">Categoría</span>
+              <select id="history-trace-category" class="experiment-select">
+                <option value="">Todas</option>
+                <option value="incendios">Incendios</option>
+                <option value="accidentes_transito">Accidentes de tránsito</option>
+                <option value="incidentes_peatonales">Incidentes peatonales</option>
+                <option value="sin_incidentes">Sin incidentes</option>
+                <option value="disparos">Disparos</option>
+                <option value="robos">Robos</option>
+                <option value="peleas">Peleas</option>
+              </select>
+            </label>
+            <label class="hist-explorer__filter">
+              <span class="hist-explorer__label">Resultado</span>
+              <select id="history-match-filter" class="experiment-select">
+                <option value="">Todos</option>
+                <option value="ok">Aciertos</option>
+                <option value="fail">Fallos</option>
+              </select>
+            </label>
+          </div>
+
+          <p id="history-context" class="hist-explorer__context">—</p>
+          <p id="batch-sidebar-status" class="control__hint hist-explorer__status" aria-live="polite"></p>
+
+          <div class="history-lot-actions history-lot-actions--stack">
+            <div class="history-lot-actions__row">
+              <button type="button" id="batch-show-panel-btn" class="btn btn--primary btn--sm"
+                      title="Ver KPIs, ventanas ópticas y tabla del lote" hidden disabled>
+                Panel de métricas
+              </button>
+              <button type="button" id="history-ai-info-btn" class="btn btn--ghost btn--sm" title="Prompt y configuración de la corrida">
+                Información IA
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <select id="history-n-select" class="visually-hidden" aria-hidden="true" tabindex="-1">
+          <option value="3">N=3</option>
+          <option value="6">N=6</option>
+          <option value="9" selected>N=9</option>
+        </select>
+        <select id="history-lot-select" class="visually-hidden" aria-hidden="true" tabindex="-1">
+          <option value="manual">manual</option>
+        </select>
+        <ul id="trace-history-list" class="history__list" role="listbox" aria-label="Casos históricos" tabindex="0">
+          <li class="history__skeleton" aria-hidden="true"></li>
+          <li class="history__skeleton" aria-hidden="true"></li>
+        </ul>
+        <p id="trace-history-status" class="history__status" hidden></p>
+      </section>
+      </div>
+    </aside>
+
+    <!-- ── MAIN: dashboard del incidente ── -->
+    <main class="dashboard" aria-label="Dashboard del incidente">
+
+      <!-- VISTA: Inicio / Dashboard -->
+      <section id="view-home" class="view-home" data-hmi-zone="home" aria-label="Inicio" hidden>
+        <header class="view-home__intro">
+          <span class="block__eyebrow">Panel general</span>
+          <h2 class="view-home__title">Estado del sistema GUARDIA TIC</h2>
+          <p class="view-home__lead">
+            Reconocimiento e interpretación semántica de eventos anómalos en videovigilancia urbana.
+            Selecciona una tarea para empezar.
+          </p>
+        </header>
+        <div id="home-metrics" class="home-metrics" aria-live="polite">
+          <article class="metric-card"><span class="metric-card__label">Lotes registrados</span><strong id="home-m-lots" class="metric-card__value">—</strong></article>
+          <article class="metric-card"><span class="metric-card__label">Mejor precisión</span><strong id="home-m-acc" class="metric-card__value">—</strong></article>
+          <article class="metric-card"><span class="metric-card__label">Videos del dataset</span><strong id="home-m-videos" class="metric-card__value">300</strong></article>
+        </div>
+        <div class="home-grid">
+          <article class="dash-card">
+            <header class="dash-card__head"><span class="block__eyebrow">Lotes principales</span><h3>Resultados destacados</h3></header>
+            <div id="home-lots" class="home-lots"><p class="control__hint">Cargando lotes…</p></div>
+          </article>
+          <article class="dash-card">
+            <header class="dash-card__head"><span class="block__eyebrow">Ir a</span><h3>Tareas</h3></header>
+            <div class="home-actions">
+              <button type="button" class="home-action" data-goto="clip"><span class="home-action__t">Análisis por clip</span><span class="home-action__s">Sube un clip y lee su interpretación</span></button>
+              <button type="button" class="home-action" data-goto="trace"><span class="home-action__t">Trazabilidad e histórico</span><span class="home-action__s">Casos, lotes, pipeline y comparaciones</span></button>
+              <button type="button" class="home-action" data-goto="results"><span class="home-action__t">Resultados globales</span><span class="home-action__s">KPIs de lotes, prompts, N y modelos IA</span></button>
+              <button type="button" class="home-action" data-goto="human"><span class="home-action__t">Evaluación humana</span><span class="home-action__s">Seguimiento del estudio con evaluadores</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- VISTA: Resultados globales (análisis sistemático de lotes) -->
+      <section id="view-results" class="view-results" data-hmi-zone="results" aria-label="Resultados globales" hidden>
+        <header class="view-home__intro">
+          <span class="block__eyebrow">Análisis de tesis</span>
+          <h2 class="view-home__title">Resultados globales de lotes</h2>
+          <p class="view-home__lead">
+            KPIs consolidados de todos los lotes procesados: prompts, N, modelos IA, tiempos y figuras publication-quality.
+            Los datos se regeneran al añadir nuevos lotes.
+          </p>
+          <p id="gr-status" class="gr-status"><span id="gr-status-msg">Cargando…</span></p>
+        </header>
+
+        <div class="home-metrics gr-metrics" aria-live="polite">
+          <article class="metric-card"><span class="metric-card__label">Clips procesados</span><strong id="gr-m-clips" class="metric-card__value">—</strong></article>
+          <article class="metric-card"><span class="metric-card__label">F1 global</span><strong id="gr-m-f1" class="metric-card__value">—</strong></article>
+          <article class="metric-card"><span class="metric-card__label">Mejor configuración</span><strong id="gr-m-best" class="metric-card__value">—</strong></article>
+          <article class="metric-card"><span class="metric-card__label">Tiempo medio / clip</span><strong id="gr-m-time" class="metric-card__value">—</strong></article>
+        </div>
+
+        <div class="gr-toolbar">
+          <button type="button" id="gr-regenerate-btn" class="btn btn--secondary">Regenerar análisis</button>
+          <a href="#" id="gr-export-md" class="btn btn--ghost">Reporte Markdown</a>
+          <a href="#" id="gr-export-csv" class="btn btn--ghost">DataFrame CSV</a>
+        </div>
+
+        <div class="home-grid gr-grid">
+          <article class="dash-card gr-card--wide">
+            <header class="dash-card__head"><span class="block__eyebrow">Lotes</span><h3>Tabla comparativa</h3></header>
+            <input type="search" id="gr-lot-filter" class="gr-filter" placeholder="Filtrar por lote…" aria-label="Filtrar lotes" />
+            <div class="gr-table-wrap">
+              <table class="gr-table" id="gr-lots-table">
+                <thead>
+                  <tr>
+                    <th>Lote</th><th>N</th><th>Modelo</th><th>Prompt</th><th>Clips</th><th>F1</th><th>Tiempo</th><th>Completo</th>
+                  </tr>
+                </thead>
+                <tbody id="gr-lots-tbody"><tr><td colspan="8">Cargando…</td></tr></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="dash-card">
+            <header class="dash-card__head"><span class="block__eyebrow">Prompt</span><h3>Mejor desempeño</h3></header>
+            <div id="gr-best-prompt"><p class="control__hint">Cargando…</p></div>
+          </article>
+          <article class="dash-card">
+            <header class="dash-card__head"><span class="block__eyebrow">Parámetro N</span><h3>Análisis por N</h3></header>
+            <p id="gr-n-hint" class="control__hint">—</p>
+          </article>
+          <article class="dash-card">
+            <header class="dash-card__head"><span class="block__eyebrow">Modelos IA</span><h3>Gemini vs Qwen</h3></header>
+            <div id="gr-model-compare"><p class="control__hint">Cargando…</p></div>
+          </article>
+        </div>
+
+        <article class="dash-card gr-card--wide">
+          <header class="dash-card__head"><span class="block__eyebrow">Figuras</span><h3>Galería para la tesis (DPI 300)</h3></header>
+          <div id="gr-figures" class="gr-figures"><p class="control__hint">Cargando figuras…</p></div>
+        </article>
+      </section>
+
+      <!-- VISTA: Evaluación humana semántica (monitoreo en vivo) -->
+      <section id="view-human" class="view-human" data-hmi-zone="human" aria-label="Evaluación humana" hidden>
+        <header class="view-home__intro human-eval__intro">
+          <div class="human-eval__intro-row">
+            <div>
+              <span class="block__eyebrow">Estudio con evaluadores</span>
+              <h2 class="view-home__title">Evaluación humana semántica</h2>
+              <p class="view-home__lead">
+                Monitoreo en vivo del estudio v3: 6 grupos × 15 evaluadores × 10 videos comparativos
+                (2 descripciones por video, escala 1–10). Los evaluadores califican en la app dedicada; aquí ves progreso y actividad.
+              </p>
+            </div>
+            <div class="human-eval__status" aria-live="polite">
+              <span id="heval-app-status" class="human-eval__pill" data-state="unknown">App evaluación: —</span>
+              <span id="heval-db-status" class="human-eval__pill" data-state="unknown">Datos: —</span>
+              <span id="heval-updated" class="human-eval__updated">Actualizado: —</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="home-metrics human-eval__metrics">
+          <div class="metric-card">
+            <span class="metric-card__label">Respuestas confirmadas</span>
+            <span class="metric-card__value" id="heval-m-responses">—</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-card__label">Avance global</span>
+            <span class="metric-card__value" id="heval-m-completion">—</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-card__label">Promedio 1–10</span>
+            <span class="metric-card__value" id="heval-m-avg">—</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-card__label">Activos ahora</span>
+            <span class="metric-card__value" id="heval-m-active">—</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-card__label">Última hora</span>
+            <span class="metric-card__value" id="heval-m-hour">—</span>
+          </div>
+        </div>
+
+        <div class="human-eval__groups" id="heval-groups" aria-label="Grupos de evaluación">
+          <p class="control__hint">Cargando grupos…</p>
+        </div>
+
+        <article class="dash-card human-eval__feed">
+          <header class="dash-card__head">
+            <span class="block__eyebrow">Tiempo real</span>
+            <h3>Respuestas recientes</h3>
+          </header>
+          <div id="heval-recent" class="human-eval__recent">
+            <p class="control__hint">Esperando datos…</p>
+          </div>
+        </article>
+      </section>
+
+      <div id="operator-status-strip" class="operator-status-strip" data-hmi-zone="trace" aria-live="polite">
+        <span id="op-system-state" class="operator-status-strip__item">Sistema: comprobando…</span>
+        <span id="op-data-age" class="operator-status-strip__item">Dato: —</span>
+        <span id="op-semantics-hint" class="operator-status-strip__item operator-status-strip__hint">—</span>
+      </div>
+
+      <!-- Cabecera del incidente (experimentos y trazabilidad; clip usa barra propia) -->
+      <section id="event-header" class="event-header event-header--idle" data-hmi-zone="trace" aria-label="Resumen del incidente">
+        <div class="event-header__primary">
+          <div class="event-header__badges">
+            <span id="event-status" class="chip chip--status">Sin análisis</span>
+            <span id="event-severity" class="chip chip--severity chip--severity-unknown" hidden>Severidad</span>
+            <span id="event-provider" class="provider-tag provider-tag--unknown" hidden>—</span>
+          </div>
+          <h2 id="event-category" class="event-header__title">Selecciona o analiza un clip</h2>
+          <p id="event-summary" class="event-header__summary">
+            Sube un clip o elige un caso del historial para ver la lectura operativa.
+          </p>
+        </div>
+        <dl class="event-header__kpis">
+          <div class="kpi">
+            <dt>Clip / ID</dt>
+            <dd id="kpi-clip-id" title="">—</dd>
+          </div>
+          <div class="kpi">
+            <dt>Frame disparador</dt>
+            <dd id="kpi-trigger" class="kpi--trigger">—</dd>
+          </div>
+          <div class="kpi">
+            <dt>Collage</dt>
+            <dd id="kpi-n">—</dd>
+          </div>
+          <div class="kpi">
+            <dt>Validación</dt>
+            <dd id="kpi-validation" class="chip chip--validation chip--validation-pending">Pendiente</dd>
+          </div>
+          <div class="kpi" data-kpi-tier="secondary">
+            <dt>Duración clip</dt>
+            <dd id="kpi-duration">—</dd>
+          </div>
+          <div class="kpi" data-kpi-tier="secondary">
+            <dt>Tiempo proceso</dt>
+            <dd id="kpi-elapsed">—</dd>
+          </div>
+          <div class="kpi" data-kpi-tier="secondary">
+            <dt>Edad del dato</dt>
+            <dd id="kpi-data-age">—</dd>
+          </div>
+          <div class="kpi" data-kpi-tier="secondary">
+            <dt>Acción requerida</dt>
+            <dd id="kpi-required-action">—</dd>
+          </div>
+        </dl>
+        <div class="event-header__actions event-header__actions--full" role="toolbar" aria-label="Acciones operativas">
+          <button type="button" class="btn-action btn-action--confirm" data-action="confirm" disabled>
+            Confirmar incidente
+          </button>
+          <button type="button" class="btn-action btn-action--false" data-action="false_alarm" disabled>
+            Falsa alarma
+          </button>
+          <button type="button" class="btn-action" data-action="escalate" disabled>Escalar</button>
+          <button type="button" class="btn-action" data-action="mute" disabled>Silenciar</button>
+          <button type="button" class="btn-action btn-action--ghost" data-action="export" disabled>Exportar</button>
+        </div>
+      </section>
+
+      <!-- VISTA CLIP: tres columnas iguales (herramientas · narrativa · video) -->
+      <section id="clip-workspace" class="clip-workspace" data-hmi-zone="clip" aria-label="Análisis del clip">
+        <aside id="clip-col-tools" class="clip-col clip-col--tools" aria-label="Analizar clip y casos"></aside>
+
+        <header id="clip-incident-bar" class="clip-incident-bar" aria-label="Resumen del incidente">
+          <dl class="clip-incident-bar__kpis">
+            <div class="kpi kpi--compact">
+              <dt>IA</dt>
+              <dd id="compact-provider">—</dd>
+            </div>
+            <div class="kpi kpi--compact">
+              <dt>Clip ID</dt>
+              <dd id="compact-clip-id" title="">—</dd>
+            </div>
+            <div class="kpi kpi--compact">
+              <dt>Collage</dt>
+              <dd id="compact-n">—</dd>
+            </div>
+            <div class="kpi kpi--compact">
+              <dt>Validación</dt>
+              <dd id="compact-validation" class="chip chip--validation chip--validation-pending">Pendiente</dd>
+            </div>
+          </dl>
+          <div class="clip-incident-bar__actions event-header__actions event-header__actions--compact" role="toolbar" aria-label="Acciones operativas">
+            <button type="button" class="btn-action btn-action--confirm" data-action="confirm" disabled>Confirmar</button>
+            <button type="button" class="btn-action btn-action--false" data-action="false_alarm" disabled>Falsa alarma</button>
+            <button type="button" class="btn-action" data-action="escalate" disabled>Escalar</button>
+            <button type="button" class="btn-action" data-action="mute" disabled>Silenciar</button>
+            <button type="button" class="btn-action btn-action--ghost" data-action="export" disabled>Exportar</button>
+          </div>
+        </header>
+
+        <article class="clip-col clip-col--narrative" aria-label="Narrativa e evidencias">
+          <div id="clip-case-facts" class="clip-case-facts" aria-live="polite"></div>
+          <div id="clip-narrative-integrated" class="clip-story__body">
+            <p class="clip-story__idle">Sube un clip o elige un caso del historial para ver la interpretación semántica.</p>
+          </div>
+        </article>
+
+        <aside class="clip-col clip-col--media" aria-label="Clasificación y video">
+          <header class="clip-media__head">
+            <span class="clip-hero__eyebrow">Clasificación</span>
+            <h2 id="clip-hero-category" class="clip-hero__category">Selecciona o analiza un clip</h2>
+          </header>
+          <div id="clip-video-slot" class="clip-video__slot">
+            <div class="empty empty--compact">
+              <p>El reproductor cargará el clip cuando exista un análisis.</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Panel de métricas del lote (solo visible al pulsar «Panel de métricas») -->
+      <section id="batch-panel" class="batch-panel" data-hmi-zone="trace" hidden aria-label="Métricas del lote seleccionado">
+        <header class="batch-panel__head">
+          <div>
+            <span class="block__eyebrow" id="batch-panel-eyebrow">Histórico · Gemini o IA local</span>
+            <h2 class="batch-panel__title" id="batch-panel-title">Métricas del lote — 300 clips</h2>
+          </div>
+          <div class="batch-panel__head-actions">
+            <button type="button" id="batch-ai-info-btn" class="btn btn--ghost btn--sm" title="Prompt y configuración de esta corrida">
+              Información IA
+            </button>
+            <button type="button" id="batch-panel-close" class="btn btn--ghost btn--sm">Cerrar panel de métricas</button>
+          </div>
+        </header>
+
+        <div id="batch-panel-variant-toolbar" class="batch-panel__variant-toolbar">
+          <div class="batch-panel__variant-row">
+            <div id="batch-panel-variant-switch">
+              <span class="batch-panel__variant-label">Versión mostrada en la tabla</span>
+              <div class="segmented segmented--compact" role="radiogroup" aria-label="Versión de resultados del lote">
+                <label class="segmented__label-wrap">
+                  <input class="segmented__input" type="radio" name="lot_variant" id="lot-variant-baseline" value="baseline" checked />
+                  <span class="segmented__label">Original</span>
+                </label>
+                <label class="segmented__label-wrap">
+                  <input class="segmented__input" type="radio" name="lot_variant" id="lot-variant-windows" value="aufm_equal_windows" />
+                  <span class="segmented__label">Ventanas ópticas</span>
+                </label>
+              </div>
+            </div>
+            <select id="batch-variant-select" class="visually-hidden" aria-hidden="true" tabindex="-1">
+              <option value="baseline" selected>Original</option>
+              <option value="aufm_equal_windows">Ventanas ópticas</option>
+            </select>
+          </div>
+          <p id="batch-panel-variant-hint" class="batch-panel__variant-hint control__hint">—</p>
+        </div>
+
+        <div id="batch-optical-compare" class="batch-optical-compare" hidden aria-live="polite"></div>
+        <div id="batch-variant-compare" class="batch-variant-compare" hidden aria-live="polite"></div>
+        <p class="batch-panel__active-view-hint control__hint">
+          Los KPIs y la tabla inferior reflejan la versión seleccionada. Cierra el panel para volver solo a la lectura del caso.
+        </p>
+        <div id="batch-summary-kpis" class="batch-kpis"></div>
+        <div id="batch-category-focus" class="batch-category-focus" hidden aria-live="polite"></div>
+        <div id="batch-per-class-metrics" class="batch-per-class-wrap"></div>
+        <div class="batch-filters">
+          <label class="batch-filters__field">
+            Categoría
+            <select id="batch-filter-category">
+              <option value="">Todas</option>
+              <option value="incendios">Incendios</option>
+              <option value="accidentes_transito">Accidentes de tránsito</option>
+              <option value="incidentes_peatonales">Incidentes peatonales</option>
+              <option value="sin_incidentes">Sin incidentes catalogizados</option>
+              <option value="disparos">Disparos (carpeta legacy)</option>
+              <option value="incendios_provocados">Incendios provocados (carpeta)</option>
+              <option value="peleas">Peleas (carpeta)</option>
+              <option value="robos">Robos (carpeta)</option>
+            </select>
+          </label>
+          <label class="batch-filters__field">
+            Estado
+            <select id="batch-filter-match">
+              <option value="">Todos</option>
+              <option value="ok">Acierto</option>
+              <option value="fail">Fallo clasificación</option>
+              <option value="error">Error pipeline</option>
+            </select>
+          </label>
+          <button type="button" id="batch-refresh-results" class="btn btn--ghost btn--sm">Actualizar</button>
+          <a id="batch-download-json" class="batch-link" href="#" download hidden>JSON</a>
+          <a id="batch-download-csv" class="batch-link" href="#" download hidden>CSV</a>
+        </div>
+        <div class="batch-table-wrap">
+          <table class="batch-table" id="batch-results-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Archivo</th>
+                <th>Real</th>
+                <th>Probable</th>
+                <th>Normalizada</th>
+                <th>Conf.</th>
+                <th>Estado</th>
+                <th>Tiempo</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="batch-results-body">
+              <tr><td colspan="9" class="batch-table__empty">Sin resultados de lote aún.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="tab-nav-wrap" data-hmi-zone="trace">
+        <div class="tab-nav-groups" aria-hidden="true">
+          <span class="tab-nav__group-label">Operativo</span>
+          <span class="tab-nav__group-label tab-nav__group-label--tech">Técnico</span>
+        </div>
+        <nav id="main-tabs" class="tab-nav tab-nav--stacked" role="tablist" aria-label="Vistas del incidente">
+          <div class="tab-nav__row tab-nav__row--case" role="presentation">
+            <button type="button" class="tab-nav__btn tab-nav__btn--case is-active" role="tab" id="tab-btn-resumen"
+                    aria-selected="true" aria-controls="tab-panel-resumen" data-tab="resumen">
+              Resumen
+            </button>
+            <button type="button" class="tab-nav__btn tab-nav__btn--case" role="tab" id="tab-btn-evidence"
+                    aria-selected="false" aria-controls="tab-panel-evidence" data-tab="evidence">
+              Evidencia visual
+            </button>
+            <button type="button" class="tab-nav__btn tab-nav__btn--case" role="tab" id="tab-btn-narrative"
+                    aria-selected="false" aria-controls="tab-panel-narrative" data-tab="narrative">
+              Narrativa
+            </button>
+          </div>
+          <div class="tab-nav__row tab-nav__row--tech" role="presentation">
+            <button type="button" class="tab-nav__btn tab-nav__btn--tech" role="tab" id="tab-btn-performance"
+                    aria-selected="false" aria-controls="tab-panel-performance" data-tab="performance">
+              Performance IA
+            </button>
+            <button type="button" class="tab-nav__btn tab-nav__btn--tech" role="tab" id="tab-btn-technical"
+                    aria-selected="false" aria-controls="tab-panel-technical" data-tab="technical">
+              JSON / técnica
+            </button>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Paneles de contenido -->
+      <div class="tab-panels">
+
+        <!-- RESUMEN operativo -->
+        <section id="tab-panel-resumen" class="tab-panel is-active" role="tabpanel"
+                 aria-labelledby="tab-btn-resumen">
+          <div class="dash-grid dash-grid--summary">
+            <article class="dash-card dash-card--highlight">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Lectura rápida</span>
+                <h3>¿Qué ocurrió?</h3>
+              </header>
+              <p id="resumen-evento" class="dash-lead">—</p>
+              <div id="resumen-recomendacion" class="dash-recommendation" hidden>
+                <strong>Acción sugerida:</strong>
+                <span id="resumen-accion">—</span>
+              </div>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Contexto temporal</span>
+                <h3>Línea del incidente</h3>
+              </header>
+              <div id="resumen-timeline-mini" class="timeline-mini">
+                <div class="empty empty--compact"><p>Sin datos temporales.</p></div>
+              </div>
+            </article>
+            <article class="dash-card" id="resumen-clasificacion-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Clasificación</span>
+                <h3>Categoría (catálogo cerrado)</h3>
+              </header>
+              <dl class="classification-dl" id="resumen-clasificacion">
+                <div><dt>Clasificación modelo (observada)</dt><dd id="cls-probable">—</dd></div>
+                <div><dt>Categoría final (normalizada)</dt><dd id="cls-normalizada">—</dd></div>
+                <div class="classification-dl__conf-hidden" hidden><dt>Confianza</dt><dd id="cls-confianza">—</dd></div>
+                <div><dt>Postproceso</dt><dd id="cls-correccion">—</dd></div>
+              </dl>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Evidencia clave</span>
+                <h3>Top evidencias</h3>
+              </header>
+              <ol id="resumen-evidencias-top" class="evidence evidence--compact"></ol>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Performance</span>
+                <h3>Tiempos clave</h3>
+              </header>
+              <div id="resumen-kpi-times" class="kpi-row"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- EVIDENCIA VISUAL -->
+        <section id="tab-panel-evidence" class="tab-panel" role="tabpanel"
+                 aria-labelledby="tab-btn-evidence" hidden>
+          <div class="evidence-zone">
+            <div class="evidence-zone__media">
+              <article class="dash-card dash-card--media">
+                <header class="dash-card__head">
+                  <span class="block__eyebrow">Material fuente</span>
+                  <h3>Clip original</h3>
+                </header>
+                <div id="video-slot" class="video-slot">
+                  <div class="empty empty--compact">
+                    <p>El reproductor cargará el clip cuando exista un análisis.</p>
+                  </div>
+                </div>
+              </article>
+              <article class="dash-card dash-card--media dash-card--primary">
+                <header class="dash-card__head">
+                  <span class="block__eyebrow">Composición visual</span>
+                  <h3>Collage numerado</h3>
+                  <span class="block__hint">Clic en esquina OF para flujo óptico</span>
+                </header>
+                <div id="collage-slot" class="collage-slot">
+                  <div class="empty">
+                    <p>El collage aparecerá aquí después del análisis.</p>
+                  </div>
+                </div>
+                <div id="flow-inspector" class="flow-inspector" hidden>
+                  <header class="flow-inspector__head">
+                    <div>
+                      <span class="block__eyebrow">Detalle técnico</span>
+                      <h4>Flujo óptico / picos AUFM</h4>
+                    </div>
+                    <button type="button" id="flow-close" class="flow-inspector__close">Cerrar</button>
+                  </header>
+                  <div id="flow-inspector-slot" class="flow-inspector__body"></div>
+                </div>
+              </article>
+            </div>
+            <aside class="evidence-zone__sidebar">
+              <article class="dash-card">
+                <header class="dash-card__head">
+                  <span class="block__eyebrow">Sincronización</span>
+                  <h3>Línea temporal</h3>
+                </header>
+                <div id="sync-timeline" class="sync-timeline">
+                  <div class="empty empty--compact"><p>Sin frames seleccionados.</p></div>
+                </div>
+              </article>
+              <article class="dash-card">
+                <header class="dash-card__head">
+                  <span class="block__eyebrow">Fotogramas</span>
+                  <h3>Tiempos en segundos</h3>
+                </header>
+                <ol id="frames-timeline-list" class="frame-times frame-times--interactive"></ol>
+              </article>
+            </aside>
+          </div>
+        </section>
+
+        <!-- NARRATIVA -->
+        <section id="tab-panel-narrative" class="tab-panel" role="tabpanel"
+                 aria-labelledby="tab-btn-narrative" hidden>
+          <div class="narrative-flow">
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Secuencia operativa</span>
+                <h3>Antes · Durante · Después</h3>
+              </header>
+              <div class="narrative narrative--flow">
+                <article class="narrative__col" data-phase="before">
+                  <span class="narrative__tag">Antes</span>
+                  <p id="narrative-before">—</p>
+                </article>
+                <article class="narrative__col narrative__col--accent" data-phase="during">
+                  <span class="narrative__tag">Durante</span>
+                  <p id="narrative-during">—</p>
+                </article>
+                <article class="narrative__col" data-phase="after">
+                  <span class="narrative__tag">Después</span>
+                  <p id="narrative-after">—</p>
+                </article>
+              </div>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Justificación</span>
+                <h3>Evidencias numeradas</h3>
+                <span id="evidence-count" class="block__hint">0 elementos</span>
+              </header>
+              <ol id="evidence-list" class="evidence evidence--linked"></ol>
+            </article>
+          </div>
+        </section>
+
+        <!-- PERFORMANCE IA -->
+        <section id="tab-panel-performance" class="tab-panel" role="tabpanel"
+                 aria-labelledby="tab-btn-performance" hidden>
+          <div class="perf-grid">
+            <article class="dash-card dash-card--wide">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Esta corrida</span>
+                <h3>Distribución de tiempos</h3>
+                <span id="perf-total-label" class="block__hint">—</span>
+              </header>
+              <div id="perf-bars" class="perf-bars"></div>
+              <p id="perf-bottleneck" class="perf-bottleneck" hidden></p>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Desglose</span>
+                <h3>Etapas del pipeline</h3>
+              </header>
+              <dl id="process-timing-list" class="process-times process-times--stacked"></dl>
+            </article>
+            <article class="dash-card dash-card--wide">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Histórico</span>
+                <h3>Analítica agregada</h3>
+              </header>
+              <div id="perf-analytics" class="perf-analytics">
+                <p class="control__hint">Carga el historial para ver tendencias por proveedor y N.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- JSON / TÉCNICA -->
+        <section id="tab-panel-technical" class="tab-panel" role="tabpanel"
+                 aria-labelledby="tab-btn-technical" hidden>
+          <div class="tech-grid">
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Modelo IA</span>
+                <h3>model_output</h3>
+              </header>
+              <pre id="json-model" class="code-block">// el JSON del modelo aparecerá aquí</pre>
+            </article>
+            <article class="dash-card">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Pipeline visual</span>
+                <h3>pipeline_summary</h3>
+              </header>
+              <pre id="json-summary" class="code-block">// el resumen del pipeline aparecerá aquí</pre>
+            </article>
+            <article class="dash-card dash-card--wide">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Índices y scores</span>
+                <h3>Datos crudos de selección</h3>
+              </header>
+              <div id="tech-raw-table" class="tech-table-wrap"></div>
+            </article>
+            <article class="dash-card dash-card--wide">
+              <header class="dash-card__head">
+                <span class="block__eyebrow">Artefactos</span>
+                <h3>Enlaces de depuración</h3>
+              </header>
+              <p id="json-links" class="json__links"></p>
+            </article>
+          </div>
+        </section>
+
+      </div>
+
+      <details id="operator-tech-details" class="operator-tech-details" data-hmi-zone="trace">
+        <summary>Detalle técnico colapsable (provenance, frames, artefactos)</summary>
+        <div id="operator-tech-slot" class="operator-tech-slot"></div>
+      </details>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <span>{{ app_name }} · Consola del operador · Dashboard operativo + analítica IA</span>
+  </footer>
+
+  <div id="ai-doc-modal" class="ai-doc-modal" hidden role="dialog" aria-modal="true"
+       aria-labelledby="ai-doc-modal-title">
+    <div class="ai-doc-modal__backdrop" tabindex="-1"></div>
+    <div class="ai-doc-modal__panel">
+      <header class="ai-doc-modal__head">
+        <h2 id="ai-doc-modal-title" class="ai-doc-modal__title">Información de la IA</h2>
+        <button type="button" id="ai-doc-modal-close" class="btn btn--ghost btn--sm" aria-label="Cerrar">Cerrar</button>
+      </header>
+      <div id="ai-doc-modal-body" class="ai-doc-modal__body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="{{ static_url }}/js/operator/app.js?v={{ hmi_asset_rev }}"></script>
+</body>
+</html>

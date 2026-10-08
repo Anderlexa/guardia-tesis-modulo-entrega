@@ -1,0 +1,1909 @@
+{
+  "generated_at": "2026-06-30T00:39:27.781398+00:00",
+  "eda": {
+    "total_clips": 4606,
+    "successful_clips": 4576,
+    "failed_clips": 30,
+    "total_lotes": 21,
+    "lotes_completos": 6,
+    "global_accuracy": 0.4895,
+    "global_f1_macro": 0.562,
+    "categoria_distribucion": {
+      "incidentes_peatonales": 2488,
+      "accidentes_transito": 950,
+      "incendios": 838,
+      "sin_incidentes": 300
+    },
+    "modelo_distribucion": {
+      "gemini_cloud": 3287,
+      "qwen_local": 1289
+    },
+    "n_distribucion": {
+      "6": 1883,
+      "9": 1593,
+      "3": 1100
+    },
+    "estrategia_distribucion": {
+      "dense_optical_flow_farneback": 4576
+    },
+    "columnas_faltantes": {
+      "tokens_entrada": 4606,
+      "tokens_salida": 4606,
+      "fps": 0,
+      "duracion_sec": 0,
+      "resolucion": 4606,
+      "motion_score_promedio": 0
+    },
+    "semantic_scores_disponibles": false
+  },
+  "best": {
+    "mejor_f1": {
+      "lote_id": "n9_lot_04",
+      "f1_macro": 0.8999,
+      "prompt_id": "v5-incidentes-4clases-gemini31",
+      "n_frames": 9,
+      "modelo_ia": "gemini_cloud"
+    },
+    "menor_tiempo": {
+      "lote_id": "n6_local_lot_03",
+      "mean_ms": 15182.301
+    },
+    "mejor_eficiencia": {
+      "lote_id": "n3_lot_02",
+      "ratio": 0.045561
+    }
+  },
+  "stats": {
+    "prompts": {
+      "test": "kruskal_wallis",
+      "statistic": 1707.9204,
+      "p_value": 0.0,
+      "significant": true,
+      "groups": [
+        "v2-es-closed-catalog",
+        "v3-disambiguation-cctv",
+        "v4.1-strict-catalog-evidence",
+        "v4.2-precision-disambiguation",
+        "v4.3-ollama-two-stage",
+        "v4.3-v41-prompt-context-recovery",
+        "v5-incidentes-4clases-gemini31",
+        "v5-incidentes-4clases-ollama",
+        "v5.1-compact-json"
+      ]
+    },
+    "n_frames": {
+      "test": "kruskal_wallis",
+      "statistic": 113.4597,
+      "p_value": 0.0,
+      "significant": true,
+      "groups": [
+        3,
+        6,
+        9
+      ]
+    },
+    "models_inference": {
+      "test": "mann_whitney_u",
+      "statistic": 2439601.0,
+      "p_value": 0.0,
+      "significant": true,
+      "gemini_mean_ms": 11768.688,
+      "qwen_mean_ms": 10282.607,
+      "gemini_ci95": [
+        11549.551,
+        11987.824
+      ],
+      "qwen_ci95": [
+        10065.077,
+        10500.137
+      ]
+    }
+  },
+  "lot_kpis": [
+    {
+      "lote_id": "n9_lot_04",
+      "lot_number": 4.0,
+      "n_frames": 9,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v5-incidentes-4clases-gemini31",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 300,
+      "lote_completo": true,
+      "accuracy": 0.9167,
+      "f1_macro": 0.8999,
+      "per_class_f1": {
+        "incendios": 0.9053,
+        "accidentes_transito": 0.9032,
+        "incidentes_peatonales": 0.9562,
+        "sin_incidentes": 0.8348
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 43,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 3,
+          "sin_incidentes": 4
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 42,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 7
+        },
+        "incidentes_peatonales": {
+          "incendios": 1,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 142,
+          "sin_incidentes": 6
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 2,
+          "sin_incidentes": 48
+        }
+      },
+      "timing_total_ms": {
+        "p50": 21433.34,
+        "p75": 23191.305,
+        "p90": 24598.822,
+        "p95": 26680.068,
+        "p99": 39432.106,
+        "mean": 22925.504,
+        "std": 16828.242,
+        "cv": 0.734
+      },
+      "timing_inference_ms": {
+        "p50": 16842.099,
+        "p75": 18344.737,
+        "p90": 19768.786,
+        "p95": 21479.781,
+        "p99": 31308.317,
+        "mean": 18224.16,
+        "std": 16151.21,
+        "cv": 0.8863
+      },
+      "timing_selection_ms": {
+        "p50": 3694.95,
+        "p75": 4092.134,
+        "p90": 4452.993,
+        "p95": 4820.412,
+        "p99": 6260.893,
+        "mean": 3934.285,
+        "std": 1215.399,
+        "cv": 0.3089
+      },
+      "throughput_clips_per_hour": 157.03,
+      "efficiency_f1_per_sec": 0.039253
+    },
+    {
+      "lote_id": "n6_lot_07",
+      "lot_number": 7.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v5-incidentes-4clases-gemini31",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 299,
+      "lote_completo": true,
+      "accuracy": 0.8997,
+      "f1_macro": 0.8801,
+      "per_class_f1": {
+        "incendios": 0.875,
+        "accidentes_transito": 0.8632,
+        "incidentes_peatonales": 0.9448,
+        "sin_incidentes": 0.8376
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 42,
+          "accidentes_transito": 3,
+          "incidentes_peatonales": 2,
+          "sin_incidentes": 3
+        },
+        "accidentes_transito": {
+          "incendios": 2,
+          "accidentes_transito": 41,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 6
+        },
+        "incidentes_peatonales": {
+          "incendios": 2,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 137,
+          "sin_incidentes": 9
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 1,
+          "sin_incidentes": 49
+        }
+      },
+      "timing_total_ms": {
+        "p50": 20966.386,
+        "p75": 22133.173,
+        "p90": 23943.88,
+        "p95": 25118.597,
+        "p99": 32800.434,
+        "mean": 21378.634,
+        "std": 4478.628,
+        "cv": 0.2095
+      },
+      "timing_inference_ms": {
+        "p50": 16846.802,
+        "p75": 18227.872,
+        "p90": 19982.331,
+        "p95": 21456.001,
+        "p99": 28169.996,
+        "mean": 17498.629,
+        "std": 4426.279,
+        "cv": 0.253
+      },
+      "timing_selection_ms": {
+        "p50": 3130.057,
+        "p75": 3780.678,
+        "p90": 4514.498,
+        "p95": 4901.287,
+        "p99": 5201.071,
+        "mean": 3382.105,
+        "std": 785.974,
+        "cv": 0.2324
+      },
+      "throughput_clips_per_hour": 168.39,
+      "efficiency_f1_per_sec": 0.041167
+    },
+    {
+      "lote_id": "n3_lot_02",
+      "lot_number": 2.0,
+      "n_frames": 3,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v5-incidentes-4clases-gemini31",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 300,
+      "lote_completo": true,
+      "accuracy": 0.8667,
+      "f1_macro": 0.8451,
+      "per_class_f1": {
+        "incendios": 0.8667,
+        "accidentes_transito": 0.8298,
+        "incidentes_peatonales": 0.9301,
+        "sin_incidentes": 0.7538
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 39,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 2,
+          "sin_incidentes": 7
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 39,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 10
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 3,
+          "incidentes_peatonales": 133,
+          "sin_incidentes": 14
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 1,
+          "sin_incidentes": 49
+        }
+      },
+      "timing_total_ms": {
+        "p50": 17886.232,
+        "p75": 20040.903,
+        "p90": 22058.394,
+        "p95": 24363.541,
+        "p99": 36151.287,
+        "mean": 18548.675,
+        "std": 3842.33,
+        "cv": 0.2071
+      },
+      "timing_inference_ms": {
+        "p50": 13564.757,
+        "p75": 15613.717,
+        "p90": 17312.91,
+        "p95": 18784.11,
+        "p99": 25268.935,
+        "mean": 14040.927,
+        "std": 3512.611,
+        "cv": 0.2502
+      },
+      "timing_selection_ms": {
+        "p50": 3759.23,
+        "p75": 4697.961,
+        "p90": 4867.439,
+        "p95": 5037.16,
+        "p99": 8807.63,
+        "mean": 4119.033,
+        "std": 1183.643,
+        "cv": 0.2874
+      },
+      "throughput_clips_per_hour": 194.08,
+      "efficiency_f1_per_sec": 0.045561
+    },
+    {
+      "lote_id": "n9_lot_03",
+      "lot_number": NaN,
+      "n_frames": 9,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": null,
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 248,
+      "lote_completo": false,
+      "accuracy": 0.8427,
+      "f1_macro": 0.7931,
+      "per_class_f1": {
+        "incendios": 0.7273,
+        "accidentes_transito": 0.7304,
+        "incidentes_peatonales": 0.9215,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 32,
+          "accidentes_transito": 13,
+          "incidentes_peatonales": 4,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 3,
+          "accidentes_transito": 42,
+          "incidentes_peatonales": 5,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 4,
+          "accidentes_transito": 10,
+          "incidentes_peatonales": 135,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 11354.216,
+        "p75": 12662.722,
+        "p90": 13679.405,
+        "p95": 14180.426,
+        "p99": 16034.091,
+        "mean": 11554.957,
+        "std": 1631.562,
+        "cv": 0.1412
+      },
+      "timing_inference_ms": {
+        "p50": 11347.871,
+        "p75": 12656.094,
+        "p90": 13674.189,
+        "p95": 14175.426,
+        "p99": 16024.57,
+        "mean": 11547.83,
+        "std": 1631.477,
+        "cv": 0.1413
+      },
+      "timing_selection_ms": {
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "mean": null,
+        "std": null,
+        "cv": null
+      },
+      "throughput_clips_per_hour": 311.55,
+      "efficiency_f1_per_sec": 0.068637
+    },
+    {
+      "lote_id": "n6_local_lot_03",
+      "lot_number": 3.0,
+      "n_frames": 6,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": "v5-incidentes-4clases-vllm72b-v3",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 300,
+      "lote_completo": true,
+      "accuracy": 0.6567,
+      "f1_macro": 0.6103,
+      "per_class_f1": {
+        "incendios": 0.5352,
+        "accidentes_transito": 0.5747,
+        "incidentes_peatonales": 0.797,
+        "sin_incidentes": 0.5341
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 19,
+          "accidentes_transito": 6,
+          "incidentes_peatonales": 7,
+          "sin_incidentes": 18
+        },
+        "accidentes_transito": {
+          "incendios": 2,
+          "accidentes_transito": 25,
+          "incidentes_peatonales": 2,
+          "sin_incidentes": 21
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 4,
+          "incidentes_peatonales": 106,
+          "sin_incidentes": 40
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 1,
+          "sin_incidentes": 47
+        }
+      },
+      "timing_total_ms": {
+        "p50": 15114.337,
+        "p75": 15555.928,
+        "p90": 16065.368,
+        "p95": 16440.243,
+        "p99": 17723.532,
+        "mean": 15182.301,
+        "std": 802.839,
+        "cv": 0.0529
+      },
+      "timing_inference_ms": {
+        "p50": 10898.516,
+        "p75": 11312.126,
+        "p90": 11814.277,
+        "p95": 12169.673,
+        "p99": 12831.827,
+        "mean": 10969.914,
+        "std": 723.118,
+        "cv": 0.0659
+      },
+      "timing_selection_ms": {
+        "p50": 3566.448,
+        "p75": 3740.525,
+        "p90": 4128.376,
+        "p95": 4300.166,
+        "p99": 5012.518,
+        "mean": 3663.323,
+        "std": 349.803,
+        "cv": 0.0955
+      },
+      "throughput_clips_per_hour": 237.12,
+      "efficiency_f1_per_sec": 0.040198
+    },
+    {
+      "lote_id": "n6_lot_05",
+      "lot_number": 5.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v5.1-compact-json",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 86,
+      "lote_completo": false,
+      "accuracy": 0.8605,
+      "f1_macro": 0.6034,
+      "per_class_f1": {
+        "incendios": 0.6667,
+        "accidentes_transito": 0.8864,
+        "incidentes_peatonales": 0.8608,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 1,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 39,
+          "incidentes_peatonales": 8,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 34,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 14747.112,
+        "p75": 15847.612,
+        "p90": 16911.334,
+        "p95": 17561.678,
+        "p99": 18459.587,
+        "mean": 14990.974,
+        "std": 1430.79,
+        "cv": 0.0954
+      },
+      "timing_inference_ms": {
+        "p50": 9300.174,
+        "p75": 10005.951,
+        "p90": 11078.291,
+        "p95": 11624.899,
+        "p99": 12344.275,
+        "mean": 9377.123,
+        "std": 1241.465,
+        "cv": 0.1324
+      },
+      "timing_selection_ms": {
+        "p50": 5118.529,
+        "p75": 5580.419,
+        "p90": 5945.541,
+        "p95": 6562.971,
+        "p99": 6892.48,
+        "mean": 5178.621,
+        "std": 689.998,
+        "cv": 0.1332
+      },
+      "throughput_clips_per_hour": 240.14,
+      "efficiency_f1_per_sec": 0.040251
+    },
+    {
+      "lote_id": "n6_lot_03",
+      "lot_number": 3.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v4.2-precision-disambiguation",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.836,
+      "f1_macro": 0.5931,
+      "per_class_f1": {
+        "incendios": 0.6582,
+        "accidentes_transito": 0.7963,
+        "incidentes_peatonales": 0.918,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 26,
+          "accidentes_transito": 10,
+          "incidentes_peatonales": 9,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 43,
+          "incidentes_peatonales": 6,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 2,
+          "accidentes_transito": 5,
+          "incidentes_peatonales": 140,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 14417.141,
+        "p75": 16218.099,
+        "p90": 18039.162,
+        "p95": 19355.745,
+        "p99": 21342.831,
+        "mean": 14938.51,
+        "std": 2314.668,
+        "cv": 0.1549
+      },
+      "timing_inference_ms": {
+        "p50": 8664.618,
+        "p75": 10111.191,
+        "p90": 12393.07,
+        "p95": 12862.125,
+        "p99": 13987.912,
+        "mean": 9241.913,
+        "std": 1877.03,
+        "cv": 0.2031
+      },
+      "timing_selection_ms": {
+        "p50": 4986.686,
+        "p75": 5455.519,
+        "p90": 6716.887,
+        "p95": 7457.537,
+        "p99": 8874.889,
+        "mean": 5244.266,
+        "std": 1023.81,
+        "cv": 0.1952
+      },
+      "throughput_clips_per_hour": 240.99,
+      "efficiency_f1_per_sec": 0.039703
+    },
+    {
+      "lote_id": "n9_local_lot_04",
+      "lot_number": 4.0,
+      "n_frames": 9,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": "v5-incidentes-4clases-vllm72b-v3",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 300,
+      "lote_completo": true,
+      "accuracy": 0.6533,
+      "f1_macro": 0.5926,
+      "per_class_f1": {
+        "incendios": 0.4706,
+        "accidentes_transito": 0.5581,
+        "incidentes_peatonales": 0.8015,
+        "sin_incidentes": 0.5402
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 16,
+          "accidentes_transito": 8,
+          "incidentes_peatonales": 9,
+          "sin_incidentes": 17
+        },
+        "accidentes_transito": {
+          "incendios": 2,
+          "accidentes_transito": 24,
+          "incidentes_peatonales": 1,
+          "sin_incidentes": 23
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 4,
+          "incidentes_peatonales": 109,
+          "sin_incidentes": 37
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 3,
+          "sin_incidentes": 47
+        }
+      },
+      "timing_total_ms": {
+        "p50": 16888.243,
+        "p75": 17371.798,
+        "p90": 18209.785,
+        "p95": 18493.803,
+        "p99": 20327.942,
+        "mean": 17219.602,
+        "std": 4030.951,
+        "cv": 0.2341
+      },
+      "timing_inference_ms": {
+        "p50": 12427.591,
+        "p75": 12940.932,
+        "p90": 13556.223,
+        "p95": 14043.429,
+        "p99": 15814.108,
+        "mean": 12748.875,
+        "std": 3938.397,
+        "cv": 0.3089
+      },
+      "timing_selection_ms": {
+        "p50": 3671.791,
+        "p75": 3820.366,
+        "p90": 4045.859,
+        "p95": 4167.439,
+        "p99": 4620.445,
+        "mean": 3743.712,
+        "std": 254.227,
+        "cv": 0.0679
+      },
+      "throughput_clips_per_hour": 209.06,
+      "efficiency_f1_per_sec": 0.034414
+    },
+    {
+      "lote_id": "baseline_N3",
+      "lot_number": NaN,
+      "n_frames": 3,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v2-es-closed-catalog",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.808,
+      "f1_macro": 0.578,
+      "per_class_f1": {
+        "incendios": 0.6582,
+        "accidentes_transito": 0.7778,
+        "incidentes_peatonales": 0.8758,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 26,
+          "accidentes_transito": 7,
+          "incidentes_peatonales": 15,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 42,
+          "incidentes_peatonales": 7,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 2,
+          "accidentes_transito": 9,
+          "incidentes_peatonales": 134,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 12921.486,
+        "p75": 14994.162,
+        "p90": 17831.225,
+        "p95": 20159.864,
+        "p99": 23937.251,
+        "mean": 13657.051,
+        "std": 3540.134,
+        "cv": 0.2592
+      },
+      "timing_inference_ms": {
+        "p50": 9004.248,
+        "p75": 11031.884,
+        "p90": 13571.64,
+        "p95": 15409.3,
+        "p99": 20187.603,
+        "mean": 9762.538,
+        "std": 3324.437,
+        "cv": 0.3405
+      },
+      "timing_selection_ms": {
+        "p50": 3393.483,
+        "p75": 3982.419,
+        "p90": 4879.068,
+        "p95": 5645.758,
+        "p99": 6824.496,
+        "mean": 3687.9,
+        "std": 862.947,
+        "cv": 0.234
+      },
+      "throughput_clips_per_hour": 263.6,
+      "efficiency_f1_per_sec": 0.042322
+    },
+    {
+      "lote_id": "n6_lot_02",
+      "lot_number": 2.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v4.1-strict-catalog-evidence",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.832,
+      "f1_macro": 0.5756,
+      "per_class_f1": {
+        "incendios": 0.5753,
+        "accidentes_transito": 0.8367,
+        "incidentes_peatonales": 0.8902,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 21,
+          "accidentes_transito": 5,
+          "incidentes_peatonales": 24,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 41,
+          "incidentes_peatonales": 8,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 1,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 146,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 13526.409,
+        "p75": 14623.774,
+        "p90": 16626.352,
+        "p95": 17411.607,
+        "p99": 18709.36,
+        "mean": 13802.592,
+        "std": 1810.145,
+        "cv": 0.1311
+      },
+      "timing_inference_ms": {
+        "p50": 8946.772,
+        "p75": 10141.715,
+        "p90": 12096.306,
+        "p95": 13063.482,
+        "p99": 14122.342,
+        "mean": 9340.747,
+        "std": 1772.497,
+        "cv": 0.1898
+      },
+      "timing_selection_ms": {
+        "p50": 3990.704,
+        "p75": 4326.08,
+        "p90": 4651.799,
+        "p95": 5008.692,
+        "p99": 5811.829,
+        "mean": 4089.339,
+        "std": 496.162,
+        "cv": 0.1213
+      },
+      "throughput_clips_per_hour": 260.82,
+      "efficiency_f1_per_sec": 0.041702
+    },
+    {
+      "lote_id": "n6_lot_01",
+      "lot_number": 1.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v3-disambiguation-cctv",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.828,
+      "f1_macro": 0.5736,
+      "per_class_f1": {
+        "incendios": 0.5294,
+        "accidentes_transito": 0.8776,
+        "incidentes_peatonales": 0.8875,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 18,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 26,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 43,
+          "incidentes_peatonales": 7,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 3,
+          "incidentes_peatonales": 146,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 12658.67,
+        "p75": 14539.397,
+        "p90": 16448.728,
+        "p95": 17458.074,
+        "p99": 23259.481,
+        "mean": 13373.92,
+        "std": 3196.094,
+        "cv": 0.239
+      },
+      "timing_inference_ms": {
+        "p50": 9215.409,
+        "p75": 10960.281,
+        "p90": 12740.008,
+        "p95": 14027.696,
+        "p99": 19597.576,
+        "mean": 9924.935,
+        "std": 3164.694,
+        "cv": 0.3189
+      },
+      "timing_selection_ms": {
+        "p50": 3065.961,
+        "p75": 3214.55,
+        "p90": 3371.495,
+        "p95": 3479.282,
+        "p99": 3628.259,
+        "mean": 3115.25,
+        "std": 189.603,
+        "cv": 0.0609
+      },
+      "throughput_clips_per_hour": 269.18,
+      "efficiency_f1_per_sec": 0.042889
+    },
+    {
+      "lote_id": "n9_lot_01",
+      "lot_number": 1.0,
+      "n_frames": 9,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v3-disambiguation-cctv",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.812,
+      "f1_macro": 0.5625,
+      "per_class_f1": {
+        "incendios": 0.5479,
+        "accidentes_transito": 0.8235,
+        "incidentes_peatonales": 0.8785,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 20,
+          "accidentes_transito": 6,
+          "incidentes_peatonales": 24,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 2,
+          "accidentes_transito": 42,
+          "incidentes_peatonales": 6,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 1,
+          "accidentes_transito": 4,
+          "incidentes_peatonales": 141,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 14364.804,
+        "p75": 15916.105,
+        "p90": 17053.344,
+        "p95": 18431.429,
+        "p99": 21548.64,
+        "mean": 14556.859,
+        "std": 2581.857,
+        "cv": 0.1774
+      },
+      "timing_inference_ms": {
+        "p50": 10603.929,
+        "p75": 12065.216,
+        "p90": 13486.44,
+        "p95": 14708.729,
+        "p99": 17882.193,
+        "mean": 10832.477,
+        "std": 2538.378,
+        "cv": 0.2343
+      },
+      "timing_selection_ms": {
+        "p50": 3200.275,
+        "p75": 3387.016,
+        "p90": 3511.095,
+        "p95": 3682.238,
+        "p99": 3945.409,
+        "mean": 3254.663,
+        "std": 217.376,
+        "cv": 0.0668
+      },
+      "throughput_clips_per_hour": 247.31,
+      "efficiency_f1_per_sec": 0.038642
+    },
+    {
+      "lote_id": "n6_lot_04",
+      "lot_number": 4.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v4.3-v41-prompt-context-recovery",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.812,
+      "f1_macro": 0.5604,
+      "per_class_f1": {
+        "incendios": 0.5479,
+        "accidentes_transito": 0.8163,
+        "incidentes_peatonales": 0.8773,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 20,
+          "accidentes_transito": 5,
+          "incidentes_peatonales": 23,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 40,
+          "incidentes_peatonales": 10,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 3,
+          "accidentes_transito": 3,
+          "incidentes_peatonales": 143,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 13521.048,
+        "p75": 14903.662,
+        "p90": 17042.034,
+        "p95": 17810.513,
+        "p99": 19108.215,
+        "mean": 14004.351,
+        "std": 1945.038,
+        "cv": 0.1389
+      },
+      "timing_inference_ms": {
+        "p50": 8348.05,
+        "p75": 9390.241,
+        "p90": 11833.168,
+        "p95": 12580.737,
+        "p99": 13406.35,
+        "mean": 8797.25,
+        "std": 1808.43,
+        "cv": 0.2056
+      },
+      "timing_selection_ms": {
+        "p50": 4750.773,
+        "p75": 5030.921,
+        "p90": 5512.647,
+        "p95": 5904.314,
+        "p99": 6328.728,
+        "mean": 4800.946,
+        "std": 519.324,
+        "cv": 0.1082
+      },
+      "throughput_clips_per_hour": 257.06,
+      "efficiency_f1_per_sec": 0.040016
+    },
+    {
+      "lote_id": "n3_lot_01",
+      "lot_number": 1.0,
+      "n_frames": 3,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v3-disambiguation-cctv",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.784,
+      "f1_macro": 0.5264,
+      "per_class_f1": {
+        "incendios": 0.4928,
+        "accidentes_transito": 0.7547,
+        "incidentes_peatonales": 0.858,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 17,
+          "accidentes_transito": 8,
+          "incidentes_peatonales": 25,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 40,
+          "incidentes_peatonales": 10,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 2,
+          "accidentes_transito": 8,
+          "incidentes_peatonales": 139,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 12289.014,
+        "p75": 14029.883,
+        "p90": 16086.473,
+        "p95": 18461.942,
+        "p99": 24984.282,
+        "mean": 12942.642,
+        "std": 2986.635,
+        "cv": 0.2308
+      },
+      "timing_inference_ms": {
+        "p50": 8550.025,
+        "p75": 10414.51,
+        "p90": 12582.792,
+        "p95": 14716.442,
+        "p99": 20903.237,
+        "mean": 9331.208,
+        "std": 2949.397,
+        "cv": 0.3161
+      },
+      "timing_selection_ms": {
+        "p50": 3226.582,
+        "p75": 3471.883,
+        "p90": 3855.754,
+        "p95": 4302.226,
+        "p99": 5449.033,
+        "mean": 3366.902,
+        "std": 543.608,
+        "cv": 0.1615
+      },
+      "throughput_clips_per_hour": 278.15,
+      "efficiency_f1_per_sec": 0.040672
+    },
+    {
+      "lote_id": "n3_local_lot_01",
+      "lot_number": 1.0,
+      "n_frames": 3,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": "v5-incidentes-4clases-vllm72b-v3",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 300,
+      "lote_completo": true,
+      "accuracy": 0.5867,
+      "f1_macro": 0.5179,
+      "per_class_f1": {
+        "incendios": 0.375,
+        "accidentes_transito": 0.4421,
+        "incidentes_peatonales": 0.7519,
+        "sin_incidentes": 0.5027
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 12,
+          "accidentes_transito": 18,
+          "incidentes_peatonales": 5,
+          "sin_incidentes": 15
+        },
+        "accidentes_transito": {
+          "incendios": 2,
+          "accidentes_transito": 21,
+          "incidentes_peatonales": 3,
+          "sin_incidentes": 24
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 5,
+          "incidentes_peatonales": 97,
+          "sin_incidentes": 48
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 3,
+          "sin_incidentes": 46
+        }
+      },
+      "timing_total_ms": {
+        "p50": 16101.232,
+        "p75": 16806.24,
+        "p90": 17399.948,
+        "p95": 17864.21,
+        "p99": 19226.137,
+        "mean": 16187.021,
+        "std": 1014.167,
+        "cv": 0.0627
+      },
+      "timing_inference_ms": {
+        "p50": 11174.849,
+        "p75": 11547.793,
+        "p90": 12101.364,
+        "p95": 12270.305,
+        "p99": 13073.733,
+        "mean": 11233.222,
+        "std": 635.478,
+        "cv": 0.0566
+      },
+      "timing_selection_ms": {
+        "p50": 4552.331,
+        "p75": 5001.984,
+        "p90": 5341.505,
+        "p95": 5483.027,
+        "p99": 5849.736,
+        "mean": 4527.172,
+        "std": 613.257,
+        "cv": 0.1355
+      },
+      "throughput_clips_per_hour": 222.4,
+      "efficiency_f1_per_sec": 0.031995
+    },
+    {
+      "lote_id": "n6_local_lot_01",
+      "lot_number": 1.0,
+      "n_frames": 6,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": "v4.3-ollama-two-stage",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 137,
+      "lote_completo": false,
+      "accuracy": 0.6277,
+      "f1_macro": 0.4127,
+      "per_class_f1": {
+        "incendios": 0.15,
+        "accidentes_transito": 0.8224,
+        "incidentes_peatonales": 0.6783,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 3,
+          "accidentes_transito": 5,
+          "incidentes_peatonales": 22,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 44,
+          "incidentes_peatonales": 4,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 8,
+          "incidentes_peatonales": 39,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 12548.64,
+        "p75": 13581.508,
+        "p90": 15538.812,
+        "p95": 16908.395,
+        "p99": 22002.282,
+        "mean": 12793.556,
+        "std": 2403.372,
+        "cv": 0.1879
+      },
+      "timing_inference_ms": {
+        "p50": 6106.258,
+        "p75": 6864.481,
+        "p90": 7924.095,
+        "p95": 8595.025,
+        "p99": 10640.863,
+        "mean": 6367.929,
+        "std": 1495.177,
+        "cv": 0.2348
+      },
+      "timing_selection_ms": {
+        "p50": 5758.588,
+        "p75": 6330.967,
+        "p90": 7292.915,
+        "p95": 8030.167,
+        "p99": 9822.782,
+        "mean": 5901.737,
+        "std": 1233.669,
+        "cv": 0.209
+      },
+      "throughput_clips_per_hour": 281.39,
+      "efficiency_f1_per_sec": 0.032258
+    },
+    {
+      "lote_id": "n9_local_lot_02",
+      "lot_number": NaN,
+      "n_frames": 9,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": null,
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 250,
+      "lote_completo": false,
+      "accuracy": 0.5,
+      "f1_macro": 0.4108,
+      "per_class_f1": {
+        "incendios": 0.3714,
+        "accidentes_transito": 0.6667,
+        "incidentes_peatonales": 0.6053,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 13,
+          "accidentes_transito": 14,
+          "incidentes_peatonales": 7,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 43,
+          "incidentes_peatonales": 2,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 6,
+          "accidentes_transito": 22,
+          "incidentes_peatonales": 69,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 6097.418,
+        "p75": 6541.051,
+        "p90": 7964.026,
+        "p95": 14589.605,
+        "p99": 40154.047,
+        "mean": 7545.593,
+        "std": 6003.111,
+        "cv": 0.7956
+      },
+      "timing_inference_ms": {
+        "p50": 6089.141,
+        "p75": 6536.082,
+        "p90": 7953.657,
+        "p95": 14582.976,
+        "p99": 40140.624,
+        "mean": 7537.884,
+        "std": 6002.778,
+        "cv": 0.7963
+      },
+      "timing_selection_ms": {
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "mean": null,
+        "std": null,
+        "cv": null
+      },
+      "throughput_clips_per_hour": 477.1,
+      "efficiency_f1_per_sec": 0.054442
+    },
+    {
+      "lote_id": "n6_lot_06",
+      "lot_number": 6.0,
+      "n_frames": 6,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": "v5.1-compact-json",
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 61,
+      "lote_completo": false,
+      "accuracy": 0.8197,
+      "f1_macro": 0.3773,
+      "per_class_f1": {
+        "incendios": 0.0,
+        "accidentes_transito": 0.8936,
+        "incidentes_peatonales": 0.6154,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 42,
+          "incidentes_peatonales": 7,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 2,
+          "incidentes_peatonales": 8,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 16595.105,
+        "p75": 18626.813,
+        "p90": 22156.74,
+        "p95": 23368.902,
+        "p99": 30460.207,
+        "mean": 17010.205,
+        "std": 4397.127,
+        "cv": 0.2585
+      },
+      "timing_inference_ms": {
+        "p50": 9296.707,
+        "p75": 10274.998,
+        "p90": 12250.501,
+        "p95": 12551.431,
+        "p99": 15268.311,
+        "mean": 9512.987,
+        "std": 1900.001,
+        "cv": 0.1997
+      },
+      "timing_selection_ms": {
+        "p50": 6250.317,
+        "p75": 7729.733,
+        "p90": 9247.439,
+        "p95": 11956.86,
+        "p99": 16088.419,
+        "mean": 6832.519,
+        "std": 2737.503,
+        "cv": 0.4007
+      },
+      "throughput_clips_per_hour": 211.64,
+      "efficiency_f1_per_sec": 0.022181
+    },
+    {
+      "lote_id": "n9_local_lot_01",
+      "lot_number": NaN,
+      "n_frames": 9,
+      "model_provider": "local",
+      "modelo_ia": "qwen_local",
+      "prompt_id": null,
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 2,
+      "lote_completo": false,
+      "accuracy": 0.5,
+      "f1_macro": 0.3333,
+      "per_class_f1": {
+        "incendios": null,
+        "accidentes_transito": 0.6667,
+        "incidentes_peatonales": null,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 5909.817,
+        "p75": 5944.166,
+        "p90": 5964.776,
+        "p95": 5971.646,
+        "p99": 5977.142,
+        "mean": 5909.817,
+        "std": 97.155,
+        "cv": 0.0164
+      },
+      "timing_inference_ms": {
+        "p50": 5900.055,
+        "p75": 5934.178,
+        "p90": 5954.653,
+        "p95": 5961.477,
+        "p99": 5966.937,
+        "mean": 5900.055,
+        "std": 96.517,
+        "cv": 0.0164
+      },
+      "timing_selection_ms": {
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "mean": null,
+        "std": null,
+        "cv": null
+      },
+      "throughput_clips_per_hour": 609.16,
+      "efficiency_f1_per_sec": 0.056398
+    },
+    {
+      "lote_id": "n9_lot_02",
+      "lot_number": NaN,
+      "n_frames": 9,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": null,
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 2,
+      "lote_completo": false,
+      "accuracy": 0.5,
+      "f1_macro": 0.3333,
+      "per_class_f1": {
+        "incendios": 0.0,
+        "accidentes_transito": 0.6667,
+        "incidentes_peatonales": null,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 1,
+          "accidentes_transito": 1,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 11641.001,
+        "p75": 12650.696,
+        "p90": 13256.512,
+        "p95": 13458.451,
+        "p99": 13620.002,
+        "mean": 11641.001,
+        "std": 2855.847,
+        "cv": 0.2453
+      },
+      "timing_inference_ms": {
+        "p50": 11628.815,
+        "p75": 12635.679,
+        "p90": 13239.797,
+        "p95": 13441.17,
+        "p99": 13602.268,
+        "mean": 11628.815,
+        "std": 2847.842,
+        "cv": 0.2449
+      },
+      "timing_selection_ms": {
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "mean": null,
+        "std": null,
+        "cv": null
+      },
+      "throughput_clips_per_hour": 309.25,
+      "efficiency_f1_per_sec": 0.028632
+    },
+    {
+      "lote_id": "baseline",
+      "lot_number": NaN,
+      "n_frames": 9,
+      "model_provider": "gemini",
+      "modelo_ia": "gemini_cloud",
+      "prompt_id": null,
+      "estrategia_seleccion": "dense_optical_flow_farneback",
+      "clips": 241,
+      "lote_completo": false,
+      "accuracy": 0.0,
+      "f1_macro": 0.0,
+      "per_class_f1": {
+        "incendios": 0.0,
+        "accidentes_transito": 0.0,
+        "incidentes_peatonales": 0.0,
+        "sin_incidentes": null
+      },
+      "confusion_matrix": {
+        "incendios": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "accidentes_transito": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "incidentes_peatonales": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        },
+        "sin_incidentes": {
+          "incendios": 0,
+          "accidentes_transito": 0,
+          "incidentes_peatonales": 0,
+          "sin_incidentes": 0
+        }
+      },
+      "timing_total_ms": {
+        "p50": 16149.232,
+        "p75": 17867.256,
+        "p90": 19599.957,
+        "p95": 21222.155,
+        "p99": 25506.234,
+        "mean": 16644.338,
+        "std": 2491.201,
+        "cv": 0.1497
+      },
+      "timing_inference_ms": {
+        "p50": 10553.797,
+        "p75": 12275.273,
+        "p90": 14120.364,
+        "p95": 15910.225,
+        "p99": 19790.099,
+        "mean": 11163.688,
+        "std": 2397.013,
+        "cv": 0.2147
+      },
+      "timing_selection_ms": {
+        "p50": 4795.187,
+        "p75": 5084.92,
+        "p90": 5664.022,
+        "p95": 6548.139,
+        "p99": 7485.796,
+        "mean": 4940.682,
+        "std": 656.922,
+        "cv": 0.133
+      },
+      "throughput_clips_per_hour": 216.29,
+      "efficiency_f1_per_sec": 0.0
+    }
+  ],
+  "prompt_kpis": [
+    {
+      "prompt_id": "v5-incidentes-4clases-gemini31",
+      "prompt_texto_resumen": "Eres un clasificador CCTV para tesis de videovigilancia urbana.\nTu tarea es CLASIFICAR el incidente de seguridad principal en UN collage numerado (cámaras de seguridad).\nResponde con precisión de etiq…",
+      "prompt_longitud": 4353,
+      "clips": 899,
+      "lotes": 3,
+      "accuracy": 0.8943,
+      "precision_macro": 0.8816,
+      "recall_macro": 0.8836,
+      "f1_macro": 0.8746,
+      "per_class_f1": {
+        "incendios": 0.8826,
+        "accidentes_transito": 0.8652,
+        "incidentes_peatonales": 0.9439,
+        "sin_incidentes": 0.8066
+      }
+    },
+    {
+      "prompt_id": "v4.2-precision-disambiguation",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 250,
+      "lotes": 1,
+      "accuracy": 0.836,
+      "precision_macro": 0.6353,
+      "recall_macro": 0.5783,
+      "f1_macro": 0.5931,
+      "per_class_f1": {
+        "incendios": 0.6582,
+        "accidentes_transito": 0.7963,
+        "incidentes_peatonales": 0.918,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v2-es-closed-catalog",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 250,
+      "lotes": 1,
+      "accuracy": 0.808,
+      "precision_macro": 0.6199,
+      "recall_macro": 0.5633,
+      "f1_macro": 0.578,
+      "per_class_f1": {
+        "incendios": 0.6582,
+        "accidentes_transito": 0.7778,
+        "incidentes_peatonales": 0.8758,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v4.1-strict-catalog-evidence",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 250,
+      "lotes": 1,
+      "accuracy": 0.832,
+      "precision_macro": 0.6469,
+      "recall_macro": 0.5533,
+      "f1_macro": 0.5756,
+      "per_class_f1": {
+        "incendios": 0.5753,
+        "accidentes_transito": 0.8367,
+        "incidentes_peatonales": 0.8902,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v5-incidentes-4clases-ollama",
+      "prompt_texto_resumen": "Eres un clasificador CCTV para tesis de videovigilancia urbana.\nTu tarea es CLASIFICAR el incidente de seguridad principal en UN collage numerado (cámaras de seguridad).\nResponde con precisión de etiq…",
+      "prompt_longitud": 7440,
+      "clips": 900,
+      "lotes": 3,
+      "accuracy": 0.6322,
+      "precision_macro": 0.6868,
+      "recall_macro": 0.6017,
+      "f1_macro": 0.5737,
+      "per_class_f1": {
+        "incendios": 0.4631,
+        "accidentes_transito": 0.5224,
+        "incidentes_peatonales": 0.7839,
+        "sin_incidentes": 0.5253
+      }
+    },
+    {
+      "prompt_id": "v4.3-v41-prompt-context-recovery",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 250,
+      "lotes": 1,
+      "accuracy": 0.812,
+      "precision_macro": 0.6288,
+      "recall_macro": 0.5383,
+      "f1_macro": 0.5604,
+      "per_class_f1": {
+        "incendios": 0.5479,
+        "accidentes_transito": 0.8163,
+        "incidentes_peatonales": 0.8773,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v3-disambiguation-cctv",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 750,
+      "lotes": 3,
+      "accuracy": 0.808,
+      "precision_macro": 0.6327,
+      "recall_macro": 0.5367,
+      "f1_macro": 0.5539,
+      "per_class_f1": {
+        "incendios": 0.5238,
+        "accidentes_transito": 0.817,
+        "incidentes_peatonales": 0.8747,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v5.1-compact-json",
+      "prompt_texto_resumen": null,
+      "prompt_longitud": null,
+      "clips": 147,
+      "lotes": 2,
+      "accuracy": 0.8435,
+      "precision_macro": 0.5474,
+      "recall_macro": 0.5525,
+      "f1_macro": 0.5475,
+      "per_class_f1": {
+        "incendios": 0.5,
+        "accidentes_transito": 0.8901,
+        "incidentes_peatonales": 0.8,
+        "sin_incidentes": null
+      }
+    },
+    {
+      "prompt_id": "v4.3-ollama-two-stage",
+      "prompt_texto_resumen": "=== ETAPA 1 (clasificación) ===\nClasificador CCTV. Collage 6 celdas (2 filas x 3 columnas), lectura 1→6 (antiguo→reciente).\n6 fotogramas: revisa toda la secuencia antes de fijar la clase. Es el N reco…",
+      "prompt_longitud": 1431,
+      "clips": 137,
+      "lotes": 1,
+      "accuracy": 0.6277,
+      "precision_macro": 0.593,
+      "recall_macro": 0.4353,
+      "f1_macro": 0.4127,
+      "per_class_f1": {
+        "incendios": 0.15,
+        "accidentes_transito": 0.8224,
+        "incidentes_peatonales": 0.6783,
+        "sin_incidentes": null
+      }
+    }
+  ],
+  "figures": [
+    "/resultados/analisis_global/figuras/fig01_dashboard_kpis_lote.png",
+    "/resultados/analisis_global/figuras/fig02_radar_prompts.png",
+    "/resultados/analisis_global/figuras/fig03_n_f1_tiempo.png",
+    "/resultados/analisis_global/figuras/fig04_violin_modelos.png",
+    "/resultados/analisis_global/figuras/fig05_estrategias_categoria.png",
+    "/resultados/analisis_global/figuras/fig06_confusion_matrices.png",
+    "/resultados/analisis_global/figuras/fig07_errores_coocurrencia.png",
+    "/resultados/analisis_global/figuras/fig08_pareto_configuraciones.png",
+    "/resultados/analisis_global/figuras/fig09_frame_spread.png",
+    "/resultados/analisis_global/figuras/fig10_resumen_ejecutivo.png"
+  ],
+  "paths": {
+    "master_csv": "resultados\\analisis_global\\master_dataframe.csv",
+    "report_md": "resultados\\analisis_global\\reporte_resultados_globales.md"
+  },
+  "top_prompt": {
+    "prompt_id": "v5-incidentes-4clases-gemini31",
+    "prompt_texto_resumen": "Eres un clasificador CCTV para tesis de videovigilancia urbana.\nTu tarea es CLASIFICAR el incidente de seguridad principal en UN collage numerado (cámaras de seguridad).\nResponde con precisión de etiq…",
+    "prompt_longitud": 4353,
+    "clips": 899,
+    "lotes": 3,
+    "accuracy": 0.8943,
+    "precision_macro": 0.8816,
+    "recall_macro": 0.8836,
+    "f1_macro": 0.8746,
+    "per_class_f1": {
+      "incendios": 0.8826,
+      "accidentes_transito": 0.8652,
+      "incidentes_peatonales": 0.9439,
+      "sin_incidentes": 0.8066
+    }
+  }
+}
